@@ -64,7 +64,7 @@ const Home = () => {
         "name": "Where is Jassal Signs located?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "We are headquartered at 3273 Parsons Rd NW, Edmonton, AB T6N 1B4, Canada, and serve businesses throughout Alberta including Calgary, Surrey, and Abbotsford."
+          "text": "We are headquartered at 9888 47 Ave NW, Edmonton, AB T6E 5P3, Canada, and serve businesses throughout Alberta including Calgary, Surrey, and Abbotsford."
         }
       },
       {

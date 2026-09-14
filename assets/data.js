@@ -659,7 +659,7 @@ export const data = {
           <p style="margin-bottom: 20px;"><strong>Q: Do vehicle wraps work in Alberta's winters?</strong><br/>
           Quality cast vinyl wraps are rated for temperature extremes and perform well through Alberta winters when properly installed. The main consideration is installation temperature — wraps should be installed in a climate-controlled environment, not in a cold garage or outdoors in winter. Jassal Signs installs in their controlled Edmonton shop year-round, so the season doesn't affect installation quality.</p>
           <p style="margin-bottom: 20px;"><strong>Q: Does Jassal Signs wrap vehicles for businesses outside Edmonton?</strong><br/>
-          Yes. Jassal Signs wraps vehicles for businesses across Edmonton, Sherwood Park, St. Albert, Spruce Grove, Leduc, Fort Saskatchewan, Beaumont, and for clients travelling from Calgary, Red Deer, and other Alberta communities. Most clients outside Edmonton drop off at the Parsons Road shop and pick up when the wrap is complete.</p>
+          Yes. Jassal Signs wraps vehicles for businesses across Edmonton, Sherwood Park, St. Albert, Spruce Grove, Leduc, Fort Saskatchewan, Beaumont, and for clients travelling from Calgary, Red Deer, and other Alberta communities. Most clients outside Edmonton drop off at the Edmonton shop and pick up when the wrap is complete.</p>
 
           <p style="margin-bottom: 20px;">
             Vehicle wraps are one of the few marketing investments that keeps paying back every kilometre you drive. If you're ready to put your brand on the road, get in touch with our team for a <a href="/contact" style="color: #ED1D26; font-weight: bold; text-decoration: underline;">fleet wrap consultation</a>. Call (780) 437-7790 or visit <a href="/" style="color: #ED1D26; font-weight: bold; text-decoration: underline;">jassalsignsedm.com</a> and the team will get back to you the same day.
@@ -689,7 +689,7 @@ export const data = {
         },
         {
           question: "Does Jassal Signs wrap vehicles for businesses outside Edmonton?",
-          answer: "Yes. Jassal Signs wraps vehicles for businesses across Edmonton, Sherwood Park, St. Albert, Spruce Grove, Leduc, Fort Saskatchewan, Beaumont, and for clients travelling from Calgary, Red Deer, and other Alberta communities. Most clients outside Edmonton drop off at the Parsons Road shop and pick up when the wrap is complete."
+          answer: "Yes. Jassal Signs wraps vehicles for businesses across Edmonton, Sherwood Park, St. Albert, Spruce Grove, Leduc, Fort Saskatchewan, Beaumont, and for clients travelling from Calgary, Red Deer, and other Alberta communities. Most clients outside Edmonton drop off at the Edmonton shop and pick up when the wrap is complete."
         }
       ]
     },
@@ -1043,7 +1043,7 @@ export const data = {
 
           <h2 style="font-size: 24px; margin-top: 30px; margin-bottom: 15px; color: #000; font-weight: 700;">What Areas Does Jassal Signs Serve in Alberta?</h2>
           <p style="margin-bottom: 20px;">
-            Jassal Signs is based in Edmonton at 3273 Parsons Road NW and serves businesses across the full Edmonton metro area — including Sherwood Park, St. Albert, Spruce Grove, Leduc, Fort Saskatchewan, Beaumont, Stony Plain, and Wetaskiwin. The team also takes on projects in Calgary, Red Deer, Westlock, and other Alberta communities where project scope and logistics allow. Visit the services page for more about what's available in your area.
+            Jassal Signs is based in Edmonton at 9888 47 Ave NW and serves businesses across the full Edmonton metro area — including Sherwood Park, St. Albert, Spruce Grove, Leduc, Fort Saskatchewan, Beaumont, Stony Plain, and Wetaskiwin. The team also takes on projects in Calgary, Red Deer, Westlock, and other Alberta communities where project scope and logistics allow. Visit the services page for more about what's available in your area.
           </p>
 
           <h2 style="font-size: 24px; margin-top: 30px; margin-bottom: 15px; color: #000; font-weight: 700;">Frequently Asked Questions</h2>
@@ -1749,9 +1749,9 @@ export const data = {
     },
     EDMONTON: {
       phone: "+1 780 437 7790",
-      address: "3273 Parsons Rd NW, Edmonton, AB T6N 1B4, Canada",
+      address: "9888 47 Ave NW, Edmonton, AB T6E 5P3, Canada",
       location:
-        "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2375.1766615378488!2d-113.48790992340471!3d53.46530277232404!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x53a01f283232a145%3A0xa7d7b4b4585b624c!2sJassal%20Signs!5e0!3m2!1sen!2sin!4v1747808243555!5m2!1sen!2sin",
+        "https://maps.google.com/maps?q=9888+47+Ave+NW,+Edmonton,+AB+T6E+5P3&t=&z=15&ie=UTF8&iwloc=&output=embed",
     },
     ABBOTSFORD: {
       phone: "+1 604 746 8181",

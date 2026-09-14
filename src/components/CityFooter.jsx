@@ -92,6 +92,27 @@ const CityFooter = () => {
               and high-impact printing for over{" "}
               <span className="text-white font-bold">20+ years</span>.
             </p>
+            <div className="space-y-3 pt-1">
+              <a
+                href="tel:+17804377790"
+                className="flex items-center gap-3 text-gray-300 hover:text-white transition-colors group font-semibold text-base"
+              >
+                <div className="w-9 h-9 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center text-[#ED1D26] group-hover:bg-[#ED1D26] group-hover:text-white transition-all">
+                  <Phone className="w-4 h-4" />
+                </div>
+                <span>+1 (780) 437-7790</span>
+              </a>
+              <a
+                href="mailto:jrbsigns@gmail.com"
+                className="flex items-center gap-3 text-gray-300 hover:text-white transition-colors group font-semibold text-base"
+              >
+                <div className="w-9 h-9 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center text-[#ED1D26] group-hover:bg-[#ED1D26] group-hover:text-white transition-all">
+                  <Mail className="w-4 h-4" />
+                </div>
+                <span>jrbsigns@gmail.com</span>
+              </a>
+            </div>
+
             <div className="flex gap-4">
               {[
                 {

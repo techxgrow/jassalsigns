@@ -11,7 +11,7 @@ const ContactPage = () => {
         <title>Contact Jassal Signs | Sign Company Edmonton</title>
         <meta
           name="description"
-          content="Contact Jassal Signs in Edmonton for custom signs, vehicle wraps, and commercial printing. Call (780) 437-7790 or visit us at 3273 Parsons Rd NW."
+          content="Contact Jassal Signs in Edmonton for custom signs, vehicle wraps, and commercial printing. Call (780) 437-7790 or visit us at 9888 47 Ave NW."
         />
       </Head>
       <CityNavbar />

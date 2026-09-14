@@ -36,10 +36,10 @@ export default function App({ Component, pageProps }) {
         "priceRange": "$$",
         "address": {
           "@type": "PostalAddress",
-          "streetAddress": "3273 Parsons Rd NW",
+          "streetAddress": "9888 47 Ave NW",
           "addressLocality": "Edmonton",
           "addressRegion": "AB",
-          "postalCode": "T6N 1B4",
+          "postalCode": "T6E 5P3",
           "addressCountry": "CA"
         },
         "areaServed": [
@@ -51,8 +51,8 @@ export default function App({ Component, pageProps }) {
         ],
         "geo": {
           "@type": "GeoCoordinates",
-          "latitude": 53.46549,
-          "longitude": -113.488154
+          "latitude": 53.48422,
+          "longitude": -113.48839
         },
         "openingHoursSpecification": {
           "@type": "OpeningHoursSpecification",

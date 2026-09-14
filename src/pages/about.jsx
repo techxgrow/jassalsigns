@@ -116,7 +116,7 @@ const About = () => {
             </h2>
             <div className="space-y-6 text-lg text-gray-600 leading-relaxed font-medium">
               <p>
-                Founded over 20+ years ago with a single mission to elevate Alberta's visual commercial landscape, Jassal Signs has matured into one of Western Canada's most technologically advanced architectural signage manufacturers. Operating from our state-of-the-art facility located at <strong>3273 Parsons Rd NW, Edmonton, AB T6N 1B4</strong>, our local facility bridges seasoned artisanal craftsmanship with high-capacity industrial fabrication.
+                Founded over 20+ years ago with a single mission to elevate Alberta's visual commercial landscape, Jassal Signs has matured into one of Western Canada's most technologically advanced architectural signage manufacturers. Operating from our state-of-the-art facility located at <strong>9888 47 Ave NW, Edmonton, AB T6E 5P3</strong>, our local facility bridges seasoned artisanal craftsmanship with high-capacity industrial fabrication.
               </p>
               <p>
                 Our structural and production capacity is built upon heavy capital investments in premium precision machinery. We utilize multi-axis industrial CNC routers for metal and acrylic profiling, high-definition large format solvent printers for weather-resistant wrap graphics, and automated channel letter bending machinery that guarantees sub-millimeter tolerances on intricate dimensional logos. Our facility features climate-controlled indoor installation bays dedicated specifically to wrapping commercial fleet vehicles under immaculate dust-free conditions, ensuring absolute vinyl adhesion and premium longevity.
@@ -132,7 +132,7 @@ const About = () => {
               <h3 className="text-2xl font-black text-gray-900 mb-6 uppercase tracking-tight">Our Operational Benchmarks</h3>
               <div className="space-y-6">
                 {[
-                  { label: "Edmonton Headquarters", value: "3273 Parsons Rd NW, Edmonton, AB" },
+                  { label: "Edmonton Headquarters", value: "9888 47 Ave NW, Edmonton, AB" },
                   { label: "In-House Infrastructure", value: "CNC Metal Routing, Automatic Bending, Solvent Printing" },
                   { label: "Fleet Customization Bays", value: "Climate-Controlled, Dust-Free Indoor Vinyl Application" },
                   { label: "Regional Coverage", value: "Edmonton, Calgary, Surrey, Abbotsford, Cloverdale" },

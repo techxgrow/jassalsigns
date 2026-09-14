@@ -18,6 +18,15 @@ const ProductsFooter = () => {
             high-quality signs for businesses across various industries.
           </p>
 
+          <div className="mt-3 flex flex-col gap-1 text-sm text-gray-300 font-medium">
+            <a href="tel:+17804377790" className="hover:text-[#ED1D26] transition-colors">
+              +1 (780) 437-7790
+            </a>
+            <a href="mailto:jrbsigns@gmail.com" className="hover:text-[#ED1D26] transition-colors">
+              jrbsigns@gmail.com
+            </a>
+          </div>
+
           <div className="flex space-x-4 mt-4 text-lg">
             <a
               href="https://www.facebook.com/jassalsignsltd/"

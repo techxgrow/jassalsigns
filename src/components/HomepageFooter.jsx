@@ -18,6 +18,14 @@ const HomepageFooter = () => {
             Jassal Signs is a full-service signage company specializing in
             high-quality custom signs for businesses across various industries.
           </p>
+          <div className="flex flex-col gap-2 text-sm text-gray-300 font-medium">
+            <a href="tel:+17804377790" className="hover:text-white transition-colors">
+              +1 (780) 437-7790
+            </a>
+            <a href="mailto:jrbsigns@gmail.com" className="hover:text-white transition-colors">
+              jrbsigns@gmail.com
+            </a>
+          </div>
           <div className="flex gap-4">
             <a
               href="https://www.facebook.com/jassalsignsltd/"

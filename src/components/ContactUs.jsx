@@ -96,7 +96,7 @@ const ContactUs = ({ city, address, phone, mapEmbed }) => {
                   {city && city !== "Edmonton" ? `${city} Service Area` : "Our HQ"}
                 </span>
                 <span className="text-white font-semibold text-[15px] sm:text-base leading-tight whitespace-pre-line">
-                  {address || "3273 Parsons Rd NW, Edmonton, AB T6N 1B4,\nCanada"}
+                  {address || "9888 47 Ave NW, Edmonton, AB T6E 5P3,\nCanada"}
                 </span>
               </div>
             </div>
@@ -104,7 +104,7 @@ const ContactUs = ({ city, address, phone, mapEmbed }) => {
 
           {/* Map */}
           <div className="w-full h-[280px] relative px-1">
-           <iframe src={mapEmbed || "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2375.166164957417!2d-113.48815462322574!3d53.465490372324076!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x53a01f283232a145%3A0x2e958a5b5c76c8f4!2s3273%20Parsons%20Rd%20NW%2C%20Edmonton%2C%20AB%20T6N%201B4%2C%20Canada!5e0!3m2!1sen!2sin!4v1775803378612!5m2!1sen!2sin"} className="w-full h-full rounded-[24px] border-0 shadow-inner bg-white" allowFullScreen loading="lazy" referrerPolicy="no-referrer-when-downgrade"></iframe>
+           <iframe src={mapEmbed || "https://maps.google.com/maps?q=9888+47+Ave+NW,+Edmonton,+AB+T6E+5P3&t=&z=15&ie=UTF8&iwloc=&output=embed"} className="w-full h-full rounded-[24px] border-0 shadow-inner bg-white" allowFullScreen loading="lazy" referrerPolicy="no-referrer-when-downgrade"></iframe>
           </div>
         </div>
 
