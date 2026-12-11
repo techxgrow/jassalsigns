@@ -1340,84 +1340,117 @@ export const data = {
       },
     },
     printmedia: {
-      heading: "High-Impact Commercial Printing in Edmonton",
-      introHeading: "Precision Print. Professional Results.",
-      para1: `In a digital world, tangible marketing materials leave a lasting impression. At Jassal Signs, our printing department is equipped with state-of-the-art technology to handle projects of any scale. Whether you need thousands of business cards or a massive construction hoarding wrap, we ensure color accuracy, sharp resolution, and durable finishes. With over 20+ years of experience, we don’t just print; we advise on the best materials and coatings to ensure your brand looks elite in every format.`,
-
-      para2: `Our print offerings include a wide variety of materials and formats — vibrant flyers, classy acrylic prints, durable coroplast signs, eye-catching real estate signs, and elegant canvas wraps — all customizable to suit your brand’s voice.`,
-
-      para3: `Every piece is produced using high-quality inks, substrates, and printing techniques to ensure vivid color, sharp detail, and lasting impact. Whether you’re promoting a product, advertising an event, or decorating a space, we have the right solution.`,
-
-      para4: `We provide end-to-end support, from design layout to final production, ensuring consistency, professionalism, and brand alignment across every print item. No matter the size or scope, your message will be clear and compelling.`,
-
-      para5: `Trust Jassal Signs to deliver printing services that captivates and converts — helping you communicate effectively in the real world with visually striking and strategically crafted materials.`,
-      closingH2Heading: `Best Print Shop Near You in Edmonton — <span class="text-[#ED1D26]">Bold, Fast, Reliable</span>`,
-      closingParagraph: `From banners and posters to business cards and trade show displays, Jassal Signs is Edmonton's most trusted full-service print shop. We combine high-resolution printing with fast turnaround and local expertise — so your print materials arrive looking exactly the way your brand deserves. Stop searching for a print shop near you in Edmonton; Jassal Signs has everything you need under one roof.`,
-
+      heading: "Commercial Printing in Edmonton",
+      eyebrow: "Edmonton Commercial Print Specialists",
+      subHeading: "From large format banners and decals to business cards and brochures, Jassal Signs prints, finishes and installs commercial print for Edmonton businesses.",
+      introHeading: "Large Format & Commercial Printing in Edmonton",
+      introSubheading: "Print that matches your brand, from business cards to building banners.",
+      para1: `Commercial printing covers everything a business needs on paper, vinyl or board: business cards and brochures, banners and posters, decals, window graphics and trade show displays. Large format printing produces prints wider than a standard office printer can handle, such as banners, wall graphics and window vinyl. At Jassal Signs we print in-house on large format and commercial printers, colour-matched to your brand, then cut, laminate, hem and install where needed. With 20+ years of signage experience, we help Edmonton businesses keep their print and signs consistent in one place.`,
+      closingH2Heading: `Your Trusted Commercial Printing Company in <span class="text-[#ED1D26]">Edmonton</span>`,
+      closingParagraph: `When Edmonton businesses need print that matches their signs and their brand, they choose Jassal Signs. We print, finish and install banners, decals, window graphics and business print in-house for clients across Edmonton, St. Albert, Sherwood Park, Spruce Grove, Leduc, Red Deer and Calgary. Planning a print order? Read our guide, [Commercial Printing Costs in Edmonton: What to Expect](/blogs/edmonton-commercial-printing-guide), or call (780) 437-7790 for a free quote.`,
+      faqHeading: "Frequently Asked Questions About Commercial Printing in Edmonton",
+      faqSubheading: "Straight answers on printing cost, turnaround and file setup in Edmonton.",
       consultationObj: {
-        heading: "Our Printing Solutions",
+        heading: "Printing Solutions for Edmonton Businesses",
+        subHeading: "",
+        bodyIntro: "From a box of business cards to a full set of event banners and window graphics, we print and finish everything in-house at our Edmonton shop at 9888 47 Ave NW, so colours stay consistent across every piece.",
         bulletList: [
           {
-            label: "Large Format Banners",
+            label: "Vinyl Banners",
             value:
-              "Heavy-duty vinyl banners for events, grand openings, and 'Now Hiring' notices. Weatherproof and built for Edmonton's climate.",
+              "Durable indoor and outdoor banners with hemmed edges and grommets for grand openings, events, construction fencing and promotions.",
           },
           {
-            label: "Marketing Collateral",
+            label: "Decals & Stickers",
             value:
-              "High-quality brochures, flyers, and postcards designed to convert leads into customers.",
+              "Custom-cut vinyl decals and stickers for products, windows, equipment and vehicles, in any shape and quantity.",
           },
           {
-            label: "Premium Business Cards",
+            label: "Window Graphics",
             value:
-              "Make your first handshake count with matte, gloss, or spot UV finishes on thick, durable cardstock.",
+              "Printed and cut vinyl for storefront windows, including promotional graphics, hours, frosted privacy film and see-through perforated vinyl.",
           },
           {
-            label: "Trade Show Displays",
+            label: "Business Cards & Stationery",
             value:
-              "Portable pull-up banners, branded table throws, and full-scale backdrops that make your booth the center of attention.",
+              "Business cards, letterhead, envelopes and notepads printed to match your brand colours and logo.",
           },
           {
-            label: "Posters & Presentation Boards",
+            label: "Brochures, Flyers & Posters",
             value:
-              "High-resolution prints for retail displays, architectural renderings, or corporate presentations.",
+              "Folded brochures, flyers, rack cards and posters for marketing, mail-outs and in-store displays.",
           },
           {
-            label: "Construction Hoardings",
+            label: "Trade Show & Event Displays",
             value:
-              "Large-scale mesh or solid vinyl wraps for site fences that turn construction zones into massive advertising opportunities.",
+              "Retractable banner stands, backdrops, table covers and A-frame signs for trade shows, events and storefronts.",
           },
         ],
         faqs: [
           {
-            question: "How much does large format printing cost in Edmonton?",
+            question: "How much does banner printing cost in Edmonton?",
             answer:
-              "Large format print pricing in Edmonton depends on material, size, and quantity. A standard 2×6 ft vinyl banner starts around $80–$150. Retractable banner stands run $150–$350 each. Trade show backdrops and full booth graphics typically range from $400–$1,500. Foam core posters and display boards start around $30–$80 per unit. Jassal Signs offers competitive pricing for businesses across Edmonton, Calgary, Red Deer, and throughout Alberta with volume discounts available.",
+              "Banner prices depend on size, material, quantity and finishing. Larger banners, double-sided banners and mesh banners for windy sites cost more than a standard single-sided vinyl banner. We give a free quote with your proof.",
           },
           {
-            question: "How fast can I get banners or printed materials made in Edmonton?",
+            question: "How fast can you print a banner or rush order?",
             answer:
-              "Standard print jobs at Jassal Signs are typically ready in 2–5 business days. Rush turnaround is available for events, grand openings, and trade shows — contact the team directly with your deadline and they'll confirm what's achievable. Businesses in Sherwood Park, St. Albert, Spruce Grove, and Leduc can arrange pickup or local delivery.",
+              "Turnaround depends on the size of the order and the finishing, and we confirm a ready date when you approve your proof. Because we print in-house, we can often help with tight deadlines for events and grand openings. Tell us your deadline when you request a quote.",
           },
           {
-            question: "What file format do I need to submit for professional printing?",
+            question: "What file format do I need for printing?",
             answer:
-              "For best print quality, submit artwork as a PDF, AI, or EPS file with fonts outlined, images embedded, and resolution at 300 DPI or higher at final print size. JPEG and PNG files are accepted for simpler jobs. If you don't have print-ready files, Jassal Signs' in-house design team can prepare artwork from your logo and brand assets — or build a design from scratch.",
+              "Vector files (AI, EPS, PDF or SVG) work best for logos and text because they stay sharp at any size. For photos, send high-resolution images at full print size. If you don't have print-ready files, our in-house designers can recreate or set up your artwork.",
           },
           {
-            question: "What types of printed materials can Jassal Signs produce for businesses?",
+            question: "What is large format printing?",
             answer:
-              "Jassal Signs produces a full range of commercial print materials including vinyl banners, retractable banner stands, trade show displays and backdrops, foam core and PVC board signs, window decals, floor graphics, posters, coroplast signs, A-frame inserts, and branded event graphics. All printing is done in-house at their Edmonton facility, serving businesses across Alberta.",
+              "Large format printing is printing on rolls or sheets wider than standard office printers, usually from about 24 inches up to several metres. It's used for banners, posters, wall graphics, window vinyl, vehicle graphics and trade show displays.",
           },
           {
-            question: "Is it worth printing marketing materials locally in Edmonton instead of ordering online?",
+            question: "Can you match my brand colours exactly?",
             answer:
-              "For time-sensitive or large jobs, yes — significantly. With a local Edmonton printer like Jassal Signs, you can review physical proofs before full production, make last-minute adjustments, and pick up on a confirmed date rather than waiting on shipping from out of province. There's also someone to call if something isn't right, which doesn't exist with online print suppliers.",
+              "We colour-match to your brand guidelines, Pantone or hex codes, and print a proof for approval on important jobs. Colours can look slightly different on screen than in print and on different materials, so we check proofs before running the full order.",
           },
           {
-            question: "Can Jassal Signs handle printing for trade shows and events across Alberta?",
+            question: "Do you install banners, decals and window graphics?",
             answer:
-              "Yes. Jassal Signs regularly produces complete trade show packages — retractable banners, table covers, backdrops, foam core displays, and branded graphics — for businesses exhibiting at events in Edmonton, Calgary, Red Deer, and across Alberta. They can coordinate production and delivery around your event date so everything arrives ready to set up.",
+              "Yes. Our crew installs window graphics, wall graphics, decals and banners at businesses across Edmonton and the surrounding area. Professional installation avoids bubbles, creases and crooked graphics, especially on large windows and walls.",
+          },
+        ],
+      },
+      industriesObj: {
+        heading: "Commercial Printing for Every Edmonton Business",
+        desc: "We print for businesses, organizations and events across Edmonton and the surrounding area. Retailers use banners and window graphics to promote sales; contractors and developers use site banners and decals; and offices, clinics and non-profits rely on consistent business cards, brochures and event displays. Small runs and large orders are both welcome.",
+        industries: [
+          { name: "Retail Stores", icon: "ShoppingBag" },
+          { name: "Restaurants", icon: "Utensils" },
+          { name: "Real Estate", icon: "Home" },
+          { name: "Construction & Developers", icon: "Factory" },
+          { name: "Medical & Dental Clinics", icon: "Stethoscope" },
+          { name: "Professional Offices", icon: "Building2" },
+          { name: "Events & Trade Shows", icon: "Sparkles" },
+          { name: "Schools & Non-Profits", icon: "GraduationCap" },
+          { name: "Startups & Small Businesses", icon: "Building2" },
+        ],
+      },
+      processObj: {
+        heading: "Our Simple 3-Step Printing Process",
+        steps: [
+          {
+            number: "01",
+            title: "Design & Proof",
+            desc: "Send us your files or ideas, and our in-house designers prepare print-ready artwork in your brand colours. You approve a proof before anything is printed.",
+          },
+          {
+            number: "02",
+            title: "In-House Printing & Finishing",
+            desc: "We print on our own large format and commercial printers, then cut, laminate, hem, grommet or mount each piece at our Edmonton shop.",
+          },
+          {
+            number: "03",
+            title: "Pickup, Delivery or Install",
+            desc: "Pick up your order, have it delivered, or let our crew install banners, decals and window graphics on site. We confirm a ready date with your proof.",
           },
         ],
       },
