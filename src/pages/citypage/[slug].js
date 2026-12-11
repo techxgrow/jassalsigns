@@ -102,6 +102,7 @@ const CityPage = ({ cityInfo }) => {
       <Head>
         <title>{info.title}</title>
         <meta name="description" content={info.description} />
+        <meta name="robots" content="noindex, follow" />
         <link rel="canonical" href={`https://www.jassalsignsedm.com/citypage/${(info.slug || "").toLowerCase()}`} />
         <script
           type="application/ld+json"

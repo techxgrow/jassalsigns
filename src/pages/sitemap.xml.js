@@ -44,18 +44,8 @@ function generateSiteMap() {
     <priority>0.8</priority>
   </url>`).join('');
 
-  // 4. City Pages
-  const cities = ['EDMONTON', 'CALGARY', 'SURREY', 'CLOVERDALE', 'ABBOTSFORD'];
-  const cityUrls = cities.map(city => `
-  <url>
-    <loc>${URL}/citypage/${city.toLowerCase()}</loc>
-    <lastmod>${currentDate}</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>${city === 'EDMONTON' ? '0.9' : '0.8'}</priority>
-  </url>`).join('');
-
   return `<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${staticUrls}${productUrls}${blogUrls}${cityUrls}
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${staticUrls}${productUrls}${blogUrls}
 </urlset>
 `;
 }
