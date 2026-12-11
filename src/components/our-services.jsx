@@ -31,7 +31,7 @@ const OurServices = ({ items }) => {
       link: "/products/vehiclewraps",
     },
     {
-      imgSrc: "/citypage/services/Channel.webp",
+      imgSrc: "/citypage/services/channel-letters.webp",
       category: "CHANNEL LETTERS",
       title: "Shine bright with custom Channel Letters by Jassal Signs",
       link: "/products/channelletters",

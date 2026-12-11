@@ -1,7 +1,7 @@
 export function getCityServiceCards(cityName) {
   return [
     {
-      imgSrc: "/citypage/services/Channel.webp",
+      imgSrc: "/citypage/services/channel-letters.webp",
       category: `Channel Letters in ${cityName}`,
       title: `Front-lit, halo-lit and dual-lit LED channel letters, built in our Edmonton shop and installed on your ${cityName} storefront or building.`,
       link: "/products/channelletters",
@@ -37,13 +37,13 @@ export function getCityServiceCards(cityName) {
       link: "/products/indoorsigns",
     },
     {
-      imgSrc: "/gallery/services/pylon/pylon.jpeg",
+      imgSrc: "/citypage/services/led-signs.webp",
       category: `LED & Digital Signs in ${cityName}`,
       title: "Digital message centres, LED lightboxes and LED retrofits for existing signs.",
       link: "/products/ledsigns",
     },
     {
-      imgSrc: "/gallery/services/pylon/Jassal Signs-Pylon (11).webp",
+      imgSrc: "/citypage/services/sign-repair.webp",
       category: `Sign Repair in ${cityName}`,
       title: "Lighting repairs, new faces and LED retrofits for signs of any make.",
       link: "/products/signrepair",

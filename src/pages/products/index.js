@@ -39,7 +39,7 @@ const ProductsListingPage = () => {
       name: "Channel Letters",
       link: "/products/channelletters",
       description: "Make your business name stand out day and night with energy-efficient, custom-fabricated 3D letters.",
-      image: "/citypage/services/Channel.webp",
+      image: "/citypage/services/channel-letters.webp",
     },
     {
       name: "Pylon Signs",
@@ -87,7 +87,7 @@ const ProductsListingPage = () => {
       name: "LED Signs",
       link: "/products/ledsigns",
       description: "Digital LED message centres, illuminated business signs, LED neon and fluorescent-to-LED retrofits.",
-      image: "/gallery/services/pylon/pylon.jpeg",
+      image: "/citypage/services/led-signs.webp",
     },
     {
       name: "Monument Signs",
@@ -99,7 +99,7 @@ const ProductsListingPage = () => {
       name: "Sign Repair",
       link: "/products/signrepair",
       description: "Business sign repair and maintenance: lighting fixes, LED retrofits, face replacements and removal.",
-      image: "/gallery/services/pylon/Jassal Signs-Pylon (11).webp",
+      image: "/citypage/services/sign-repair.webp",
     },
   ];
 

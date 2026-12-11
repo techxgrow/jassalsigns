@@ -53,9 +53,22 @@ const Home = () => {
         title="Sign Company Edmonton – Custom Signs & Wraps | Jassal Signs"
         description="Edmonton sign company for storefront signs, channel letters, pylon signs and vehicle wraps. Design, permits and install in-house. Call (780) 437-7790."
         path="/"
-      />
+      >
+        <link
+          rel="preload"
+          as="image"
+          href="/citypage/header/edmonton/jassal-signs-edmonton-shop.webp"
+        />
+      </SeoHead>
       <CityNavbar />
-      <CitySlider cityName={cityName} />
+      <CitySlider
+        cityName={cityName}
+        firstSlide={{
+          src: "/citypage/header/edmonton/jassal-signs-edmonton-shop.webp",
+          alt: "Jassal Signs shop and sign fabrication facility in Edmonton, Alberta",
+          positionClass: "bg-center lg:bg-[position:25%_center]",
+        }}
+      />
       <Element name="aboutSection" id="aboutSection">
         <AboutSection />
       </Element>

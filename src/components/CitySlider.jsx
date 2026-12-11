@@ -9,7 +9,7 @@ import { Autoplay, EffectFade } from "swiper/modules";
 import "swiper/css";
 import "swiper/css/effect-fade";
 
-export default function CitySlider({ cityName, heroTitle, heroSubtitle, imageFolder }) {
+export default function CitySlider({ cityName, heroTitle, heroSubtitle, imageFolder, firstSlide }) {
   const [mounted, setMounted] = React.useState(false);
 
   useEffect(() => {
@@ -18,14 +18,17 @@ export default function CitySlider({ cityName, heroTitle, heroSubtitle, imageFol
   }, []);
 
   const citySlug = (imageFolder || (cityName ? cityName.toLowerCase() : "")).trim();
+  const baseSlides = citySlug
+    ? [
+        { src: `/citypage/header/${citySlug}/${citySlug}1.webp` },
+        { src: `/citypage/header/${citySlug}/${citySlug}2.webp` },
+        // { src: `/citypage/header/${citySlug}/${citySlug}3.webp` },
+        { src: "/rogers_place.webp" },
+      ]
+    : [];
   const slideImages =
     mounted && citySlug
-      ? [
-          `/citypage/header/${citySlug}/${citySlug}1.webp`,
-          `/citypage/header/${citySlug}/${citySlug}2.webp`,
-          // `/citypage/header/${citySlug}/${citySlug}3.webp`,
-          "/rogers_place.webp",
-        ]
+      ? [...(firstSlide ? [firstSlide] : []), ...baseSlides]
       : [];
 
   return (
@@ -35,25 +38,38 @@ export default function CitySlider({ cityName, heroTitle, heroSubtitle, imageFol
     >
       {/* Swiper Slider */}
       <div className="absolute inset-0 h-full w-full bg-black">
-        <Swiper
-          modules={[Autoplay, EffectFade]}
-          effect="fade"
-          autoplay={{ delay: 4000, disableOnInteraction: false }}
-          loop={true}
-          speed={1000}
-          className="h-full w-full"
-        >
-          {slideImages.map((img, idx) => (
-            <SwiperSlide key={idx} className="w-full h-full overflow-hidden">
-              <div
-                className="w-full h-full bg-cover bg-center transform transition-transform duration-[8000ms] group-hover:scale-110"
-                style={{
-                  backgroundImage: `url(${img})`,
-                }}
-              />
-            </SwiperSlide>
-          ))}
-        </Swiper>
+        {!mounted && firstSlide ? (
+          <div
+            role="img"
+            aria-label={firstSlide.alt}
+            className={`w-full h-full bg-cover ${firstSlide.positionClass || "bg-center"} transform transition-transform duration-[8000ms] group-hover:scale-110`}
+            style={{
+              backgroundImage: `url(${firstSlide.src})`,
+            }}
+          />
+        ) : (
+          <Swiper
+            modules={[Autoplay, EffectFade]}
+            effect="fade"
+            autoplay={{ delay: 4000, disableOnInteraction: false }}
+            loop={true}
+            speed={1000}
+            className="h-full w-full"
+          >
+            {slideImages.map((slide, idx) => (
+              <SwiperSlide key={idx} className="w-full h-full overflow-hidden">
+                <div
+                  role={slide.alt ? "img" : undefined}
+                  aria-label={slide.alt || undefined}
+                  className={`w-full h-full bg-cover ${slide.positionClass || "bg-center"} transform transition-transform duration-[8000ms] group-hover:scale-110`}
+                  style={{
+                    backgroundImage: `url(${slide.src})`,
+                  }}
+                />
+              </SwiperSlide>
+            ))}
+          </Swiper>
+        )}
       </div>
 
       {/* Gradient Overlay - Stronger for text contrast */}
