@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from "react";
-import Head from "next/head";
+import SeoHead from "@/components/SeoHead";
 import CityNavbar from "@/components/navbar/CityNavbar";
 import CityFooter from "@/components/CityFooter";
 import Link from "next/link";
@@ -64,14 +64,11 @@ const ProductsListingPage = () => {
 
   return (
     <div className="bg-white text-black font-grotesk overflow-x-hidden">
-      <Head>
-        <title>Signage Products Edmonton | Custom Signs | Jassal Signs</title>
-        <meta
-          name="description"
-          content="Explore Jassal Signs' full range of signage products in Edmonton. Indoor signs, outdoor signs, vehicle wraps, channel letters, pylon signs, and commercial printing."
-        />
-        <link rel="canonical" href="https://www.jassalsignsedm.com/products" />
-      </Head>
+      <SeoHead
+        title="Signage Products Edmonton | Custom Signs | Jassal Signs"
+        description="Explore Jassal Signs' full range of signage products in Edmonton. Indoor signs, outdoor signs, vehicle wraps, channel letters, pylon signs, and commercial printing."
+        path="/products"
+      />
 
       <CityNavbar />
 

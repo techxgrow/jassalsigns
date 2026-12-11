@@ -1,5 +1,5 @@
 import AboutSection from "@/components/AboutSection";
-import Head from "next/head";
+import SeoHead from "@/components/SeoHead";
 import BlogsSection from "@/components/BlogSection";
 import CityFooter from "@/components/CityFooter";
 import CitySlider from "@/components/CitySlider";
@@ -99,16 +99,17 @@ const CityPage = ({ cityInfo }) => {
 
   return (
     <>
-      <Head>
-        <title>{info.title}</title>
-        <meta name="description" content={info.description} />
-        <meta name="robots" content="noindex, follow" />
-        <link rel="canonical" href={`https://www.jassalsignsedm.com/citypage/${(info.slug || "").toLowerCase()}`} />
+      <SeoHead
+        title={info.title}
+        description={info.description}
+        path={`/citypage/${(info.slug || "").toLowerCase()}`}
+        noindex
+      >
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(localSchema) }}
         />
-      </Head>
+      </SeoHead>
       <CityNavbar />
       <CitySlider cityName={info.name} />
       <Element name="productSection">

@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from "react";
-import Head from "next/head";
+import SeoHead from "@/components/SeoHead";
 import CityFooter from "@/components/CityFooter";
 import CityNavbar from "@/components/navbar/CityNavbar";
 import AOS from "aos";
@@ -21,10 +21,11 @@ const FranchisePage = () => {
 
   return (
     <div className="bg-white text-black font-grotesk overflow-x-hidden">
-      <Head>
-        <title>Sign Company Franchise Edmonton | Jassal Signs</title>
-        <meta name="description" content="Open a Jassal Signs franchise in Edmonton or Alberta. Join a proven signage business with full training, support, and an established brand." />
-      </Head>
+      <SeoHead
+        title="Sign Company Franchise Edmonton | Jassal Signs"
+        description="Open a Jassal Signs franchise in Edmonton or Alberta. Join a proven signage business with full training, support, and an established brand."
+        path="/franchise"
+      />
       <CityNavbar />
 
       {/* Hero Section */}

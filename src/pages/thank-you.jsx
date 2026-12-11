@@ -1,5 +1,5 @@
 import React from "react";
-import Head from "next/head";
+import SeoHead from "@/components/SeoHead";
 import Link from "next/link";
 import { CheckCircle, ArrowLeft } from "lucide-react";
 import CityNavbar from "@/components/navbar/CityNavbar";
@@ -8,13 +8,12 @@ import CityFooter from "@/components/CityFooter";
 const ThankYou = () => {
   return (
     <div className="min-h-screen flex flex-col bg-gray-50">
-      <Head>
-        <title>Thank You | Jassal Signs</title>
-        <meta
-          name="description"
-          content="Thank you for contacting Jassal Signs. We have received your message."
-        />
-      </Head>
+      <SeoHead
+        title="Thank You | Jassal Signs"
+        description="Thank you for contacting Jassal Signs. We have received your message."
+        path="/thank-you"
+        noindex
+      />
 
       <CityNavbar />
 

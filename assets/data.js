@@ -2,6 +2,7 @@ export const data = {
   blogPage: [
     {
       id: "boost-branding-with-indoor-signs",
+      metaDescription: "Elevate your business space with custom indoor signs. From sleek lobby signs to wall graphics and wayfinding, discover how interior signage builds brand trust.",
       heading: "Boost Branding with Indoor Signs",
       category: "Indoor Signs",
       image: "/citypage/blogs/indoor-sign-combined.png",
@@ -22,6 +23,7 @@ export const data = {
     },
     {
       id: "turn-vehicles-into-billboards",
+      metaDescription: "Turn company cars and trucks into moving billboards with custom vehicle wraps. Learn how fleet graphics boost local brand awareness and build customer trust.",
       heading: "Turn Vehicles Into Billboards",
       category: "Vehicle Wraps",
       image: "/citypage/blogs/blog2.jpg",
@@ -43,6 +45,7 @@ export const data = {
     },
     {
       id: "print-still-makes-impact",
+      metaDescription: "Discover why commercial print materials like brochures, flyers, and business cards still make a lasting impression and pair effectively with digital marketing.",
       heading: "Print Still Makes Impact",
       category: "Print Media",
       image: "/citypage/blogs/blog3.jpg",
@@ -64,6 +67,7 @@ export const data = {
     },
     {
       id: "stand-out-with-outdoor-signs",
+      metaDescription: "Make a strong first impression with durable outdoor signs. Explore how storefront lettering, A-frames, and illuminated signage attract customers 24/7.",
       heading: "Stand Out with Outdoor Signs",
       category: "Outdoor Signs",
       image: "/citypage/blogs/blog4.jpg",
@@ -85,6 +89,7 @@ export const data = {
     },
     {
       id: "edmonton-commercial-business-signage-guide",
+      metaDescription: "A complete guide to Edmonton commercial business signage, covering storefront signs, zoning bylaws, permits, and how to maximize ROI in Alberta's retail market.",
       heading: "The Ultimate Guide to Edmonton Commercial Business Signage",
       category: "Outdoor Signs",
       image: "/images/blog/commercial-signage-combined.png",
@@ -121,6 +126,7 @@ export const data = {
     },
     {
       id: "edmonton-vehicle-wraps-fleet-advertising-guide",
+      metaDescription: "Learn how Edmonton vehicle wraps and fleet graphics turn work trucks and vans into low-cost mobile billboards that generate millions of local impressions.",
       heading: "The Business Owner Guide to Vehicle Wraps & Fleet Graphics",
       category: "Vehicle Wraps",
       image: "/images/blog/vehicle-wraps-combined.png",
@@ -147,6 +153,7 @@ export const data = {
     },
     {
       id: "edmonton-channel-letter-signs-guide",
+      metaDescription: "Explore channel letter sign costs, front-lit and halo-lit types, City of Edmonton permits, and key tips before ordering illuminated storefront signage.",
       heading: "Channel Letter Signs in Edmonton: Costs, Types, Permits, and What to Know Before You Order",
       category: "Channel Letters",
       image: "/gallery/services/channel-sales/channel-jassal-signs.jpeg",
@@ -291,6 +298,7 @@ export const data = {
     },
     {
       id: "edmonton-pylon-signs-guide",
+      metaDescription: "Learn what pylon signs cost in Edmonton, when your plaza or business needs one, and how structural engineering and Alberta permit approvals work.",
       heading: "Pylon Signs in Edmonton: What They Cost, When You Need One, and How the Permit Process Works in Alberta",
       category: "Pylon Signs",
       image: "/gallery/services/pylon/pylon.jpeg",
@@ -435,6 +443,7 @@ export const data = {
     },
     {
       id: "edmonton-indoor-signs-guide",
+      metaDescription: "Learn how to choose the right indoor signs in Edmonton, from lobby and acrylic signs to directional wayfinding that elevates your customer experience.",
       heading: "How to Choose the Right Indoor Signs for Your Business in Edmonton",
       category: "Indoor Signs",
       image: "/gallery/services/indoor/indoor-jassalsigns.jpeg",
@@ -568,6 +577,7 @@ export const data = {
     },
     {
       id: "edmonton-vehicle-wraps-cost-longevity-guide",
+      metaDescription: "Find out what vehicle wraps cost in Edmonton, how long cast vinyl wraps last in Alberta's climate, and what to expect during design and installation.",
       heading: "Vehicle Wraps in Edmonton: What They Cost, How Long They Last, and What to Expect in Alberta",
       category: "Vehicle Wraps",
       image: "/gallery/services/vehicle-wraps/vehicle-wraps.jpeg",
@@ -695,6 +705,7 @@ export const data = {
     },
     {
       id: "edmonton-commercial-printing-guide",
+      metaDescription: "Discover what commercial print materials Edmonton businesses order most, from trade show banners to decals, typical costs, and how to meet tight deadlines.",
       heading: "Commercial Printing in Edmonton: What to Order, What It Costs, and How to Get It Done on Time",
       category: "Print Media",
       image: "/gallery/services/printing/printing1-jassalsigns.jpeg",
@@ -819,6 +830,7 @@ export const data = {
     },
     {
       id: "edmonton-outdoor-signs-permits-costs-guide",
+      metaDescription: "Learn about outdoor business signs in Edmonton, including permit requirements, pricing, and weather-resistant materials built for -35°C Alberta winters.",
       heading: "Outdoor Business Signs in Edmonton: Permits, Costs, and What Actually Lasts Through an Alberta Winter",
       category: "Outdoor Signs",
       image: "/gallery/services/outdoor/outdoor.jpeg",
@@ -946,6 +958,7 @@ export const data = {
     },
     {
       id: "edmonton-commercial-signage-hub-guide",
+      metaDescription: "A practical guide to business signs in Edmonton, comparing channel letters, pylon signs, indoor signs, vehicle wraps, costs, and what to expect.",
       heading: "Business Signs in Edmonton: A Practical Guide to Every Sign Type, Cost, and What to Expect",
       category: "Outdoor Signs",
       image: "/gallery/services/channel-sales/channel-outdoor-jassalsigns.jpeg",

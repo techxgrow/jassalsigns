@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import Head from 'next/head';
+import SeoHead from '@/components/SeoHead';
 import { useRouter } from 'next/router';
 import { data } from "../../../assets/data.js";
 import { FaFacebookF, FaLinkedinIn, FaInstagram } from "react-icons/fa";
@@ -98,10 +98,18 @@ const BlogPage = ({
 
   return (
     <div>
-      <Head>
-        <title>{blogData ? `${blogData.heading} | Jassal Signs` : "Blog | Jassal Signs"}</title>
-        <meta name="description" content={blogData ? blogData.desc.replace(/<[^>]*>?/gm, '').substring(0, 160) : "Read our latest blog at Jassal Signs."} />
-        <link rel="canonical" href={`https://www.jassalsignsedm.com/blogs/${blogData?.id || slug}`} />
+      <SeoHead
+        title={blogData ? `${blogData.heading} | Jassal Signs` : "Blog | Jassal Signs"}
+        description={
+          blogData
+            ? blogData.metaDescription ||
+              blogData.desc.replace(/<[^>]*>?/gm, "").replace(/\s+/g, " ").trim().substring(0, 160)
+            : "Read our latest blog at Jassal Signs."
+        }
+        path={`/blogs/${blogData?.id || slug}`}
+        image={blogData?.image}
+        type="article"
+      >
         {/* FAQPage Schema */}
         {blogData?.faqs && blogData.faqs.length > 0 && (
           <script
@@ -188,7 +196,7 @@ const BlogPage = ({
             }}
           />
         )}
-      </Head>
+      </SeoHead>
       {/* Loader Overlay */}
       {loading && (
       <div className="fixed inset-0 bg-gray-700/30 backdrop-blur-md z-50 flex items-center justify-center">

@@ -1,5 +1,5 @@
 import React from 'react';
-import Head from 'next/head';
+import SeoHead from '@/components/SeoHead';
 import { data } from "../../../assets/data.js";
 import CityNavbar from '@/components/navbar/CityNavbar.jsx';
 import CityFooter from '@/components/CityFooter.jsx';
@@ -8,10 +8,11 @@ import Link from 'next/link';
 const BlogsListing = ({ blogs = data.blogPage }) => {
   return (
     <div>
-      <Head>
-        <title>Our Blogs | Jassal Signs</title>
-        <meta name="description" content="Read the latest insights and news about branding, signage, and marketing from Jassal Signs." />
-        <link rel="canonical" href="https://www.jassalsignsedm.com/blogs" />
+      <SeoHead
+        title="Signage Guides & Tips for Edmonton Businesses | Jassal Signs"
+        description="Practical guides on sign costs, permits and choosing the right sign for your Edmonton business, from the Jassal Signs team."
+        path="/blogs"
+      >
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
@@ -35,7 +36,7 @@ const BlogsListing = ({ blogs = data.blogPage }) => {
             })
           }}
         />
-      </Head>
+      </SeoHead>
       <CityNavbar />
       
       {/* Hero Section */}

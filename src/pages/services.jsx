@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from "react";
-import Head from "next/head";
+import SeoHead from "@/components/SeoHead";
 import CityNavbar from "@/components/navbar/CityNavbar";
 import CityFooter from "@/components/CityFooter";
 import AOS from "aos";
@@ -177,15 +177,16 @@ const ServicesPage = () => {
 
   return (
     <div className="bg-white text-black font-grotesk overflow-x-hidden">
-      <Head>
-        <title>Edmonton Signage & Commercial Printing Services | Jassal Signs</title>
-        <meta name="description" content="Edmonton signage and commercial printing services. Storefront signs, vehicle wraps, channel letters, pylon signs, installation, and permits across Alberta." />
-        <link rel="canonical" href="https://www.jassalsignsedm.com/services" />
+      <SeoHead
+        title="Edmonton Signage & Commercial Printing Services | Jassal Signs"
+        description="Edmonton signage and commercial printing services. Storefront signs, vehicle wraps, channel letters, pylon signs, installation, and permits across Alberta."
+        path="/services"
+      >
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
         />
-      </Head>
+      </SeoHead>
       <CityNavbar />
 
       {/* Hero Section */}

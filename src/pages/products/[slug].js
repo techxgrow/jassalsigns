@@ -1,5 +1,5 @@
 import { useRouter } from "next/router";
-import Head from "next/head";
+import SeoHead from "@/components/SeoHead";
 import { data } from "../../../assets/data";
 import React, { useEffect } from "react";
 import ProductNavbar from "@/components/navbar/ProductNavbar";
@@ -217,23 +217,23 @@ const ProductPage = ({ slug: propSlug, productData, initialGalleryImages = [] })
   };
 
   const productSeoTitles = {
-    indoorsigns: "Indoor Signs in Edmonton, AB | Lobby, Acrylic & Business Signs | Jassal Signs",
-    outdoorsigns: "Outdoor Signs in Edmonton, AB | Storefront & Building Signs | Jassal Signs",
-    vehiclewraps: "Vehicle Wraps in Edmonton, AB | Car & Fleet Graphics | Jassal Signs",
-    channelletters: "LED Channel Letters in Edmonton, AB | Illuminated Signage | Jassal Signs",
-    pylonsigns: "Pylon Signs in Edmonton, AB | Freestanding & Monument Signs | Jassal Signs",
-    printmedia: "Commercial Printing in Edmonton, AB | Banners & Decals | Jassal Signs",
-    otherproducts: "Specialty Signs in Edmonton, AB | Safety & Custom Signage | Jassal Signs"
+    indoorsigns: "Indoor Signs Edmonton | Lobby & Acrylic Signs | Jassal Signs",
+    outdoorsigns: "Outdoor Signs Edmonton | Storefront Signs | Jassal Signs",
+    vehiclewraps: "Vehicle Wraps Edmonton | Car & Fleet Wraps | Jassal Signs",
+    channelletters: "Channel Letters Edmonton | LED Storefront Letters | Jassal Signs",
+    pylonsigns: "Pylon Signs Edmonton | Pylon & Monument Signs | Jassal Signs",
+    printmedia: "Commercial Printing Edmonton | Banners & Decals | Jassal Signs",
+    otherproducts: "Specialty & Safety Signs Edmonton | Jassal Signs"
   };
 
   const productSeoDescriptions = {
-    indoorsigns: "Custom indoor signs for Edmonton businesses. Lobby signs, acrylic signs, window graphics, and door signs. Designed and built in-house by Jassal Signs.",
-    outdoorsigns: "Outdoor business signs in Edmonton. Storefront signs, building signs, and exterior signage designed, fabricated, and installed by Jassal Signs.",
-    vehiclewraps: "Professional vehicle wraps in Edmonton. Full wraps, partial wraps, and fleet graphics designed and installed by Jassal Signs. Call (780) 437-7790.",
-    channelletters: "Custom LED channel letters in Edmonton. Illuminated and non-illuminated options for storefronts and building exteriors by Jassal Signs.",
-    pylonsigns: "Custom pylon and monument signs in Edmonton. High-visibility freestanding signs designed, fabricated, and installed by Jassal Signs.",
-    printmedia: "Professional commercial printing in Edmonton. Large format banners, decals, brochures, and business cards. Fast turnaround. Call (780) 437-7790.",
-    otherproducts: "Specialty and safety signage for Edmonton businesses. Custom-fabricated regulatory signs and branded assets by Jassal Signs."
+    indoorsigns: "Lobby, acrylic, wayfinding and office signs for Edmonton businesses, made and installed in-house. Get a free quote: (780) 437-7790.",
+    outdoorsigns: "Storefront, building and exterior business signs, built for Edmonton winters. Design, permits and install. Call (780) 437-7790.",
+    vehiclewraps: "Full and partial vehicle wraps and fleet graphics in Edmonton, printed and installed in-house. Get a free quote: (780) 437-7790.",
+    channelletters: "Front-lit and halo-lit channel letters, designed, permitted and installed in Edmonton. Get a free quote: (780) 437-7790.",
+    pylonsigns: "Custom pylon and monument signs for Edmonton plazas and businesses, from permit to install. Get a free quote: (780) 437-7790.",
+    printmedia: "Large format banners, decals and business print in Edmonton with fast turnaround. Get a free quote: (780) 437-7790.",
+    otherproducts: "Custom safety, regulatory and specialty signage for Edmonton sites and businesses. Get a free quote: (780) 437-7790."
   };
 
   const pageTitle = productSeoTitles[slug] || "Custom Signs in Edmonton, AB | Jassal Signs";
@@ -263,10 +263,11 @@ const ProductPage = ({ slug: propSlug, productData, initialGalleryImages = [] })
 
   return (
     <div className="bg-white text-black font-grotesk overflow-x-hidden">
-      <Head>
-        <title>{pageTitle}</title>
-        <meta name="description" content={pageDesc} />
-        <link rel="canonical" href={`https://www.jassalsignsedm.com/products/${slug}`} />
+      <SeoHead
+        title={pageTitle}
+        description={pageDesc}
+        path={`/products/${slug}`}
+      >
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(productSchema) }}
@@ -308,7 +309,7 @@ const ProductPage = ({ slug: propSlug, productData, initialGalleryImages = [] })
             })
           }}
         />
-      </Head>
+      </SeoHead>
       <CityNavbar />
 
       {/* Cinematic Hero Start */}

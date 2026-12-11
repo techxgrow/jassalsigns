@@ -1,5 +1,5 @@
 import React from "react";
-import Head from "next/head";
+import SeoHead from "@/components/SeoHead";
 import ExpertMediaAgency from "@/components/ExpertMediaAgency";
 import CityNavbar from "@/components/navbar/CityNavbar";
 import OurServices from "@/components/our-services";
@@ -80,15 +80,16 @@ const Home = () => {
 
   return (
     <>
-      <Head>
-        <title>Edmonton Signage Company | Custom Signs & Commercial Printing | Jassal Signs</title>
-        <meta name="description" content="Jassal Signs is Edmonton's premier custom signage company. We design, manufacture, and install storefront signs, vehicle wraps, channel letters, and pylon signs across Calgary, Surrey, Abbotsford, and Alberta." />
-        <link rel="canonical" href="https://www.jassalsignsedm.com" />
+      <SeoHead
+        title="Sign Company Edmonton – Custom Signs & Wraps | Jassal Signs"
+        description="Edmonton sign company for storefront signs, channel letters, pylon signs and vehicle wraps. Design, permits and install in-house. Call (780) 437-7790."
+        path="/"
+      >
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
         />
-      </Head>
+      </SeoHead>
       <CityNavbar />
       <CitySlider cityName={cityName} />
       <Element name="aboutSection" id="aboutSection">

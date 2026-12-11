@@ -1,4 +1,4 @@
-import Head from "next/head";
+import SeoHead from "@/components/SeoHead";
 import CityFooter from "@/components/CityFooter";
 import CityNavbar from "@/components/navbar/CityNavbar";
 import React, { useEffect, useState } from "react";
@@ -21,19 +21,11 @@ const About = () => {
   return (
     <div className="bg-white text-black font-grotesk">
 
-      <Head>
-        <title>Edmonton Signage Company | About Jassal Signs</title>
-
-        <meta
-          name="description"
-          content="Learn about Jassal Signs, a trusted Edmonton signage and commercial printing company providing custom signs, vehicle wraps, storefront signs, and branding solutions for businesses across Alberta."
-        />
-
-        <link
-          rel="canonical"
-          href="https://www.jassalsignsedm.com/about"
-        />
-      </Head>
+      <SeoHead
+        title="Edmonton Signage Company | About Jassal Signs"
+        description="Learn about Jassal Signs, a trusted Edmonton signage and commercial printing company providing custom signs, vehicle wraps, storefront signs, and branding solutions for businesses across Alberta."
+        path="/about"
+      />
 
       <CityNavbar />
 

@@ -3,7 +3,7 @@ import fs from "fs";
 import path from "path";
 import CityNavbar from "@/components/navbar/CityNavbar";
 import CityFooter from "@/components/CityFooter";
-import Head from "next/head";
+import SeoHead from "@/components/SeoHead";
 import { PhotoProvider, PhotoView } from "react-photo-view";
 import "react-photo-view/dist/react-photo-view.css";
 import AOS from "aos";
@@ -64,13 +64,11 @@ const GalleryPage = ({ initialCategories = [], initialImages = [] }) => {
 
   return (
     <>
-      <Head>
-        <title>Signage Portfolio Edmonton | Jassal Signs Work</title>
-        <meta
-          name="description"
-          content="View Jassal Signs' portfolio of custom signage projects across Edmonton and Alberta. Channel letters, vehicle wraps, pylon signs, and more."
-        />
-        <link rel="canonical" href="https://www.jassalsignsedm.com/gallery" />
+      <SeoHead
+        title="Signage Portfolio Edmonton | Jassal Signs Work"
+        description="View Jassal Signs' portfolio of custom signage projects across Edmonton and Alberta. Channel letters, vehicle wraps, pylon signs, and more."
+        path="/gallery"
+      >
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
@@ -94,7 +92,7 @@ const GalleryPage = ({ initialCategories = [], initialImages = [] }) => {
             })
           }}
         />
-      </Head>
+      </SeoHead>
       <CityNavbar />
 
       <div className="pt-32 pb-24 min-h-screen bg-[#fafafa]">
