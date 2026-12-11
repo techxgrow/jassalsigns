@@ -89,17 +89,18 @@ export const data = {
     },
     {
       id: "edmonton-commercial-business-signage-guide",
-      metaDescription: "A complete guide to Edmonton commercial business signage, covering storefront signs, zoning bylaws, permits, and how to maximize ROI in Alberta's retail market.",
-      heading: "The Ultimate Guide to Edmonton Commercial Business Signage",
+      metaDescription: "A business owner's checklist for choosing a storefront sign in Edmonton, covering zoning bylaws, permits, materials, and visibility for local retail.",
+      heading: "Choosing a Storefront Sign in Edmonton: Owner's Checklist",
       category: "Outdoor Signs",
       image: "/images/blog/commercial-signage-combined.webp",
       userImage: "/favicon.png",
       author: "Jassal Signs",
       date: "May 26, 2026",
+      dateModified: "2026-12-11",
       desc: `
         <article style="line-height: 1.8; color: #1a1a1a; font-size: 16px;">
           <p style="margin-bottom: 20px;">
-            Navigating the competitive local market requires a strategic approach to branding, visibility, and commercial zoning laws. For companies establishing or upgrading their retail brick-and-mortar locations, investing in high-impact <a href="/products/outdoorsigns" style="color: #ED1D26; font-weight: bold; text-decoration: underline;">storefront signs</a> is the single most effective way to capture organic foot traffic and convert passing drivers into active customers. In Alberta's capital, your exterior displays serve as a continuous advertisement that communicates your brand identity 24/7.
+            Navigating the competitive local market requires a strategic approach to branding, visibility, and commercial zoning laws. For companies establishing or upgrading their retail brick-and-mortar locations, investing in high-impact storefront signs is the single most effective way to capture organic foot traffic and convert passing drivers into active customers. In Alberta's capital, your exterior displays serve as a continuous advertisement that communicates your brand identity 24/7. If you're ready for a quote, see our <a href="/products/outdoorsigns" style="color: #ED1D26; font-weight: bold; text-decoration: underline;">storefront signs in Edmonton</a> page.
           </p>
           
           <h2 style="font-size: 24px; margin-top: 30px; margin-bottom: 15px; color: #000; font-weight: 700;">Maximizing Roadside Visibility with Custom Pylon Signs</h2>
@@ -126,17 +127,18 @@ export const data = {
     },
     {
       id: "edmonton-vehicle-wraps-fleet-advertising-guide",
-      metaDescription: "Learn how Edmonton vehicle wraps and fleet graphics turn work trucks and vans into low-cost mobile billboards that generate millions of local impressions.",
-      heading: "The Business Owner Guide to Vehicle Wraps & Fleet Graphics",
+      metaDescription: "Find out if fleet wraps are worth it for Edmonton businesses, how mobile advertising lowers cost per impression, and how branded work trucks build trust.",
+      heading: "Fleet Wraps for Edmonton Businesses: Is It Worth It?",
       category: "Vehicle Wraps",
       image: "/images/blog/vehicle-wraps-combined.webp",
       userImage: "/favicon.png",
       author: "Jassal Signs",
       date: "May 26, 2026",
+      dateModified: "2026-12-11",
       desc: `
         <article style="line-height: 1.8; color: #1a1a1a; font-size: 16px;">
           <p style="margin-bottom: 20px;">
-            For local service providers, contractors, and corporate fleets, mobile advertising represents the lowest cost-per-impression marketing channel available today. Investing in professional <a href="/products/vehiclewraps" style="color: #ED1D26; font-weight: bold; text-decoration: underline;">Edmonton vehicle wraps</a> transforms your standard cars, delivery vans, and work trucks into high-visibility mobile billboards that generate millions of local visual impressions every single year.
+            For local service providers, contractors, and corporate fleets, mobile advertising represents the lowest cost-per-impression marketing channel available today. Investing in professional Edmonton vehicle wraps transforms your standard cars, delivery vans, and work trucks into high-visibility mobile billboards that generate millions of local visual impressions every single year. If you're ready for a quote, see our <a href="/products/vehiclewraps" style="color: #ED1D26; font-weight: bold; text-decoration: underline;">fleet wraps in Edmonton</a> page.
           </p>
           
           <h2 style="font-size: 24px; margin-top: 30px; margin-bottom: 15px; color: #000; font-weight: 700;">Building Authority with Fleet Graphics and Truck Wraps</h2>
@@ -154,16 +156,17 @@ export const data = {
     {
       id: "edmonton-channel-letter-signs-guide",
       metaDescription: "Explore channel letter sign costs, front-lit and halo-lit types, City of Edmonton permits, and key tips before ordering illuminated storefront signage.",
-      heading: "Channel Letter Signs in Edmonton: Costs, Types, Permits, and What to Know Before You Order",
+      heading: "How Much Do Channel Letters Cost in Edmonton? (2026 Guide)",
       category: "Channel Letters",
       image: "/gallery/services/channel-sales/channel-jassal-signs.jpeg",
       userImage: "/favicon.png",
       author: "Jassal Signs",
       date: "May 27, 2026",
+      dateModified: "2026-12-11",
       desc: `
         <article style="line-height: 1.8; color: #1a1a1a; font-size: 16px;">
           <p style="margin-bottom: 20px;">
-            <a href="/products/channelletters" style="color: #ED1D26; font-weight: bold; text-decoration: underline;">Channel letters</a> are the sign type most businesses end up wanting once they see them on a competitor's storefront. They're dimensional, illuminated, and built directly onto the building face — the kind of sign that makes a business look established before a customer ever walks through the door. In Edmonton's commercial market, from the busy corridors of 99 Street and Whyte Avenue to suburban plazas in Sherwood Park and St. Albert, channel letters are the most common upgrade businesses make when they're ready to look the part. Here's what you need to know about costs, types, permits, and timelines before you start the conversation.
+            Channel letters are the sign type most businesses end up wanting once they see them on a competitor's storefront. They're dimensional, illuminated, and built directly onto the building face — the kind of sign that makes a business look established before a customer ever walks through the door. In Edmonton's commercial market, from the busy corridors of 99 Street and Whyte Avenue to suburban plazas in Sherwood Park and St. Albert, channel letters are the most common upgrade businesses make when they're ready to look the part. Here's what you need to know about costs, types, permits, and timelines before you start the conversation. If you're ready for a quote, see our <a href="/products/channelletters" style="color: #ED1D26; font-weight: bold; text-decoration: underline;">channel letters in Edmonton</a> page.
           </p>
 
           <h2 style="font-size: 24px; margin-top: 30px; margin-bottom: 15px; color: #000; font-weight: 700;">What Are Channel Letters and How Do They Work?</h2>
@@ -299,16 +302,17 @@ export const data = {
     {
       id: "edmonton-pylon-signs-guide",
       metaDescription: "Learn what pylon signs cost in Edmonton, when your plaza or business needs one, and how structural engineering and Alberta permit approvals work.",
-      heading: "Pylon Signs in Edmonton: What They Cost, When You Need One, and How the Permit Process Works in Alberta",
+      heading: "Pylon Sign Cost & Permits in Edmonton: 2026 Guide",
       category: "Pylon Signs",
       image: "/gallery/services/pylon/pylon.jpeg",
       userImage: "/favicon.png",
       author: "Jassal Signs",
       date: "May 27, 2026",
+      dateModified: "2026-12-11",
       desc: `
         <article style="line-height: 1.8; color: #1a1a1a; font-size: 16px;">
           <p style="margin-bottom: 20px;">
-            If your business is set back from the road, located in a multi-tenant plaza, or trying to compete for attention on a stretch of highway where drivers have two seconds to notice you exist, a <a href="/products/pylonsigns" style="color: #ED1D26; font-weight: bold; text-decoration: underline;">pylon sign</a> is often the most effective signage investment you can make — and one of the most complex to execute properly. In Edmonton and across Alberta, pylon signs require structural engineering, multiple permits, and experienced installation — which means understanding the full picture before you start is not optional. This post covers costs, timelines, permit requirements, and what to look for in a pylon sign company in Edmonton.
+            If your business is set back from the road, located in a multi-tenant plaza, or trying to compete for attention on a stretch of highway where drivers have two seconds to notice you exist, a pylon sign is often the most effective signage investment you can make — and one of the most complex to execute properly. In Edmonton and across Alberta, pylon signs require structural engineering, multiple permits, and experienced installation — which means understanding the full picture before you start is not optional. This post covers costs, timelines, permit requirements, and what to look for in a pylon sign company in Edmonton. If you're ready for a quote, see our <a href="/products/pylonsigns" style="color: #ED1D26; font-weight: bold; text-decoration: underline;">pylon signs in Edmonton</a> page.
           </p>
 
           <h2 style="font-size: 24px; margin-top: 30px; margin-bottom: 15px; color: #000; font-weight: 700;">What Is a Pylon Sign and Does Your Business Actually Need One?</h2>
@@ -444,16 +448,17 @@ export const data = {
     {
       id: "edmonton-indoor-signs-guide",
       metaDescription: "Learn how to choose the right indoor signs in Edmonton, from lobby and acrylic signs to directional wayfinding that elevates your customer experience.",
-      heading: "How to Choose the Right Indoor Signs for Your Business in Edmonton",
+      heading: "How to Choose Indoor Signs for Your Edmonton Office",
       category: "Indoor Signs",
       image: "/gallery/services/indoor/indoor-jassalsigns.webp",
       userImage: "/favicon.png",
       author: "Jassal Signs",
       date: "May 28, 2026",
+      dateModified: "2026-12-11",
       desc: `
         <article style="line-height: 1.8; color: #1a1a1a; font-size: 16px;">
           <p style="margin-bottom: 20px;">
-            Walk into any business that takes its brand seriously and you'll notice it before anyone says a word. The signage inside does the talking — directing customers, reinforcing trust, and making the space feel intentional rather than accidental. For Edmonton businesses competing in busy retail strips, professional office towers, and everything in between, <a href="/products/indoorsigns" style="color: #ED1D26; font-weight: bold; text-decoration: underline;">indoor signage</a> isn't decoration. It's part of the customer experience. The right sign in the right place can make a first-time visitor feel like they've found exactly what they were looking for.
+            Walk into any business that takes its brand seriously and you'll notice it before anyone says a word. The signage inside does the talking — directing customers, reinforcing trust, and making the space feel intentional rather than accidental. For Edmonton businesses competing in busy retail strips, professional office towers, and everything in between, indoor signage isn't decoration. It's part of the customer experience. The right sign in the right place can make a first-time visitor feel like they've found exactly what they were looking for. If you're ready for a quote, see our <a href="/products/indoorsigns" style="color: #ED1D26; font-weight: bold; text-decoration: underline;">indoor signs in Edmonton</a> page.
           </p>
 
           <h2 style="font-size: 24px; margin-top: 30px; margin-bottom: 15px; color: #000; font-weight: 700;">What Indoor Signage Actually Does for Your Business</h2>
@@ -578,16 +583,17 @@ export const data = {
     {
       id: "edmonton-vehicle-wraps-cost-longevity-guide",
       metaDescription: "Find out what vehicle wraps cost in Edmonton, how long cast vinyl wraps last in Alberta's climate, and what to expect during design and installation.",
-      heading: "Vehicle Wraps in Edmonton: What They Cost, How Long They Last, and What to Expect in Alberta",
+      heading: "Vehicle Wrap Cost in Edmonton & How Long Wraps Last",
       category: "Vehicle Wraps",
       image: "/gallery/services/vehicle-wraps/vehicle-wraps.webp",
       userImage: "/favicon.png",
       author: "Jassal Signs",
       date: "May 28, 2026",
+      dateModified: "2026-12-11",
       desc: `
         <article style="line-height: 1.8; color: #1a1a1a; font-size: 16px;">
           <p style="margin-bottom: 20px;">
-            A <a href="/products/vehiclewraps" style="color: #ED1D26; font-weight: bold; text-decoration: underline;">vehicle wrap</a> turns something you're already paying for — your company vehicle — into advertising that works every time you drive it. For Edmonton businesses, where a single service van might cover hundreds of kilometres a week across the city and out to Sherwood Park, Leduc, or Fort Saskatchewan, that exposure adds up fast. But not all wraps are equal, and in Alberta's climate specifically, material choice and installation quality are the two variables that determine whether your wrap looks great for seven years or starts failing in two.
+            A vehicle wrap turns something you're already paying for — your company vehicle — into advertising that works every time you drive it. For Edmonton businesses, where a single service van might cover hundreds of kilometres a week across the city and out to Sherwood Park, Leduc, or Fort Saskatchewan, that exposure adds up fast. But not all wraps are equal, and in Alberta's climate specifically, material choice and installation quality are the two variables that determine whether your wrap looks great for seven years or starts failing in two. If you're ready for a quote, see our <a href="/products/vehiclewraps" style="color: #ED1D26; font-weight: bold; text-decoration: underline;">vehicle wraps in Edmonton</a> page.
           </p>
 
           <h2 style="font-size: 24px; margin-top: 30px; margin-bottom: 15px; color: #000; font-weight: 700;">What Does a Vehicle Wrap Actually Cost in Edmonton?</h2>
@@ -706,16 +712,17 @@ export const data = {
     {
       id: "edmonton-commercial-printing-guide",
       metaDescription: "Discover what commercial print materials Edmonton businesses order most, from trade show banners to decals, typical costs, and how to meet tight deadlines.",
-      heading: "Commercial Printing in Edmonton: What to Order, What It Costs, and How to Get It Done on Time",
+      heading: "Commercial Printing Costs in Edmonton: What to Expect",
       category: "Print Media",
       image: "/gallery/services/printing/printing1-jassalsigns.webp",
       userImage: "/favicon.png",
       author: "Jassal Signs",
       date: "May 28, 2026",
+      dateModified: "2026-12-11",
       desc: `
         <article style="line-height: 1.8; color: #1a1a1a; font-size: 16px;">
           <p style="margin-bottom: 20px;">
-            Printed materials still do things digital can't. A well-made banner stops someone mid-stride at a trade show. For Edmonton businesses preparing for grand openings, trade show season, or everyday marketing, investing in high-quality <a href="/products/printmedia" style="color: #ED1D26; font-weight: bold; text-decoration: underline;">commercial printing</a> isn't an afterthought — it is essential.
+            Printed materials still do things digital can't. A well-made banner stops someone mid-stride at a trade show. For Edmonton businesses preparing for grand openings, trade show season, or everyday marketing, investing in high-quality commercial printing isn't an afterthought — it is essential. If you're ready for a quote, see our <a href="/products/printmedia" style="color: #ED1D26; font-weight: bold; text-decoration: underline;">commercial printing in Edmonton</a> page.
           </p>
 
           <h2 style="font-size: 24px; margin-top: 30px; margin-bottom: 15px; color: #000; font-weight: 700;">What Print Materials Actually Move the Needle for Edmonton Businesses</h2>
@@ -831,16 +838,17 @@ export const data = {
     {
       id: "edmonton-outdoor-signs-permits-costs-guide",
       metaDescription: "Learn about outdoor business signs in Edmonton, including permit requirements, pricing, and weather-resistant materials built for -35°C Alberta winters.",
-      heading: "Outdoor Business Signs in Edmonton: Permits, Costs, and What Actually Lasts Through an Alberta Winter",
+      heading: "Outdoor Sign Permits in Edmonton: Costs & Rules",
       category: "Outdoor Signs",
       image: "/gallery/services/outdoor/outdoor.webp",
       userImage: "/favicon.png",
       author: "Jassal Signs",
       date: "May 28, 2026",
+      dateModified: "2026-12-11",
       desc: `
         <article style="line-height: 1.8; color: #1a1a1a; font-size: 16px;">
           <p style="margin-bottom: 20px;">
-            Your outdoor sign is doing its job 24 hours a day in conditions that aren't forgiving. Edmonton winters regularly hit -35°C, summers push past +30°C, and in between there's UV exposure, freeze-thaw cycling, and enough wind to test anything that isn't built properly. Most businesses thinking about <a href="/products/outdoorsigns" style="color: #ED1D26; font-weight: bold; text-decoration: underline;">outdoor signage</a> focus on design first — what it looks like. The questions that actually determine whether a sign project succeeds are different: what permit do you need, what materials survive Alberta weather long-term, and what does this realistically cost? This post answers all three.
+            Your outdoor sign is doing its job 24 hours a day in conditions that aren't forgiving. Edmonton winters regularly hit -35°C, summers push past +30°C, and in between there's UV exposure, freeze-thaw cycling, and enough wind to test anything that isn't built properly. Most businesses thinking about outdoor signage focus on design first — what it looks like. The questions that actually determine whether a sign project succeeds are different: what permit do you need, what materials survive Alberta weather long-term, and what does this realistically cost? This post answers all three. If you're ready for a quote, see our <a href="/products/outdoorsigns" style="color: #ED1D26; font-weight: bold; text-decoration: underline;">outdoor business signs in Edmonton</a> page.
           </p>
 
           <h2 style="font-size: 24px; margin-top: 30px; margin-bottom: 15px; color: #000; font-weight: 700;">Do You Need a Permit for an Outdoor Sign in Edmonton?</h2>
@@ -959,16 +967,17 @@ export const data = {
     {
       id: "edmonton-commercial-signage-hub-guide",
       metaDescription: "A practical guide to business signs in Edmonton, comparing channel letters, pylon signs, indoor signs, vehicle wraps, costs, and what to expect.",
-      heading: "Business Signs in Edmonton: A Practical Guide to Every Sign Type, Cost, and What to Expect",
+      heading: "Business Signs in Edmonton: A Guide to Every Sign Type",
       category: "Outdoor Signs",
       image: "/gallery/services/channel-sales/channel-outdoor-jassalsigns.jpeg",
       userImage: "/favicon.png",
       author: "Jassal Signs",
       date: "May 28, 2026",
+      dateModified: "2026-12-11",
       desc: `
         <article style="line-height: 1.8; color: #1a1a1a; font-size: 16px;">
           <p style="margin-bottom: 20px;">
-            If you're opening a new location, rebranding an existing business, or just trying to understand why your current signage isn't working as hard as it should, this guide covers the full picture. Edmonton's commercial signage market is competitive — the businesses that stand out aren't necessarily spending more, they're making better decisions about what type of sign to use, where to place it, and who to work with. Here's what you need to know across every major sign category before you commit to anything.
+            If you're opening a new location, rebranding an existing business, or just trying to understand why your current signage isn't working as hard as it should, this guide covers the full picture. Edmonton's commercial signage market is competitive — the businesses that stand out aren't necessarily spending more, they're making better decisions about what type of sign to use, where to place it, and who to work with. Here's what you need to know across every major sign category before you commit to anything. If you're ready for a quote, see our <a href="/products" style="color: #ED1D26; font-weight: bold; text-decoration: underline;">business signs in Edmonton</a> page.
           </p>
 
           <h2 style="font-size: 24px; margin-top: 30px; margin-bottom: 15px; color: #000; font-weight: 700;">Indoor Signs — Where Your Brand Lives Inside the Building</h2>

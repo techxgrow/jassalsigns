@@ -100,7 +100,13 @@ const BlogPage = ({
   return (
     <div>
       <SeoHead
-        title={blogData ? `${blogData.heading} | Jassal Signs` : "Blog | Jassal Signs"}
+        title={
+          blogData
+            ? `${blogData.heading} | Jassal Signs`.length <= 60
+              ? `${blogData.heading} | Jassal Signs`
+              : blogData.heading
+            : "Blog | Jassal Signs"
+        }
         description={
           blogData
             ? blogData.metaDescription ||
@@ -159,8 +165,8 @@ const BlogPage = ({
                     "url": "https://www.jassalsignsedm.com/logo.png"
                   }
                 },
-                "datePublished": getFormattedDate(blogData.date),
-                "dateModified": getFormattedDate(blogData.date)
+                "datePublished": getFormattedDate(blogData.datePublished || blogData.date),
+                "dateModified": getFormattedDate(blogData.dateModified || blogData.date)
               })
             }}
           />
