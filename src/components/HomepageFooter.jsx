@@ -194,7 +194,7 @@ const HomepageFooter = () => {
               <ul className="space-y-2 text-sm text-gray-300 font-medium">
                 <li>
                   <Link
-                    href="/citypage/CALGARY"
+                    href="/citypage/calgary"
                     className="hover:text-white transition-colors"
                   >
                     Calgary

@@ -128,7 +128,7 @@ const ProductsFooter = () => {
             <ul>
               <li>
                 <Link
-                  href="/citypage/CALGARY"
+                  href="/citypage/calgary"
                   className="hover:text-[#ED1D26] text-[16px]"
                 >
                   Calgary
@@ -223,7 +223,7 @@ const ProductsFooter = () => {
           <ul>
             <li>
               <Link
-                href="/citypage/CALGARY"
+                href="/citypage/calgary"
                 className="hover:text-[#ED1D26] text-[16px]"
               >
                 Calgary

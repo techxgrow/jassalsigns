@@ -52,19 +52,6 @@ export function getCityServiceCards(cityName) {
 }
 
 export const cityData = {
-  EDMONTON: {
-    slug: "EDMONTON",
-    name: "Edmonton",
-    province: "AB",
-    live: false,
-    role: "Headquarters",
-    title: "Edmonton Signage Company | Custom Signs & Commercial Printing | Jassal Signs",
-    description: "Jassal Signs is Edmonton's premier full-service signage company. We design, manufacture, and install custom storefront signs, vehicle wraps, channel letters, and pylon signs across Alberta.",
-    address: "9888 47 Ave NW, Edmonton, AB T6E 5P3",
-    phone: "+1 (780) 437-7790",
-    mapEmbed: "https://maps.google.com/maps?q=9888+47+Ave+NW,+Edmonton,+AB+T6E+5P3&t=&z=15&ie=UTF8&iwloc=&output=embed",
-    localContext: "Proudly headquartered in Edmonton on 47 Ave NW. We house our state-of-the-art design, fabrication, and large-format printing equipment in our main facility, serving local business communities near Rogers Place, West Edmonton Mall, and the entire Capital Region."
-  },
   CALGARY: {
     slug: "calgary",
     name: "Calgary",

@@ -223,8 +223,17 @@ const CityFooter = () => {
                 {
                   region: "Alberta",
                   cities: [
-                    { name: "Calgary", path: "/citypage/CALGARY" },
-                    { name: "Edmonton", path: "/citypage/EDMONTON" },
+                    { name: "Edmonton", path: "/" },
+                    { name: "Calgary", path: "/citypage/calgary" },
+                    { name: "Red Deer", path: "/citypage/red-deer" },
+                    { name: "Fort McMurray", path: "/citypage/fort-mcmurray" },
+                    { name: "St. Albert", path: "/citypage/st-albert" },
+                    { name: "Sherwood Park", path: "/citypage/sherwood-park" },
+                    { name: "Spruce Grove", path: "/citypage/spruce-grove" },
+                    { name: "Leduc", path: "/citypage/leduc" },
+                    { name: "Fort Saskatchewan", path: "/citypage/fort-saskatchewan" },
+                    { name: "Stony Plain", path: "/citypage/stony-plain" },
+                    { name: "Beaumont", path: "/citypage/beaumont" },
                   ],
                 },
               ].map((group) => (
@@ -236,13 +245,14 @@ const CityFooter = () => {
                   </h4>
                   <div className="flex flex-wrap gap-x-4 gap-y-2">
                     {group.cities.map((city) => (
-                      <button
+                      <Link
                         key={city.name}
+                        href={city.path}
                         onClick={(e) => handleCityClick(e, city.path)}
                         className="text-gray-400 hover:text-white font-bold text-sm transition-colors"
                       >
                         {city.name}
-                      </button>
+                      </Link>
                     ))}
                   </div>
                 </div>

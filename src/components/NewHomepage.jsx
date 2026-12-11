@@ -32,7 +32,7 @@ const fadeInUp = {
   {
     name: "CALGARY",
     coordinates: ["75%", "34%"],
-    link: "/citypage/CALGARY",
+    link: "/citypage/calgary",
   },
   {
     name: "SACRAMENTO",

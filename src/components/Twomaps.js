@@ -24,7 +24,7 @@ const locations = {
   {
     name: "CALGARY",
     coordinates: [-114.0719, 51.0447],
-    link: "/citypage/CALGARY",
+    link: "/citypage/calgary",
     offset: { x: 0, y: -12 },
   },
 ];

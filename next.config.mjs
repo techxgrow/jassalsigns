@@ -50,6 +50,16 @@ const nextConfig = {
         destination: '/citypage/calgary',
         permanent: true,
       },
+      {
+        source: '/citypage/edmonton',
+        destination: '/',
+        permanent: true,
+      },
+      {
+        source: '/citypage/EDMONTON',
+        destination: '/',
+        permanent: true,
+      },
     ];
   },
   // Add webpack configuration for better font handling
