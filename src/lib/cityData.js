@@ -107,6 +107,48 @@ export const cityData = {
     closingHeading: "Your Alberta Sign Company for Calgary Projects",
     closingBody: "When Calgary businesses want signs built properly by one team from design to installation, they choose Jassal Signs. Tell us what you need, send a photo of your storefront or site, and we'll come back with a design proof and a free, itemized quote. Call (780) 437-7790 or request a quote online.",
   },
+  RED_DEER: {
+    slug: "red-deer",
+    name: "Red Deer",
+    province: "AB",
+    live: true,
+    isAreaPage: true,
+    headerImageFolder: "edmonton",
+    role: "Service Area",
+    title: "Sign Company Red Deer, AB | Custom Signs & Wraps | Jassal Signs",
+    description: "Custom signs for Red Deer businesses: channel letters, storefront and pylon signs and vehicle wraps, built by Jassal Signs. Free quote: (780) 437-7790.",
+    phone: "+1 (780) 437-7790",
+    heroH1: "Sign Company in Red Deer, AB",
+    heroSubtitle: "Channel letters, storefront and pylon signs, vehicle wraps and LED signs for Red Deer businesses, designed and built in-house by Jassal Signs.",
+    introHeading: "Custom Signs for Red Deer Businesses",
+    introBody: "Red Deer sits halfway between Edmonton and Calgary, and its highway businesses, retail centres and industrial service companies all depend on being seen. Jassal Signs builds custom signs for Red Deer businesses, from tall pylon signs that drivers on the QEII can spot from a distance to storefront channel letters and branded fleet vehicles for service companies. We design and fabricate every sign in-house at our shop at 9888 47 Ave NW in Edmonton, about an hour and a half north, then deliver and install in Red Deer. With 20+ years of signage experience in Alberta, we build signs that stay bright and secure through central Alberta winters and summer storms.",
+    howWeWorkHeading: "How We Work With Red Deer Businesses",
+    howWeWorkBody: "Red Deer projects start with your photos and measurements or a site visit, followed by a scaled design proof on a photo of your property. Sign permits in Red Deer are handled by the City of Red Deer, and properties just outside the city fall under Red Deer County, so we confirm which rules apply to your site before preparing the application. We build your sign in our Edmonton shop and schedule installation in Red Deer, with electrical connections made by a certified sign technician or master electrician. Your schedule is confirmed with your quote.",
+    faqs: [
+      {
+        question: "Does Jassal Signs serve Red Deer?",
+        answer: "Yes. We design, build and install signs and vehicle wraps for businesses in Red Deer and the surrounding area, delivered from our Edmonton shop.",
+      },
+      {
+        question: "Who issues sign permits in Red Deer?",
+        answer: "Sign permits inside the city are handled by the City of Red Deer; sites outside city limits fall under Red Deer County. We check which authority applies to your property and prepare the permit application for you.",
+      },
+      {
+        question: "Can you build pylon signs for highway businesses near Red Deer?",
+        answer: "Yes. We build single and multi-tenant pylon signs designed to be seen from the highway, and manage the permits, engineering, foundation and installation.",
+      },
+      {
+        question: "Do you make fleet graphics for Red Deer service companies?",
+        answer: "Yes. We design one master layout and apply it across your trucks, vans and trailers on premium 3M wrap films, so every vehicle matches.",
+      },
+      {
+        question: "How do I get a quote for a sign in Red Deer?",
+        answer: "Send us photos of your building or site, your measurements if you have them, and your logo. We'll reply with a scaled proof and a free, itemized quote, and arrange a site visit for larger projects.",
+      },
+    ],
+    closingHeading: "Your Sign Company for Red Deer Projects",
+    closingBody: "When Red Deer businesses need signs that stand out on busy roads and hold up to central Alberta weather, they choose Jassal Signs. Send us a photo of your storefront or site for a design proof and a free, itemized quote. Call (780) 437-7790 or request a quote online.",
+  },
   SURREY: {
     slug: "SURREY",
     name: "Surrey",
