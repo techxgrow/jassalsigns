@@ -359,6 +359,48 @@ export const cityData = {
     closingHeading: "Your Local Sign Company for Leduc and Nisku",
     closingBody: "When Leduc and Nisku businesses need signs and fleet graphics built by one local team, they choose Jassal Signs. Book a free site visit or send us photos of your building, yard or vehicles for a free, itemized quote. Call (780) 437-7790 or request a quote online.",
   },
+  FORT_SASKATCHEWAN: {
+    slug: "fort-saskatchewan",
+    name: "Fort Saskatchewan",
+    province: "AB",
+    live: true,
+    isAreaPage: true,
+    headerImageFolder: "edmonton",
+    role: "Service Area",
+    title: "Sign Company Fort Saskatchewan | Custom Signs | Jassal Signs",
+    description: "Signs, safety signs and fleet graphics for Fort Saskatchewan businesses and industrial sites, built by Jassal Signs. Free quote: (780) 437-7790.",
+    phone: "+1 (780) 437-7790",
+    heroH1: "Sign Company in Fort Saskatchewan, AB",
+    heroSubtitle: "Storefront and building signs, pylon signs, safety signs and fleet graphics for Fort Saskatchewan businesses and industrial sites, built in-house by Jassal Signs.",
+    introHeading: "Custom Signs for Fort Saskatchewan Businesses",
+    introBody: "Fort Saskatchewan combines a busy local retail and service economy with Alberta's Industrial Heartland, one of Canada's largest petrochemical regions. That means two kinds of sign needs: storefront signs, channel letters and pylon signs for local businesses and plazas, and durable building, safety and site signs plus fleet graphics for the contractors and industrial service companies working nearby. Jassal Signs builds both in-house at our shop at 9888 47 Ave NW in Edmonton, about half an hour away. With 20+ years of signage experience, we choose materials suited to each job, from illuminated storefront letters to reflective aluminum safety signs.",
+    howWeWorkHeading: "How We Work With Fort Saskatchewan Businesses",
+    howWeWorkBody: "Fort Saskatchewan projects usually start with a site visit to measure your building or site, followed by a scaled design proof. Sign permits in Fort Saskatchewan are issued by the City of Fort Saskatchewan, and sites outside city limits may fall under Strathcona or Sturgeon County, so we confirm the right authority before applying. We build your signs in our shop and install them with our own crew, with illuminated signs connected by a certified sign technician or master electrician.",
+    faqs: [
+      {
+        question: "Does Jassal Signs serve Fort Saskatchewan?",
+        answer: "Yes. We design, build and install signs, safety signs and fleet graphics for businesses and industrial sites in and around Fort Saskatchewan.",
+      },
+      {
+        question: "Who issues sign permits in Fort Saskatchewan?",
+        answer: "Signs inside the city are permitted by the City of Fort Saskatchewan; nearby rural and industrial sites may fall under Strathcona County or Sturgeon County. We check which applies to your site and prepare the application.",
+      },
+      {
+        question: "Can you make safety and site signs for industrial projects?",
+        answer: "Yes. We produce safety, regulatory, parking and site signs on aluminum, ACM and reflective materials, and can supply and install posts.",
+      },
+      {
+        question: "Do you wrap vehicles for contractors working in the Industrial Heartland?",
+        answer: "Yes. We wrap and letter trucks, vans and trailers on premium 3M wrap films, including DOT and unit numbers, and match graphics across a whole fleet.",
+      },
+      {
+        question: "Can you build a storefront sign for a Fort Saskatchewan business?",
+        answer: "Yes. We build illuminated channel letters, lightboxes and fascia signs to your landlord's sign criteria and handle the permit and installation.",
+      },
+    ],
+    closingHeading: "Your Local Sign Company for Fort Saskatchewan",
+    closingBody: "When Fort Saskatchewan businesses and industrial contractors need signs built properly by one team, they choose Jassal Signs. Book a free site visit or send us photos of your site for a design proof and a free, itemized quote. Call (780) 437-7790 or request a quote online.",
+  },
   SURREY: {
     slug: "SURREY",
     name: "Surrey",
