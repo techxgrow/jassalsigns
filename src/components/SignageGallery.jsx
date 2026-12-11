@@ -255,7 +255,7 @@ export default function SignageGallery({ limit = 8 }) {
           </span>
           <span className="h-[1px] w-12 bg-red-600"></span>
         </div>
-        <h1
+        <h2
           className="text-5xl md:text-7xl font-black text-[#101828] uppercase tracking-tighter leading-none"
           data-aos="fade-up"
           data-aos-delay="100"
@@ -264,7 +264,7 @@ export default function SignageGallery({ limit = 8 }) {
           <span className="text-transparent bg-clip-text bg-gradient-to-r from-red-600 to-red-400">
             Works
           </span>
-        </h1>
+        </h2>
       </div>
 
       {/* Uniform Grid */}

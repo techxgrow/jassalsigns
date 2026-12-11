@@ -77,9 +77,9 @@ const OurServices = () => {
 
               {/* Text content */}
               <div className="absolute w-full top-0 left-0 h-full flex justify-center items-center flex-col z-20">
-                <h1 className="md:text-5xl text-white text-3xl text-center md:text-left font-extrabold">
+                <h3 className="md:text-5xl text-white text-3xl text-center md:text-left font-extrabold">
                   {item.category}
-                </h1>
+                </h3>
                 <p className="md:text-xl text-lg text-white text-center md:text-left">
                   {item.title}
                 </p>

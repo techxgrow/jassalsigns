@@ -81,6 +81,10 @@ export default function CitySlider({ cityName }) {
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-white to-gray-400">
               SIGNS
             </span>
+            <span className="sr-only">
+              {" "}
+              – Custom Signs, Channel Letters &amp; Vehicle Wraps in Edmonton
+            </span>
           </h1>
 
           <div
@@ -90,6 +94,7 @@ export default function CitySlider({ cityName }) {
           >
             <h2 className="text-xl md:text-3xl font-light tracking-wide text-white mb-2">
               SIGNAGE AND PRINTING SERVICES IN
+              <span className="sr-only">{cityName ? ` ${cityName}` : " Edmonton"}</span>
             </h2>
             {mounted && cityName && (
               <div className="relative">
