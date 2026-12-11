@@ -191,6 +191,48 @@ export const cityData = {
     closingHeading: "Your Sign Company for Fort McMurray Projects",
     closingBody: "When Fort McMurray businesses need signs built for extreme cold and long winter nights, they choose Jassal Signs. Send us photos of your site and your logo, and we'll reply with a design proof and a free, itemized quote. Call (780) 437-7790 or request a quote online.",
   },
+  ST_ALBERT: {
+    slug: "st-albert",
+    name: "St. Albert",
+    province: "AB",
+    live: true,
+    isAreaPage: true,
+    headerImageFolder: "edmonton",
+    role: "Service Area",
+    title: "Sign Company St. Albert | Custom Signs & Wraps | Jassal Signs",
+    description: "Custom signs for St. Albert businesses: storefront signs, channel letters, pylon signs, vehicle wraps and more, minutes from our shop. Free quote: (780) 437-7790.",
+    phone: "+1 (780) 437-7790",
+    heroH1: "Sign Company in St. Albert, AB",
+    heroSubtitle: "Storefront signs, channel letters, pylon signs, indoor signs and vehicle wraps for St. Albert businesses, designed and built in-house by Jassal Signs.",
+    introHeading: "Custom Signs for St. Albert Businesses",
+    introBody: "St. Albert's shopping centres along St. Albert Trail, its downtown shops and its growing business parks are full of businesses competing for attention. Jassal Signs builds custom signs for St. Albert businesses, from illuminated storefront letters and lightboxes to multi-tenant pylon signs, lobby signs and branded work vehicles. Our shop at 9888 47 Ave NW in Edmonton is a short drive away, so site visits, installations and service calls in St. Albert are easy to schedule. With 20+ years of signage experience, and storefront work for brands such as Booster Juice, Famoso Neapolitan Pizzeria and Great Clips, we bring the same quality to every St. Albert project.",
+    howWeWorkHeading: "How We Work With St. Albert Businesses",
+    howWeWorkBody: "For St. Albert projects we usually start with a site visit to measure your storefront or property and check the wall and electrical access. You get a scaled design proof on a photo of your building, and drawings for landlord approval if you lease. Sign permits in St. Albert are issued by the City of St. Albert, which has its own sign rules separate from Edmonton's, and we prepare the application to its requirements. We then build your sign in our shop and install it with our own crew; illuminated signs are connected by a certified sign technician or master electrician.",
+    faqs: [
+      {
+        question: "Does Jassal Signs serve St. Albert?",
+        answer: "Yes. We design, build, install and repair signs and wrap vehicles for businesses across St. Albert, a short drive from our Edmonton shop.",
+      },
+      {
+        question: "Do I need a sign permit in St. Albert?",
+        answer: "Most permanent business signs in St. Albert need a permit from the City of St. Albert, and illuminated signs also need an electrical permit. St. Albert's rules are separate from Edmonton's, and we prepare the application to the City of St. Albert's requirements.",
+      },
+      {
+        question: "Can you do a site visit in St. Albert?",
+        answer: "Yes. Because St. Albert is close to our shop, we can visit to measure your storefront or property, check electrical access and review your landlord's sign criteria before quoting.",
+      },
+      {
+        question: "Can you repair an existing sign in St. Albert?",
+        answer: "Yes. We repair signs of any make, including dark channel letters, failed lightboxes and damaged pylon faces, and can convert older signs to LED.",
+      },
+      {
+        question: "What signs do St. Albert businesses order most?",
+        answer: "Storefront channel letters and lightboxes for retail units, lobby and office signs for professional businesses, pylon and monument signs for plazas and business parks, and vehicle wraps for trades and service companies.",
+      },
+    ],
+    closingHeading: "Your Local Sign Company for St. Albert",
+    closingBody: "When St. Albert businesses want a local sign team that designs, builds and installs everything in-house, they choose Jassal Signs. Book a free site visit or send us a photo of your storefront for a design proof and a free, itemized quote. Call (780) 437-7790 or request a quote online.",
+  },
   SURREY: {
     slug: "SURREY",
     name: "Surrey",
