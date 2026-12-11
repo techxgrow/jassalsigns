@@ -225,7 +225,8 @@ const ProductPage = ({ slug: propSlug, productData, initialGalleryImages = [] })
     channelletters: "Channel Letters Edmonton | LED Signs | Jassal Signs",
     pylonsigns: "Pylon Signs Edmonton | Pylon & Monument Signs | Jassal Signs",
     printmedia: "Commercial Printing Edmonton | Banners & Decals | Jassal Signs",
-    otherproducts: "Specialty & Safety Signs Edmonton | Jassal Signs"
+    otherproducts: "Specialty & Safety Signs Edmonton | Jassal Signs",
+    fleetwraps: "Fleet Wraps Edmonton | Fleet Graphics | Jassal Signs",
   };
 
   const productSeoDescriptions = {
@@ -235,7 +236,8 @@ const ProductPage = ({ slug: propSlug, productData, initialGalleryImages = [] })
     channelletters: "Front-lit, halo-lit and dual-lit channel letters, designed, permitted, built and installed by Jassal Signs in Edmonton. Free quote: (780) 437-7790.",
     pylonsigns: "Custom pylon and monument signs for Edmonton plazas and businesses, from permit to install. Get a free quote: (780) 437-7790.",
     printmedia: "Large format banners, decals and business print in Edmonton with fast turnaround. Get a free quote: (780) 437-7790.",
-    otherproducts: "Custom safety, regulatory and specialty signage for Edmonton sites and businesses. Get a free quote: (780) 437-7790."
+    otherproducts: "Custom safety, regulatory and specialty signage for Edmonton sites and businesses. Get a free quote: (780) 437-7790.",
+    fleetwraps: "Fleet wraps and fleet graphics for Edmonton businesses, designed once and matched across every truck, van and trailer. Free quote: (780) 437-7790.",
   };
 
   const pageTitle = productSeoTitles[slug] || "Custom Signs in Edmonton, AB | Jassal Signs";
@@ -331,7 +333,9 @@ const ProductPage = ({ slug: propSlug, productData, initialGalleryImages = [] })
         <div
           className="absolute inset-0 bg-center bg-cover scale-110 animate-pulse-slow"
           style={{
-            backgroundImage: slug
+            backgroundImage: data.productPage[slug]?.heroImage
+              ? `url('${data.productPage[slug].heroImage}')`
+              : slug
               ? `url(/productsimages/${slug === "printmedia" ? "printmedia.jpg" : `${slug}.webp`})`
               : "none",
           }}
@@ -341,7 +345,9 @@ const ProductPage = ({ slug: propSlug, productData, initialGalleryImages = [] })
           <div
             className="absolute inset-0 bg-center bg-cover opacity-60"
             style={{
-              backgroundImage: slug
+              backgroundImage: data.productPage[slug]?.heroImage
+                ? `url('${data.productPage[slug].heroImage}')`
+                : slug
                 ? `url(/productsimages/${slug === "printmedia" ? "printmedia.jpg" : `${slug}.webp`})`
                 : "none",
             }}
@@ -685,7 +691,7 @@ const ProductPage = ({ slug: propSlug, productData, initialGalleryImages = [] })
                       >
                         <img
                           src={img.src}
-                          alt={`Gallery Image ${indexOfFirstImage + index + 1}`}
+                          alt={img.alt || `Gallery Image ${indexOfFirstImage + index + 1}`}
                           loading="lazy"
                           decoding="async"
                           className="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110"
@@ -905,7 +911,9 @@ export async function getStaticProps({ params }) {
   const folderName = slugToFolder[slug];
   let galleryImages = [];
 
-  if (folderName) {
+  if (Array.isArray(productData.galleryImages) && productData.galleryImages.length > 0) {
+    galleryImages = productData.galleryImages;
+  } else if (folderName) {
     const directoryPath = path.join(
       process.cwd(),
       "public",

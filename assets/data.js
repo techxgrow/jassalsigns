@@ -1928,6 +1928,157 @@ export const data = {
         ],
       },
     },
+    fleetwraps: {
+      heading: "Fleet Wraps & Fleet Graphics in Edmonton",
+      eyebrow: "Edmonton Fleet Graphics Specialists",
+      subHeading: "Jassal Signs designs, prints and installs matching fleet wraps and graphics for Edmonton businesses, from three work vans to full truck and trailer fleets.",
+      heroImage: "/gallery/services/vehicle-wraps/vehicle-wraps2.webp",
+      introHeading: "Commercial Fleet Wraps in Edmonton",
+      introSubheading: "Every vehicle on the road, one consistent brand.",
+      para1: `A fleet wrap puts the same branded graphics on every vehicle your business runs, so customers recognise you whether they see a van in Mill Woods, a truck on the Anthony Henday or a trailer at a job site. Consistent fleet graphics make a company look established and trustworthy, and every vehicle works as advertising with no monthly media cost. At Jassal Signs we build one master design and adapt it to each make and model, print on premium 3M wrap films with protective laminate, and install in our Edmonton shop. With 20+ years of signage experience, we keep your files on record so vehicles added later match the rest of the fleet exactly.`,
+      closingH2Heading: `Your Trusted Fleet Wrap Company in <span class="text-[#ED1D26]">Edmonton</span>`,
+      closingParagraph: `When Edmonton businesses want a fleet that looks as professional as their work, they choose Jassal Signs. We design, print and install fleet wraps and graphics in-house for contractors, delivery companies and trucking fleets across Edmonton, St. Albert, Sherwood Park, Spruce Grove, Leduc, Red Deer and Calgary. Wrapping a single vehicle? See our [vehicle wraps in Edmonton](/products/vehiclewraps) page, or read [Fleet Wraps for Edmonton Businesses: Is It Worth It?](/blogs/edmonton-vehicle-wraps-fleet-advertising-guide) Call (780) 437-7790 for a free fleet quote.`,
+      faqHeading: "Frequently Asked Questions About Fleet Wraps in Edmonton",
+      faqSubheading: "Straight answers on fleet wrap cost, scheduling and durability in Edmonton.",
+      consultationObj: {
+        heading: "Fleet Graphics Solutions for Edmonton Businesses",
+        subHeading: "",
+        bodyIntro: "From partial wraps on a few service vans to full wraps on a trucking fleet, we design, print and install every fleet graphic in-house at our Edmonton shop at 9888 47 Ave NW.",
+        bulletList: [
+          {
+            label: "Full Fleet Wraps",
+            value:
+              "Printed graphics covering each vehicle completely, for the strongest brand presence on the road and full paint protection.",
+          },
+          {
+            label: "Partial Fleet Wraps",
+            value:
+              "Graphics on the sides and rear, blended with the paint colour. A cost-effective way to brand a large fleet.",
+          },
+          {
+            label: "Fleet Lettering & Decals",
+            value:
+              "Cut-vinyl names, logos, phone numbers and unit numbers for a clean, consistent look across every vehicle.",
+          },
+          {
+            label: "Trailer & Truck Box Graphics",
+            value:
+              "Large-format graphics for cargo trailers, semi-trailers and truck boxes, turning big flat sides into rolling billboards.",
+          },
+          {
+            label: "DOT & Unit Numbers",
+            value:
+              "Compliance lettering such as DOT, NSC and unit numbers, applied to the same layout on every vehicle.",
+          },
+          {
+            label: "Fleet Rebranding & Removal",
+            value:
+              "Removing old graphics and applying new branding across the fleet when your business rebrands or replaces vehicles.",
+          },
+        ],
+        faqs: [
+          {
+            question: "How much do fleet wraps cost in Edmonton?",
+            answer:
+              "Fleet wrap cost depends on the number and size of vehicles, how much of each vehicle is covered, and the design. Lettering and partial wraps cost less per vehicle than full wraps. Because the design is created once and reused across the fleet, larger fleets are quoted per vehicle. We give a free, itemized quote for your whole fleet.",
+          },
+          {
+            question: "Can you match graphics across different vehicle makes and models?",
+            answer:
+              "Yes. We build one master design and adjust it to each make and model, so a cargo van, a pickup and a box truck all carry the same branding in the same layout. You approve a proof for each vehicle type before we print.",
+          },
+          {
+            question: "How do you keep our fleet on the road during installation?",
+            answer:
+              "We schedule installs in small groups that suit your operations, so only a few vehicles are off the road at a time. Most full commercial wraps take 2–4 days per vehicle in our shop; lettering is much faster.",
+          },
+          {
+            question: "How long do fleet wraps last in Alberta?",
+            answer:
+              "Fleet wraps on premium 3M wrap film typically last several years. 3M warrants its 2080 wrap film for up to 7 years on vertical surfaces such as doors and sides, and less on horizontal surfaces such as roofs and hoods. Regular hand washing and removing road salt in winter help graphics last longer.",
+          },
+          {
+            question: "Can you add new vehicles to our fleet later?",
+            answer:
+              "Yes. We keep your design files on record, so any vehicle you add later gets the same graphics in the same layout, and your fleet stays consistent as it grows.",
+          },
+          {
+            question: "Can you remove old fleet graphics when we rebrand?",
+            answer:
+              "Yes. We remove old wraps and lettering from factory paint in good condition and apply the new branding. If you're replacing vehicles, we can de-brand the old ones before they're sold.",
+          },
+        ],
+      },
+      industriesObj: {
+        heading: "Fleet Wraps for Every Edmonton Industry",
+        desc: "We brand fleets for trades, service companies, delivery and logistics businesses across Edmonton and the surrounding area. Contractors and home-service companies use fleet graphics to win calls in every neighbourhood they work in, while delivery and trucking companies use them to look professional on every route. Whether you run five vehicles or fifty, we keep your branding consistent as the fleet grows.",
+        industries: [
+          { name: "Electrical Contractors", icon: "Factory" },
+          { name: "Plumbing & HVAC", icon: "Factory" },
+          { name: "Construction & Trades", icon: "Factory" },
+          { name: "Delivery & Courier", icon: "ShoppingBag" },
+          { name: "Trucking & Logistics", icon: "Building2" },
+          { name: "Landscaping & Snow Removal", icon: "Sparkles" },
+          { name: "Cleaning & Janitorial", icon: "Sparkles" },
+          { name: "Food & Beverage Distribution", icon: "Utensils" },
+          { name: "Property Management", icon: "Home" },
+        ],
+      },
+      processObj: {
+        heading: "Our Simple 3-Step Fleet Wrap Process",
+        steps: [
+          {
+            number: "01",
+            title: "Fleet Design",
+            desc: "We create one master design, then adapt it to each make and model in your fleet so every vehicle matches. You approve proofs for each vehicle type before printing.",
+          },
+          {
+            number: "02",
+            title: "In-House Printing",
+            desc: "We print every wrap on premium 3M wrap film with protective laminate at our Edmonton shop, so colours match from the first vehicle to the last.",
+          },
+          {
+            number: "03",
+            title: "Scheduled Installation",
+            desc: "We book installs around your schedule, a few vehicles at a time, so your fleet stays on the road. Most full commercial wraps take 2–4 days per vehicle in our shop.",
+          },
+        ],
+      },
+      galleryImages: [
+        {
+          src: "/gallery/services/vehicle-wraps/vehicle-wraps2.webp",
+          alt: "Wrapped commercial moving box truck with full-colour fleet graphics in the Edmonton area",
+        },
+        {
+          src: "/gallery/services/vehicle-wraps/vehicle-wraps.webp",
+          alt: "Branded enclosed cargo trailer wrap with company logo and phone number in Edmonton",
+        },
+        {
+          src: "/gallery/services/vehicle-wraps/Jassal Signs-Vehicle Wrap (10).webp",
+          alt: "Commercial janitorial service cargo van with partial vinyl wrap and lettering in Edmonton",
+        },
+        {
+          src: "/gallery/services/vehicle-wraps/Jassal Signs-Vehicle Wrap (15).webp",
+          alt: "Commercial semi-truck cab with company logo, GVW lettering and reflective decals in Edmonton",
+        },
+        {
+          src: "/gallery/services/vehicle-wraps/Jassal Signs-Vehicle Wrap (17).webp",
+          alt: "Box truck fleet graphics with custom vinyl lettering during installation in the Edmonton area",
+        },
+        {
+          src: "/gallery/services/vehicle-wraps/Jassal Signs-Vehicle Wrap (21).webp",
+          alt: "Commercial shuttle van with unit number, logo and lettering in the Edmonton area",
+        },
+        {
+          src: "/gallery/services/vehicle-wraps/Jassal Signs-Vehicle Wrap (22).webp",
+          alt: "Mobile tire repair service van with printed vinyl graphics and phone number in Edmonton",
+        },
+        {
+          src: "/gallery/services/vehicle-wraps/Jassal Signs-Vehicle Wrap (28).webp",
+          alt: "Commercial passenger van with yellow partial wrap band and fleet lettering in Edmonton",
+        },
+      ],
+    },
   },
   contactPage: {
     SURREY: {
