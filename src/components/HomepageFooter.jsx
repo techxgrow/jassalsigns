@@ -10,7 +10,7 @@ const HomepageFooter = () => {
         {/* Brand Section (3 cols) */}
         <div className="lg:col-span-3 flex flex-col items-start gap-6">
           <img
-            src="/logo.png"
+            src="/logo.webp"
             alt="Jassal Signs Logo"
             className="h-10 md:h-12 object-contain bg-white/5 p-1 rounded"
           />

@@ -21,31 +21,31 @@ const ProductsListingPage = () => {
       name: "Indoor Signs",
       link: "/products/indoorsigns",
       description: "Enhance your interiors with custom lobby signs, acrylic displays, wall murals, and directional signs.",
-      image: "/citypage/services/indoor-new.png",
+      image: "/citypage/services/indoor-new.webp",
     },
     {
       name: "Outdoor Signs",
       link: "/products/outdoorsigns",
       description: "Make a powerful first impression with durable storefront signs, building signage, and exterior graphics.",
-      image: "/citypage/services/outdoor.png",
+      image: "/citypage/services/outdoor.webp",
     },
     {
       name: "Vehicle Wraps",
       link: "/products/vehiclewraps",
       description: "Turn your vehicle or fleet into a 24/7 mobile billboard with high-quality, professional vinyl wraps.",
-      image: "/citypage/services/vehicle-new.png",
+      image: "/citypage/services/vehicle-new.webp",
     },
     {
       name: "Channel Letters",
       link: "/products/channelletters",
       description: "Make your business name stand out day and night with energy-efficient, custom-fabricated 3D letters.",
-      image: "/citypage/services/Channel.png",
+      image: "/citypage/services/Channel.webp",
     },
     {
       name: "Pylon Signs",
       link: "/products/pylonsigns",
       description: "Command attention from a distance with heavy-duty, highly visible architectural road and highway signs.",
-      image: "/citypage/services/pylon-new.png",
+      image: "/citypage/services/pylon-new.webp",
     },
     {
       name: "Print Media",
@@ -57,7 +57,7 @@ const ProductsListingPage = () => {
       name: "Other Products",
       link: "/products/otherproducts",
       description: "Specialized visual assets including promotional flags, custom decals, safety signage, and custom fabrication.",
-      image: "/citypage/services/other-products-new.png",
+      image: "/citypage/services/other-products-new.webp",
     },
   ];
 
@@ -76,7 +76,7 @@ const ProductsListingPage = () => {
       <section className="relative h-[60vh] flex items-center justify-center overflow-hidden">
         <div
           className="absolute inset-0 bg-cover bg-center"
-          style={{ backgroundImage: `url('/productsbg.jpg')` }}
+          style={{ backgroundImage: `url('/productsbg.webp')` }}
         >
           <div className="absolute inset-0 bg-black/75"></div>
         </div>
@@ -119,6 +119,8 @@ const ProductsListingPage = () => {
                   <img
                     src={item.image}
                     alt={item.name}
+                    loading="lazy"
+                    decoding="async"
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>

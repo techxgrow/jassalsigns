@@ -14,19 +14,19 @@ const ExpertMediaAgency = () => {
       {/* Dynamic Product Gallery Collage Background */}
       <div className="absolute inset-0 grid grid-cols-2 md:grid-cols-5 gap-2 opacity-60 pointer-events-none z-0">
         <div className="w-full h-full overflow-hidden">
-          <img src="/gallery/gl1.jpg" className="w-full h-full object-cover" alt="Storefront Signage" />
+          <img src="/gallery/gl1.webp" width={1080} height={1080} loading="lazy" decoding="async" className="w-full h-full object-cover" alt="Storefront Signage" />
         </div>
         <div className="w-full h-full overflow-hidden">
-          <img src="/gallery/gl2.jpg" className="w-full h-full object-cover" alt="Illuminated Channel Letters" />
+          <img src="/gallery/gl2.webp" width={1024} height={768} loading="lazy" decoding="async" className="w-full h-full object-cover" alt="Illuminated Channel Letters" />
         </div>
         <div className="w-full h-full overflow-hidden">
-          <img src="/gallery/gl3.jpg" className="w-full h-full object-cover" alt="Window Decals" />
+          <img src="/gallery/gl3.jpg" width={1080} height={1080} loading="lazy" decoding="async" className="w-full h-full object-cover" alt="Window Decals" />
         </div>
         <div className="w-full h-full overflow-hidden">
-          <img src="/gallery/gl4.jpg" className="w-full h-full object-cover" alt="Business Signs" />
+          <img src="/gallery/gl4.webp" width={1600} height={1000} loading="lazy" decoding="async" className="w-full h-full object-cover" alt="Business Signs" />
         </div>
         <div className="w-full h-full overflow-hidden">
-          <img src="/gallery/services/channel-sales/channel-jassal-signs.jpeg" className="w-full h-full object-cover" alt="Illuminated Channel Letters" />
+          <img src="/gallery/services/channel-sales/channel-jassal-signs.jpeg" width={836} height={681} loading="lazy" decoding="async" className="w-full h-full object-cover" alt="Illuminated Channel Letters" />
         </div>
       </div>
 

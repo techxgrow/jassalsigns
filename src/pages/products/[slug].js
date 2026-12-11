@@ -318,7 +318,9 @@ const ProductPage = ({ slug: propSlug, productData, initialGalleryImages = [] })
         <div
           className="absolute inset-0 bg-center bg-cover scale-110 animate-pulse-slow"
           style={{
-            backgroundImage: slug ? `url(/productsimages/${slug}.png)` : "none",
+            backgroundImage: slug
+              ? `url(/productsimages/${slug === "printmedia" ? "printmedia.jpg" : `${slug}.webp`})`
+              : "none",
           }}
         >
           {/* Fallback for image loading or mobile specific */}
@@ -327,7 +329,7 @@ const ProductPage = ({ slug: propSlug, productData, initialGalleryImages = [] })
             className="absolute inset-0 bg-center bg-cover opacity-60"
             style={{
               backgroundImage: slug
-                ? `url(/productsimages/${slug}.png)`
+                ? `url(/productsimages/${slug === "printmedia" ? "printmedia.jpg" : `${slug}.webp`})`
                 : "none",
             }}
           ></div>
@@ -704,6 +706,7 @@ const ProductPage = ({ slug: propSlug, productData, initialGalleryImages = [] })
                           src={img.src}
                           alt={`Gallery Image ${indexOfFirstImage + index + 1}`}
                           loading="lazy"
+                          decoding="async"
                           className="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110"
                         />
                         {/* Premium Glass Hover Overlay */}
@@ -945,7 +948,15 @@ export async function getStaticProps({ params }) {
         const imageFiles = files.filter((file) =>
           /\.(jpg|jpeg|png|gif|webp)$/i.test(file)
         );
-        galleryImages = imageFiles.map((file) => ({
+        const preferredByBase = new Map();
+        for (const file of imageFiles) {
+          const base = file.replace(/\.(jpg|jpeg|png|gif|webp)$/i, "");
+          const existing = preferredByBase.get(base);
+          if (!existing || /\.webp$/i.test(file)) {
+            preferredByBase.set(base, file);
+          }
+        }
+        galleryImages = Array.from(preferredByBase.values()).map((file) => ({
           src: `/gallery/services/${folderName}/${file}`,
         }));
       }

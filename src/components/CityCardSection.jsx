@@ -20,13 +20,13 @@ const placesData = [
   {
     name: "ABBOTSFORD",
     desc: "A stunning Gothic cathedral with historical significance.",
-    image: "/citycard/abbotsford.jpg",
+    image: "/citycard/abbotsford.webp",
     icon: "icofont-church",
   },
   {
     name: "EDMONTON",
     desc: "A stunning Gothic cathedral with historical significance.",
-    image: "/citycard/edmonton.jpg",
+    image: "/citycard/edmonton.webp",
     icon: "icofont-church",
   },
   {

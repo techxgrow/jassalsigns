@@ -18,7 +18,7 @@ const TABS = [
     icon: 'linearicons-heart',
     heading: 'VEHICLE WRAPS',
     text: "Branded Vehicles are one of the most effective ways of growing your brand. Make an impact in your community with custom vehicle wraps for your commercial vehicles.",
-    image: '/services/vehiclewraps2.jpg',
+    image: '/services/vehiclewraps2.webp',
   },
   {
     title: 'PRINT MEDIA',
@@ -32,7 +32,7 @@ const TABS = [
     icon: 'linearicons-couch',
     heading: 'OUTDOOR SIGNS',
     text: "Improve Customer experience and make your premises safer with professional indoor signs. Mega Signs is the one stop shop for all your Indoor Signage.",
-    image: '/services/outdoorsigns.jpg',
+    image: '/services/outdoorsigns.webp',
   },
   {
     title: 'CHANNEL LETTERS',
@@ -46,7 +46,7 @@ const TABS = [
     icon: 'linearicons-couch',
     heading: 'PYLON SIGNS',
     text: "Grow Brand Awareness, generate leads from afar and become a local landmark with signage that towers above the competition.",
-    image: '/services/pylonsigns.jpg',
+    image: '/services/pylonsigns.webp',
   },
 ];
 

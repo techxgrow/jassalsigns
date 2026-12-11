@@ -166,7 +166,13 @@ const CityNavbar = () => {
       <div className="md:max-w-[85vw] max-w-[90vw] mx-auto flex items-center justify-between py-4 px-6 md:px-0">
         {/* Logo */}
         <Link href="/">
-          <img src={logo.src} className="w-[200px]" alt="Logo" />
+          <img
+            src={logo.src}
+            width={logo.width}
+            height={logo.height}
+            className="w-[200px]"
+            alt="Logo"
+          />
         </Link>
 
         {/* Mobile Menu Button */}

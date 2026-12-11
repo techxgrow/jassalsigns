@@ -74,7 +74,7 @@ const CityFooter = () => {
   return (
     <footer className="relative bg-[#0a0a0a] text-white pt-24 pb-12 px-6 overflow-hidden">
       {/* Texture Background Overlay */}
-      <div className="absolute inset-0 opacity-[0.03] pointer-events-none bg-[url('/footer-bg.png')] bg-repeat bg-center"></div>
+      <div className="absolute inset-0 opacity-[0.03] pointer-events-none bg-[url('/footer-bg.webp')] bg-repeat bg-center"></div>
 
       <div className="relative z-10 mx-auto max-w-7xl">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-16 lg:gap-8">
@@ -83,6 +83,10 @@ const CityFooter = () => {
             <Link href="/" className="inline-block">
               <img
                 src={logo.src}
+                width={logo.width}
+                height={logo.height}
+                loading="lazy"
+                decoding="async"
                 alt="Jassal Signs Logo"
                 className="h-16 w-auto brightness-110"
               />

@@ -33,12 +33,20 @@ export default function handler(req, res) {
   try {
     if (fs.existsSync(directoryPath)) {
       const files = fs.readdirSync(directoryPath);
-      // Filter out non-image files (like .DS_Store)
+      // Filter out non-image files (like .DS_Store) and prefer .webp when available
       const imageFiles = files.filter((file) =>
         /\.(jpg|jpeg|png|gif|webp)$/i.test(file),
       );
+      const preferredByBase = new Map();
+      for (const file of imageFiles) {
+        const base = file.replace(/\.(jpg|jpeg|png|gif|webp)$/i, "");
+        const existing = preferredByBase.get(base);
+        if (!existing || /\.webp$/i.test(file)) {
+          preferredByBase.set(base, file);
+        }
+      }
 
-      const images = imageFiles.map((file) => ({
+      const images = Array.from(preferredByBase.values()).map((file) => ({
         src: `/gallery/services/${folderName}/${file}`,
       }));
 

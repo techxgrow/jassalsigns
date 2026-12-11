@@ -210,7 +210,7 @@ export default function NewHomepage() {
           loop
           muted
           playsInline
-          poster="/fallback.png"
+          poster="/fallback.webp"
           className="absolute top-0 left-0 w-full h-full object-cover opacity-50 scale-105"
           src="/background.mov"
         />
@@ -232,7 +232,7 @@ export default function NewHomepage() {
         className="relative z-40 max-w-[1600px] mx-auto px-6 pt-6 flex justify-between items-center"
       >
         {/* Logo or Brand Mark */}
-        <img src="/logo.png" className="h-10 opacity-90" alt="Jassal Signs" />
+        <img src="/logo.webp" className="h-10 opacity-90" alt="Jassal Signs" />
 
         {/* Mobile Menu Button */}
         <button

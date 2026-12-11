@@ -42,7 +42,7 @@ const Home = () => {
       designation: "Founder, Startup Hub",
       comments:
         "Throughout the whole buying experience from walking in with no vision to walking out with the most eye catching sign, Jassal Signs was like no other when it comes to customer service. I was treated like family, not a customer, which I was surprised about as most competitors don't give this level of care. ",
-      src: "/products/product1.jpg",
+      src: "/products/product1.webp",
       rating: 5,
     },
   ];

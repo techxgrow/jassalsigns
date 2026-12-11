@@ -10,17 +10,17 @@ import "swiper/css/pagination";
 
 const slides = [
   {
-    image: "/slider/slider-image1.jpg",
+    image: "/slider/slider-image1.webp",
     title: "JASSAL SIGNS SIGNAGE SERVICES",
     link: "#",
   },
   {
-    image: "/slider/slider-image2.jpg",
+    image: "/slider/slider-image2.webp",
     title: "JASSAL SIGNS SIGNAGE SERVICES",
     link: "#",
   },
   {
-    image: "/slider/slider-image3.jpg",
+    image: "/slider/slider-image3.webp",
     title: "JASSAL SIGNS SIGNAGE SERVICES",
     link: "#",
   },

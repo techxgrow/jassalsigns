@@ -217,7 +217,7 @@ const BlogPage = ({
       <div
         className="relative bg-no-repeat bg-bottom bg-cover text-white flex justify-center items-center "
         style={{
-          backgroundImage: "url('/blogsbg.jpg')",
+          backgroundImage: "url('/blogsbg.webp')",
           height: '400px',
         }}
       >
@@ -241,7 +241,7 @@ const BlogPage = ({
               />
               {/* Elegant Branding Logo Watermark */}
               <div className="absolute bottom-4 right-4 bg-white/95 backdrop-blur-sm px-3 py-1.5 rounded-xl shadow-lg border border-gray-100/50 flex items-center justify-center">
-                <img src="/logo.png" alt="Jassal Signs" className="h-7 w-auto object-contain" />
+                <img src="/logo.webp" width={963} height={259} alt="Jassal Signs" className="h-7 w-auto object-contain" />
               </div>
             </div>
             <div className="flex-1 flex flex-col justify-start gap-4 py-5">
@@ -267,7 +267,7 @@ const BlogPage = ({
           {/* Author Info */}
           <div className="flex items-center justify-between pt-5 mt-10 text-gray-600 text-sm">
             <div className="flex items-center gap-3">
-              <img src={`${blogData?.userImage || '/favicon.png'}`} className="w-12 h-12 rounded-full object-cover" alt="Author" />
+              <img src={`${blogData?.userImage || '/favicon.png'}`} loading="lazy" decoding="async" className="w-12 h-12 rounded-full object-cover" alt="Author" />
               <div>
                 <p className="font-semibold text-xl text-black">{blogData?.author || "Jassal Signs"}</p>
                 <p className="text-[18px]">{blogData?.date ? `Posted on ${blogData.date}` : "Posted on May 26, 2026"}</p>
@@ -289,7 +289,7 @@ const BlogPage = ({
                   className='grid grid-cols-[35%_65%] my-4 cursor-pointer'
                   onClick={() => router.push(`/blogs/${blog.id}`)}
                 >
-                  <img src={`${blog.image}`} alt='image' className='rounded-md' />
+                  <img src={`${blog.image}`} loading="lazy" decoding="async" alt='image' className='rounded-md' />
                   <h4 className='text-xl pl-2 text-black'>{blog.heading}</h4>
                 </li>
               ))

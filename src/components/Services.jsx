@@ -78,7 +78,7 @@ const Services = () => {
           Discover the Difference a Well-Crafted Sign Can Make
         </h2> */}
         <Link href="/" className="mx-auto">
-          <img src="/logo.png" className="w-[280px]" alt="Logo" />
+          <img src="/logo.webp" className="w-[280px]" alt="Logo" />
         </Link>
       </div>
 

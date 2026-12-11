@@ -162,6 +162,7 @@ const GalleryPage = ({ initialCategories = [], initialImages = [] }) => {
                           src={img.src}
                           alt={`${img.categoryName} Work ${index + 1}`}
                           loading="lazy"
+                          decoding="async"
                           className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
                         />
                         {/* Overlay */}
@@ -290,8 +291,16 @@ export async function getStaticProps() {
         const imageFiles = files.filter((file) =>
           /\.(jpg|jpeg|png|gif|webp)$/i.test(file),
         );
+        const preferredByBase = new Map();
+        for (const file of imageFiles) {
+          const base = file.replace(/\.(jpg|jpeg|png|gif|webp)$/i, "");
+          const existing = preferredByBase.get(base);
+          if (!existing || /\.webp$/i.test(file)) {
+            preferredByBase.set(base, file);
+          }
+        }
 
-        imageFiles.forEach((file) => {
+        Array.from(preferredByBase.values()).forEach((file) => {
           images.push({
             src: `/gallery/services/${category.folder}/${file}`,
             category: category.id,

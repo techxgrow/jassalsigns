@@ -6,7 +6,7 @@ const FranchiseHero = () => {
     <section className="relative min-h-[60vh] md:min-h-[85vh] flex items-center justify-center overflow-hidden pt-24 md:pt-32">
       <div
         className="absolute inset-0 bg-cover bg-center"
-        style={{ backgroundImage: "url('/extraImages/franchise.jpg')" }}
+        style={{ backgroundImage: "url('/extraImages/franchise.webp')" }}
       >
         <div className="absolute inset-0 bg-black/60"></div>
         {/* Subtle World Map Overlay */}

@@ -91,7 +91,13 @@ const ProductNavbar = () => {
       <div className="md:max-w-[85vw]  mx-auto flex items-center justify-between py-4 px-6 md:px-0">
         {/* Logo */}
         <Link href="/">
-          <img src="/logo.png" className="w-[140px]" alt="Logo" />
+          <img
+            src="/logo.webp"
+            width={963}
+            height={259}
+            className="w-[140px]"
+            alt="Logo"
+          />
         </Link>
 
         {/* Mobile Menu Button */}

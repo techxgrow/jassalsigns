@@ -13,32 +13,32 @@ const OurServices = () => {
 
   const portfolioItems = [
     {
-      imgSrc: "/citypage/services/indoor-new.png",
+      imgSrc: "/citypage/services/indoor-new.webp",
       category: "INDOOR SIGNS",
       title: "We make sure your message meets the masses.",
       link: "/products/indoorsigns",
     },
     {
-      imgSrc: "/citypage/services/outdoor.png",
+      imgSrc: "/citypage/services/outdoor.webp",
       category: "OUTDOOR SIGNS",
       title: "We make sure your message meets the masses.",
       link: "/products/outdoorsigns",
     },
     {
-      imgSrc: "/citypage/services/vehicle-new.png",
+      imgSrc: "/citypage/services/vehicle-new.webp",
       category: "VEHICLE WRAPS",
       title: "Transform your vehicle with Jassal Signs!",
       link: "/products/vehiclewraps",
     },
     {
-      imgSrc: "/citypage/services/Channel.png",
+      imgSrc: "/citypage/services/Channel.webp",
       category: "CHANNEL LETTERS",
       title: "Shine bright with custom Channel Letters by Jassal Signs",
       link: "/products/channelletters",
     },
 
     {
-      imgSrc: "/citypage/services/pylon-new.png",
+      imgSrc: "/citypage/services/pylon-new.webp",
       category: "PYLON SIGNS",
       title: "Stand tall with impactful Pylon Signs by Jassal Signs",
       link: "/products/pylonsigns",
@@ -50,7 +50,7 @@ const OurServices = () => {
       link: "/products/printmedia",
     },
     {
-      imgSrc: "/citypage/services/other-products-new.png",
+      imgSrc: "/citypage/services/other-products-new.webp",
       category: "OTHER PRODUCTS & SPECIALIZED SIGNAGE",
       title:
         "Beyond the standard custom-fabricated brand assets and regulatory tools.",
