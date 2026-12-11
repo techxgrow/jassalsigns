@@ -1578,9 +1578,10 @@ export const data = {
       introHeading: "Custom Indoor Signs in Edmonton",
       introSubheading: "Make a Lasting Impression, Inside Out.",
       para1: `The interior of your business is where your brand comes to life. Custom indoor signs aren't just decoration — they signal professionalism, build trust, and shape the customer experience from the moment someone walks through your door. At Jassal Signs, Edmonton's trusted interior sign company, we use premium materials including brushed aluminum, high-grade acrylic, and durable vinyl to ensure your office, clinic, or retail store makes a world-class first impression.`,
-      para2: `We offer a wide variety of indoor sign solutions tailored to your Edmonton business space — including acrylic signs, wall decals, directory boards, 3D logo displays, and more. Every piece is designed to complement your interior while reinforcing your brand identity. That’s our quality guarantee.`,
       closingH2Heading: `Your Trusted Indoor Sign Company in <span class="text-[#ED1D26]">Edmonton</span>`,
-      closingParagraph: `When it comes to indoor signage in Edmonton, Jassal Signs is the name businesses rely on. From lobby signs and reception displays to wall graphics and wayfinding systems, we design, fabricate, and install everything in-house — so there’s no delay and no compromise on quality. With over 20+ years of signage experience serving Alberta businesses, we bring the same level of craftsmanship to a single office sign as we do to a full interior signage package for a new location. If you’ve been searching for a trusted indoor sign maker near you in Edmonton, the answer is right here.`,
+      closingParagraph: `When it comes to indoor signage in Edmonton, Jassal Signs is the name businesses rely on. From lobby signs and reception displays to wall graphics and wayfinding systems, we design, fabricate, and install everything in-house — so there’s no delay and no compromise on quality. With over 20+ years of signage experience serving Alberta businesses, we bring the same level of craftsmanship to a single office sign as we do to a full interior signage package for a new location. Brands we have created interior graphics for include Quesada Burritos & Tacos. If you’ve been searching for a trusted indoor sign maker near you in Edmonton, the answer is right here. Planning a new office or clinic? Read our guide, [How to Choose Indoor Signs for Your Edmonton Office](/blogs/edmonton-indoor-signs-guide), or call (780) 437-7790 for a free quote.`,
+      faqHeading: "Frequently Asked Questions About Indoor Signs in Edmonton",
+      faqSubheading: "Straight answers on indoor sign cost, materials and installation in Edmonton.",
       consultationObj: {
         heading: "Indoor Signage Solutions for Edmonton Businesses",
         subHeading: "",
@@ -1621,7 +1622,7 @@ export const data = {
           {
             question: "How much do indoor signs cost in Edmonton?",
             answer:
-              "Indoor sign pricing in Edmonton varies by material, size, and complexity. Basic vinyl lettering or printed foam board signs start around $150–$400. Acrylic lobby signs with dimensional lettering typically range from $800–$3,000. Backlit or illuminated indoor displays can run $2,500–$8,000+. Jassal Signs provides free itemized quotes for businesses in Edmonton, Sherwood Park, St. Albert, and across Alberta.",
+              "The cost of indoor signs depends on your requirements: size, material, lighting and installation, from simple vinyl lettering to dimensional acrylic or illuminated lobby signs. We focus on quality materials at real value for money, and give free, itemized quotes for businesses in Edmonton, Sherwood Park, St. Albert and across Alberta.",
           },
           {
             question: "What is the best type of indoor sign for a professional office or clinic?",
@@ -1631,7 +1632,7 @@ export const data = {
           {
             question: "Can I get custom indoor signs made if I already have a logo and brand guidelines?",
             answer:
-              "Yes. If you have existing brand files — logo, fonts, colour codes — Jassal Signs works directly from those to ensure your indoor signage matches your brand exactly. If you're starting fresh or don't have print-ready files, their in-house design team builds everything from scratch.",
+              "Yes. If you have existing brand files — logo, fonts, colour codes — Jassal Signs works directly from those to ensure your indoor signage matches your brand exactly. If you're starting fresh or don't have print-ready files, our in-house design team builds everything from scratch.",
           },
           {
             question: "Do indoor signs require installation, or can I put them up myself?",
@@ -1646,7 +1647,7 @@ export const data = {
           {
             question: "Can Jassal Signs create a complete interior signage package for a new business opening?",
             answer:
-              "Yes — and this is one of the most common requests they handle. A complete interior package typically includes a lobby or reception sign, wayfinding and directional signs, room ID signs, window graphics, and branded wall displays. Jassal Signs coordinates the full package as a single project for businesses opening across Edmonton and Alberta, so everything matches and installs on the same schedule.",
+              "Yes — and this is one of the most common requests we handle. A complete interior package typically includes a lobby or reception sign, wayfinding and directional signs, room ID signs, window graphics, and branded wall displays. Jassal Signs coordinates the full package as a single project for businesses opening across Edmonton and Alberta, so everything matches and installs on the same schedule.",
           },
         ],
       },
