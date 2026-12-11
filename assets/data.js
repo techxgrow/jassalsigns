@@ -2373,6 +2373,157 @@ export const data = {
         },
       ],
     },
+    wallgraphics: {
+      heading: "Wall Graphics & Murals in Edmonton",
+      eyebrow: "Edmonton Wall Graphics Specialists",
+      subHeading: "Jassal Signs designs, prints and installs custom wall graphics, murals and large format prints for Edmonton offices, restaurants, stores and clinics.",
+      heroImage: "/gallery/services/printing/IMG-20220322-WA0015.webp",
+      introHeading: "Custom Wall Graphics and Large Format Printing in Edmonton",
+      introSubheading: "Turn blank walls into your brand.",
+      para1: `Wall graphics are large printed vinyl graphics applied directly to interior or exterior walls, from a logo wall in a reception area to a floor-to-ceiling mural in a restaurant. They change the look of a space quickly, cost far less than painted murals, and can be replaced when your branding or promotions change. At Jassal Signs we print in-house on large format printers, colour-matched to your brand, and install with wall-safe vinyl made for the surface. With 20+ years of signage experience, we've produced interior graphics for brands such as Quesada Burritos & Tacos.`,
+      closingH2Heading: `Your Trusted Wall Graphics Company in <span class="text-[#ED1D26]">Edmonton</span>`,
+      closingParagraph: `When Edmonton businesses want to transform their space, they choose Jassal Signs. We design, print and install wall graphics, murals and large format prints in-house for clients across Edmonton, St. Albert, Sherwood Park, Spruce Grove, Leduc, Red Deer and Calgary. See also our [indoor signs in Edmonton](/products/indoorsigns) and [commercial printing in Edmonton](/products/printmedia) pages, or call (780) 437-7790 for a free quote.`,
+      faqHeading: "Frequently Asked Questions About Wall Graphics in Edmonton",
+      faqSubheading: "Straight answers on wall graphic cost, materials and removal in Edmonton.",
+      consultationObj: {
+        heading: "Wall Graphic Solutions for Edmonton Businesses",
+        subHeading: "",
+        bodyIntro: "From a single feature wall to a full interior brand rollout, we design, print and install every wall graphic in-house at our Edmonton shop at 9888 47 Ave NW.",
+        bulletList: [
+          {
+            label: "Full Wall Murals",
+            value:
+              "Floor-to-ceiling printed murals for restaurants, gyms, offices and retail spaces.",
+          },
+          {
+            label: "Logo & Feature Walls",
+            value:
+              "Branded walls for reception areas and boardrooms that make an instant impression.",
+          },
+          {
+            label: "Cut Vinyl Wall Lettering",
+            value:
+              "Mission statements, values and wayfinding in cut vinyl for a painted-on look.",
+          },
+          {
+            label: "Window Graphics & Privacy Film",
+            value:
+              "Printed window graphics, frosted film and see-through perforated vinyl.",
+          },
+          {
+            label: "Large Format Prints & Posters",
+            value:
+              "Large posters, menu boards and display graphics printed in-house.",
+          },
+          {
+            label: "Floor Graphics",
+            value:
+              "Durable, slip-resistant printed floor graphics for promotions and directions.",
+          },
+        ],
+        faqs: [
+          {
+            question: "How much do wall graphics cost in Edmonton?",
+            answer:
+              "Wall graphic cost depends on the size of the wall, the material, the design work and installation. Cut-vinyl lettering costs less than a full printed mural. We give a free, itemized quote after measuring your space.",
+          },
+          {
+            question: "Are wall graphics removable?",
+            answer:
+              "Yes. We can use removable vinyl for graphics you plan to change, such as promotions, or permanent vinyl for long-term branding. Removable vinyl comes off cleanly from most properly cured painted walls.",
+          },
+          {
+            question: "What walls can wall graphics go on?",
+            answer:
+              "Most smooth, painted interior walls work well, as do glass, metal and smooth exterior surfaces. Heavily textured walls, brick and fresh paint need special materials or more curing time, so we check the surface before recommending a vinyl.",
+          },
+          {
+            question: "What's the difference between a wall mural and wall decals?",
+            answer:
+              "A wall mural is a large printed image covering most or all of a wall. Wall decals are smaller cut or printed graphics such as logos, lettering or shapes. Murals change the feel of a whole room; decals add branding or messages.",
+          },
+          {
+            question: "Can you match our brand colours?",
+            answer:
+              "Yes. We colour-match to your brand guidelines, Pantone or hex codes, and can print a sample on the chosen material for approval on larger projects.",
+          },
+          {
+            question: "How long does a wall graphics project take?",
+            answer:
+              "Timing depends on the size of the project and the design work. We confirm a ready date with your proof, and can install outside business hours to avoid disrupting your customers.",
+          },
+        ],
+      },
+      industriesObj: {
+        heading: "Wall Graphics for Every Edmonton Business",
+        desc: "We produce wall graphics for restaurants, offices, retailers, gyms and clinics across Edmonton and the surrounding area. Restaurants use murals to create atmosphere and tell their story; offices use logo walls and value statements to reflect their culture; and retailers use large format graphics to refresh promotions without renovating.",
+        industries: [
+          { name: "Restaurants & Cafés", icon: "Utensils" },
+          { name: "Corporate Offices", icon: "Building2" },
+          { name: "Retail Stores", icon: "ShoppingBag" },
+          { name: "Gyms & Fitness Studios", icon: "Dumbbell" },
+          { name: "Medical & Dental Clinics", icon: "Stethoscope" },
+          { name: "Schools & Daycares", icon: "GraduationCap" },
+          { name: "Salons & Spas", icon: "Sparkles" },
+          { name: "Hotels & Hospitality", icon: "Building2" },
+          { name: "Showrooms", icon: "ShoppingBag" },
+        ],
+      },
+      processObj: {
+        heading: "Our Simple 3-Step Wall Graphics Process",
+        steps: [
+          {
+            number: "01",
+            title: "Design & Measure",
+            desc: "We measure your walls, check the surface and create a design to scale, shown on a photo of your space for approval.",
+          },
+          {
+            number: "02",
+            title: "In-House Printing",
+            desc: "We print on large format printers at our Edmonton shop, using wall-rated vinyl and laminate matched to your surface and traffic.",
+          },
+          {
+            number: "03",
+            title: "Professional Installation",
+            desc: "Our installers apply your graphics smooth, straight and aligned across panels. We confirm a ready date with your proof.",
+          },
+        ],
+      },
+      galleryImages: [
+        {
+          src: "/gallery/services/printing/IMG-20220322-WA0015.webp",
+          alt: "Full-wall custom printed restaurant mural and brand lettering in the Edmonton area",
+        },
+        {
+          src: "/gallery/services/printing/IMG-20220322-WA0014.webp",
+          alt: "Custom printed wall graphics along a restaurant corridor in Edmonton",
+        },
+        {
+          src: "/gallery/services/printing/IMG-20220322-WA0016.webp",
+          alt: "Large-format printed restaurant wall mural with custom typography in Edmonton",
+        },
+        {
+          src: "/gallery/services/printing/IMG-20220611-WA0143.webp",
+          alt: "Full-wall printed food photography and logo graphic inside a restaurant in Edmonton",
+        },
+        {
+          src: "/gallery/services/printing/IMG-20220620-WA0032.webp",
+          alt: "Full-coverage printed storefront window graphics in the Edmonton area",
+        },
+        {
+          src: "/gallery/services/printing/20190628_141342.webp",
+          alt: "Large-format printed Canadian cities typography wall mural in an Edmonton office",
+        },
+        {
+          src: "/gallery/services/printing/printing1-jassalsigns.webp",
+          alt: "Large-format printed indoor sports wall mural and display graphic in Edmonton",
+        },
+        {
+          src: "/gallery/services/indoor/indoor-jassalsigns.webp",
+          alt: "Custom cut vinyl wall lettering and branded interior graphics in an Edmonton pharmacy",
+        },
+      ],
+    },
   },
   contactPage: {
     SURREY: {
