@@ -223,17 +223,8 @@ const CityFooter = () => {
                 {
                   region: "Alberta",
                   cities: [
-                    { name: "Edmonton", path: "/" },
-                    { name: "Calgary", path: "/citypage/calgary" },
-                    { name: "Red Deer", path: "/citypage/red-deer" },
-                    { name: "Fort McMurray", path: "/citypage/fort-mcmurray" },
-                    { name: "St. Albert", path: "/citypage/st-albert" },
-                    { name: "Sherwood Park", path: "/citypage/sherwood-park" },
-                    { name: "Spruce Grove", path: "/citypage/spruce-grove" },
-                    { name: "Leduc", path: "/citypage/leduc" },
-                    { name: "Fort Saskatchewan", path: "/citypage/fort-saskatchewan" },
-                    { name: "Stony Plain", path: "/citypage/stony-plain" },
-                    { name: "Beaumont", path: "/citypage/beaumont" },
+                    { name: "Calgary", path: "/citypage/CALGARY" },
+                    { name: "Edmonton", path: "/citypage/EDMONTON" },
                   ],
                 },
               ].map((group) => (
@@ -245,14 +236,13 @@ const CityFooter = () => {
                   </h4>
                   <div className="flex flex-wrap gap-x-4 gap-y-2">
                     {group.cities.map((city) => (
-                      <Link
+                      <button
                         key={city.name}
-                        href={city.path}
                         onClick={(e) => handleCityClick(e, city.path)}
                         className="text-gray-400 hover:text-white font-bold text-sm transition-colors"
                       >
                         {city.name}
-                      </Link>
+                      </button>
                     ))}
                   </div>
                 </div>
@@ -277,8 +267,36 @@ const CityFooter = () => {
           </div>
         </div>
 
+        {/* Serving Areas Strip */}
+        <div className="mt-20 pt-8 border-t border-white/10 text-center md:text-left">
+          <p className="text-gray-500 font-bold text-sm leading-relaxed">
+            Serving areas:{" "}
+            {[
+              { name: "Red Deer", path: "/citypage/red-deer" },
+              { name: "Fort McMurray", path: "/citypage/fort-mcmurray" },
+              { name: "St. Albert", path: "/citypage/st-albert" },
+              { name: "Sherwood Park", path: "/citypage/sherwood-park" },
+              { name: "Spruce Grove", path: "/citypage/spruce-grove" },
+              { name: "Stony Plain", path: "/citypage/stony-plain" },
+              { name: "Leduc", path: "/citypage/leduc" },
+              { name: "Beaumont", path: "/citypage/beaumont" },
+              { name: "Fort Saskatchewan", path: "/citypage/fort-saskatchewan" },
+            ].map((area, idx, arr) => (
+              <React.Fragment key={area.path}>
+                <Link
+                  href={area.path}
+                  className="hover:text-white transition-colors"
+                >
+                  {area.name}
+                </Link>
+                {idx < arr.length - 1 && " · "}
+              </React.Fragment>
+            ))}
+          </p>
+        </div>
+
         {/* Footer Bottom */}
-        <div className="mt-20 pt-8 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-6">
+        <div className="mt-6 pt-6 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-6">
           <p className="text-gray-500 font-bold text-sm">
             © {new Date().getFullYear()} JASSAL SIGNS. ALL RIGHTS RESERVED.
           </p>
