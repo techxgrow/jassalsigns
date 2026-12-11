@@ -275,6 +275,48 @@ export const cityData = {
     closingHeading: "Your Local Sign Company for Sherwood Park",
     closingBody: "When Sherwood Park and Strathcona County businesses need signs and vehicle graphics built by one local team, they choose Jassal Signs. Book a free site visit or send us a photo of your property for a design proof and a free, itemized quote. Call (780) 437-7790 or request a quote online.",
   },
+  SPRUCE_GROVE: {
+    slug: "spruce-grove",
+    name: "Spruce Grove",
+    province: "AB",
+    live: true,
+    isAreaPage: true,
+    headerImageFolder: "edmonton",
+    role: "Service Area",
+    title: "Sign Company Spruce Grove | Custom Business Signs | Jassal Signs",
+    description: "Custom storefront signs, channel letters, pylon signs and vehicle wraps for Spruce Grove businesses, built by Jassal Signs. Free quote: (780) 437-7790.",
+    phone: "+1 (780) 437-7790",
+    heroH1: "Sign Company in Spruce Grove, AB",
+    heroSubtitle: "Storefront signs, channel letters, pylon signs and vehicle wraps for Spruce Grove businesses, designed and built in-house by Jassal Signs.",
+    introHeading: "Custom Signs for Spruce Grove Businesses",
+    introBody: "Spruce Grove has grown quickly west of Edmonton, with new retail centres, restaurants and service businesses opening along Highway 16A and in the city's commercial areas. New businesses need signs that stand out from day one, and established ones need signs that keep up. Jassal Signs builds storefront channel letters and lightboxes, pylon and monument signs for new plazas, indoor and lobby signs, and vehicle wraps for Spruce Grove's trades and service companies. Our shop at 9888 47 Ave NW in Edmonton is about half an hour away, so site visits and installs are simple to arrange. With 20+ years of signage experience, we handle the whole job in-house.",
+    howWeWorkHeading: "How We Work With Spruce Grove Businesses",
+    howWeWorkBody: "Spruce Grove projects usually start with a site visit to measure and review your landlord's sign criteria, followed by a scaled design proof. Sign permits in Spruce Grove are issued by the City of Spruce Grove under its own rules, and we prepare the application for you. We build the sign in our shop and install it with our own crew, with illuminated signs connected by a certified sign technician or master electrician. If you're opening a new location, tell us your opening date so we can plan the permit and installation around it.",
+    faqs: [
+      {
+        question: "Does Jassal Signs serve Spruce Grove?",
+        answer: "Yes. We design, build and install signs and wrap vehicles for businesses across Spruce Grove, about half an hour from our Edmonton shop.",
+      },
+      {
+        question: "Who issues sign permits in Spruce Grove?",
+        answer: "Sign permits in Spruce Grove are issued by the City of Spruce Grove. Illuminated signs also need an electrical permit. We prepare the application to the City's requirements.",
+      },
+      {
+        question: "We're opening a new business in Spruce Grove. When should we order our sign?",
+        answer: "As early as possible, ideally when you sign your lease. Landlord approval and permits usually take the longest, so starting early helps your sign be ready for opening day.",
+      },
+      {
+        question: "Can you make all the signs for a new location?",
+        answer: "Yes. We can produce a full package: storefront sign, window graphics, indoor and lobby signs, wall graphics and vehicle lettering, so everything matches and installs on one schedule.",
+      },
+      {
+        question: "Do you wrap vehicles for Spruce Grove businesses?",
+        answer: "Yes. We wrap and letter trucks, vans and cars on premium 3M wrap films for trades, delivery and service companies.",
+      },
+    ],
+    closingHeading: "Your Local Sign Company for Spruce Grove",
+    closingBody: "When Spruce Grove businesses need signs designed, built and installed by one experienced team, they choose Jassal Signs. Book a free site visit or send us a photo of your storefront for a design proof and a free, itemized quote. Call (780) 437-7790 or request a quote online.",
+  },
   SURREY: {
     slug: "SURREY",
     name: "Surrey",
