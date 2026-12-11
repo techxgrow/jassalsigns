@@ -401,6 +401,48 @@ export const cityData = {
     closingHeading: "Your Local Sign Company for Fort Saskatchewan",
     closingBody: "When Fort Saskatchewan businesses and industrial contractors need signs built properly by one team, they choose Jassal Signs. Book a free site visit or send us photos of your site for a design proof and a free, itemized quote. Call (780) 437-7790 or request a quote online.",
   },
+  STONY_PLAIN: {
+    slug: "stony-plain",
+    name: "Stony Plain",
+    province: "AB",
+    live: true,
+    isAreaPage: true,
+    headerImageFolder: "edmonton",
+    role: "Service Area",
+    title: "Sign Company Stony Plain, AB | Custom Signs | Jassal Signs",
+    description: "Storefront signs, channel letters, indoor signs and vehicle wraps for Stony Plain businesses, built by Jassal Signs. Free quote: (780) 437-7790.",
+    phone: "+1 (780) 437-7790",
+    heroH1: "Sign Company in Stony Plain, AB",
+    heroSubtitle: "Storefront signs, channel letters, indoor signs and vehicle wraps for Stony Plain businesses, designed and built in-house by Jassal Signs.",
+    introHeading: "Custom Signs for Stony Plain Businesses",
+    introBody: "Stony Plain's historic downtown, its shops and restaurants, and the businesses along Highway 16A each need a sign that fits their setting, from classic dimensional letters on a heritage-style main street to bright lightboxes and pylon signs for highway retail. Jassal Signs builds storefront signs, channel letters, blade and projecting signs, indoor signs and vehicle wraps for Stony Plain businesses in-house at our shop at 9888 47 Ave NW in Edmonton, about 35 minutes away. With 20+ years of signage experience, we design signs that suit your street, your brand and Alberta's weather.",
+    howWeWorkHeading: "How We Work With Stony Plain Businesses",
+    howWeWorkBody: "Stony Plain projects usually start with a site visit to measure your storefront and look at the street around it, followed by a scaled proof on a photo of your building. Sign permits in Stony Plain are issued by the Town of Stony Plain, and its rules may include design guidelines for the downtown area, so we check them before designing. We then build your sign in our shop and install it with our own crew, with illuminated signs connected by a certified sign technician or master electrician.",
+    faqs: [
+      {
+        question: "Does Jassal Signs serve Stony Plain?",
+        answer: "Yes. We design, build and install signs and wrap vehicles for businesses across Stony Plain, about 35 minutes from our Edmonton shop.",
+      },
+      {
+        question: "Who issues sign permits in Stony Plain?",
+        answer: "Sign permits in Stony Plain are issued by the Town of Stony Plain. Illuminated signs also need an electrical permit. We prepare the application to the Town's requirements.",
+      },
+      {
+        question: "Do downtown Stony Plain businesses have special sign rules?",
+        answer: "Downtown areas often have design guidelines for sign size, style and lighting. We check the Town of Stony Plain's current requirements for your location before designing your sign.",
+      },
+      {
+        question: "What signs suit a main-street storefront?",
+        answer: "Dimensional letters, halo-lit letters and blade signs work well on main streets because they look classic and are easy to read for people walking by. Lightboxes and channel letters suit highway retail units.",
+      },
+      {
+        question: "Can you visit our storefront before quoting?",
+        answer: "Yes. We can visit to measure your storefront, check electrical access and recommend the right sign, then send a scaled proof and a free, itemized quote.",
+      },
+    ],
+    closingHeading: "Your Local Sign Company for Stony Plain",
+    closingBody: "When Stony Plain businesses want a sign that fits their street and lasts, they choose Jassal Signs. Book a free site visit or send us a photo of your storefront for a design proof and a free, itemized quote. Call (780) 437-7790 or request a quote online.",
+  },
   SURREY: {
     slug: "SURREY",
     name: "Surrey",
