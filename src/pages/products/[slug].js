@@ -40,7 +40,37 @@ const iconMap = {
   Dumbbell,
   Home,
   Factory,
+  Sparkles,
 };
+
+function renderTextWithLinks(text) {
+  if (!text || typeof text !== "string") return text;
+  const parts = [];
+  const regex = /\[([^\]]+)\]\(([^)]+)\)/g;
+  let lastIndex = 0;
+  let match;
+  let key = 0;
+  while ((match = regex.exec(text)) !== null) {
+    if (match.index > lastIndex) {
+      parts.push(text.slice(lastIndex, match.index));
+    }
+    const href = match[2].replace(/^https:\/\/claude\.ai/, "");
+    parts.push(
+      <Link
+        key={key++}
+        href={href}
+        className="text-[#ED1D26] font-bold underline hover:text-black transition-colors"
+      >
+        {match[1]}
+      </Link>
+    );
+    lastIndex = regex.lastIndex;
+  }
+  if (lastIndex < text.length) {
+    parts.push(text.slice(lastIndex));
+  }
+  return parts.length > 0 ? parts : text;
+}
 import fs from "fs";
 import path from "path";
 import Link from "next/link";
@@ -192,7 +222,7 @@ const ProductPage = ({ slug: propSlug, productData, initialGalleryImages = [] })
     indoorsigns: "Indoor Signs Edmonton | Lobby & Acrylic Signs | Jassal Signs",
     outdoorsigns: "Outdoor Signs Edmonton | Storefront Signs | Jassal Signs",
     vehiclewraps: "Vehicle Wraps Edmonton | Car & Fleet Wraps | Jassal Signs",
-    channelletters: "Channel Letters Edmonton | LED Storefront Letters | Jassal Signs",
+    channelletters: "Channel Letters Edmonton | LED Signs | Jassal Signs",
     pylonsigns: "Pylon Signs Edmonton | Pylon & Monument Signs | Jassal Signs",
     printmedia: "Commercial Printing Edmonton | Banners & Decals | Jassal Signs",
     otherproducts: "Specialty & Safety Signs Edmonton | Jassal Signs"
@@ -202,7 +232,7 @@ const ProductPage = ({ slug: propSlug, productData, initialGalleryImages = [] })
     indoorsigns: "Lobby, acrylic, wayfinding and office signs for Edmonton businesses, made and installed in-house. Get a free quote: (780) 437-7790.",
     outdoorsigns: "Storefront, building and exterior business signs, built for Edmonton winters. Design, permits and install. Call (780) 437-7790.",
     vehiclewraps: "Full and partial vehicle wraps and fleet graphics in Edmonton, printed and installed in-house. Get a free quote: (780) 437-7790.",
-    channelletters: "Front-lit and halo-lit channel letters, designed, permitted and installed in Edmonton. Get a free quote: (780) 437-7790.",
+    channelletters: "Front-lit, halo-lit and dual-lit channel letters, designed, permitted, built and installed by Jassal Signs in Edmonton. Free quote: (780) 437-7790.",
     pylonsigns: "Custom pylon and monument signs for Edmonton plazas and businesses, from permit to install. Get a free quote: (780) 437-7790.",
     printmedia: "Large format banners, decals and business print in Edmonton with fast turnaround. Get a free quote: (780) 437-7790.",
     otherproducts: "Custom safety, regulatory and specialty signage for Edmonton sites and businesses. Get a free quote: (780) 437-7790."
@@ -210,21 +240,29 @@ const ProductPage = ({ slug: propSlug, productData, initialGalleryImages = [] })
 
   const pageTitle = productSeoTitles[slug] || "Custom Signs in Edmonton, AB | Jassal Signs";
   const pageDesc = productSeoDescriptions[slug] || "Explore premium custom signage solutions by Jassal Signs in Edmonton, AB. Call (780) 437-7790 for a free quote.";
+  const heroSubtitle = Array.isArray(data.productPage[slug]?.subHeading)
+    ? data.productPage[slug].subHeading.join(" ")
+    : data.productPage[slug]?.subHeading;
 
   const serviceSchema = {
     "@context": "https://schema.org",
     "@type": "Service",
     "name": data.productPage[slug]?.heading || pageTitle,
     "serviceType": data.productPage[slug]?.heading || "Signage Services",
-    "description": pageDesc,
+    "description": heroSubtitle || pageDesc,
     "url": `https://www.jassalsignsedm.com/products/${slug}`,
     "provider": {
       "@id": "https://www.jassalsignsedm.com/#localbusiness"
     },
-    "areaServed": {
-      "@type": "AdministrativeArea",
-      "name": "Edmonton, AB"
-    },
+    "areaServed": [
+      { "@type": "City", "name": "Edmonton, AB" },
+      { "@type": "City", "name": "St. Albert, AB" },
+      { "@type": "City", "name": "Sherwood Park, AB" },
+      { "@type": "City", "name": "Spruce Grove, AB" },
+      { "@type": "City", "name": "Leduc, AB" },
+      { "@type": "City", "name": "Red Deer, AB" },
+      { "@type": "City", "name": "Calgary, AB" }
+    ],
     "hasOfferCatalog": {
       "@type": "OfferCatalog",
       "name": "Signage Products",
@@ -527,39 +565,7 @@ const ProductPage = ({ slug: propSlug, productData, initialGalleryImages = [] })
           </div>
         </Element>
 
-        {/* Paragraph 2 - Premium Dynamic Block Design */}
-        <div className="py-12 max-w-5xl mx-auto" data-aos="zoom-in">
-          <div className="relative bg-gradient-to-br from-white to-gray-50/50 border border-gray-200/40 p-8 md:p-14 rounded-[40px] shadow-[0_20px_50px_rgba(0,0,0,0.02)] overflow-hidden">
-            {/* Glowing Accent Blurs */}
-            <div className="absolute -left-16 -top-16 w-32 h-32 bg-[#ED1D26]/10 rounded-full blur-2xl"></div>
-            <div className="absolute -right-16 -bottom-16 w-32 h-32 bg-[#0283CB]/10 rounded-full blur-2xl"></div>
-            
-            {/* Watermark Quote Icon in bottom right */}
-            <Quote className="absolute -right-6 -bottom-6 w-32 h-32 text-gray-200/20 pointer-events-none transform rotate-180" />
-
-            <div className="relative z-10 flex flex-col items-center text-center space-y-6">
-              {/* Premium Quote Icon */}
-              <div className="w-14 h-14 rounded-2xl bg-[#ED1D26]/5 flex items-center justify-center border border-[#ED1D26]/10 shadow-inner">
-                <Quote className="w-6 h-6 text-[#ED1D26]" />
-              </div>
-              
-              <blockquote className="text-base md:text-xl font-black text-gray-800 leading-relaxed max-w-4xl mx-auto select-none">
-                "{data.productPage[slug]?.para2}"
-              </blockquote>
-              
-              {/* Elegant Subtitle Brand Anchor */}
-              <div className="flex items-center gap-3 pt-2">
-                <div className="h-[1px] w-8 bg-gray-200/60"></div>
-                <span className="text-[10px] md:text-xs font-black uppercase tracking-[0.3em] text-gray-400">
-                  {data.productPage[slug]?.quoteCaption || "Our Quality Guarantee"}
-                </span>
-                <div className="h-[1px] w-8 bg-gray-200/60"></div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        {/* Section 4 - Industries Served */}
+            {/* Section 4 - Industries Served */}
         {data.productPage[slug]?.industriesObj && (
           <section className="py-20 border-t border-gray-100" data-aos="fade-up">
             <div className="grid grid-cols-1 lg:grid-cols-[1.2fr_2fr] gap-12 items-start">
@@ -805,12 +811,16 @@ const ProductPage = ({ slug: propSlug, productData, initialGalleryImages = [] })
                 Got Questions?
               </h4>
               <h2 className="text-5xl md:text-6xl font-black text-gray-900 leading-[0.9] tracking-tighter uppercase mb-6">
-                Frequently <br />
-                <span className="text-gray-300">Ask Questions</span>
+                {data.productPage[slug]?.faqHeading || (
+                  <>
+                    Frequently <br />
+                    <span className="text-gray-300">Ask Questions</span>
+                  </>
+                )}
               </h2>
               <p className="text-gray-500 font-bold text-lg leading-relaxed">
-                Everything you need to know about our premium signage process
-                and delivery.
+                {data.productPage[slug]?.faqSubheading ||
+                  "Everything you need to know about our premium signage process and delivery."}
               </p>
             </div>
 
@@ -831,20 +841,6 @@ const ProductPage = ({ slug: propSlug, productData, initialGalleryImages = [] })
           </div>
         </section>
 
-        {/* Remaining Paragraphs - Elite Grid */}
-        {data.productPage[slug]?.para3 && data.productPage[slug]?.para4 && (
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-12 py-4">
-            {[3, 4].map((num) => (
-              <div key={num} className="relative group" data-aos="fade-up">
-                <div className="absolute top-0 left-0 w-8 h-1 bg-[#ED1D26] transition-all duration-500 group-hover:w-full"></div>
-                <p className="pt-8 text-xl text-gray-700 leading-relaxed font-medium">
-                  {data.productPage[slug]?.[`para${num}`]}
-                </p>
-              </div>
-            ))}
-          </div>
-        )}
-
         {(data.productPage[slug]?.closingParagraph || data.productPage[slug]?.para5) && (
           <div
             className="bg-gray-50 p-12 md:p-20 rounded-[50px] text-center mb-12"
@@ -857,7 +853,7 @@ const ProductPage = ({ slug: propSlug, productData, initialGalleryImages = [] })
               }}
             />
             <p className="text-lg md:text-xl text-gray-600 leading-relaxed max-w-5xl mx-auto font-medium whitespace-pre-line text-center">
-              {data.productPage[slug]?.closingParagraph || data.productPage[slug]?.para5}
+              {renderTextWithLinks(data.productPage[slug]?.closingParagraph || data.productPage[slug]?.para5)}
             </p>
             <Link href="/contact">
               <button className="mt-8 px-8 py-4 bg-[#ED1D26] text-white rounded-full font-bold text-lg hover:bg-red-600 transition-all duration-300">

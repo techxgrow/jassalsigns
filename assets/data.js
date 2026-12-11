@@ -1189,82 +1189,116 @@ export const data = {
     },
     channelletters: {
       heading: "Custom Channel Letters in Edmonton",
-      introHeading: "Dignified. Dimensional. Diverse.",
-      para1: `Channel letters are the gold standard for commercial signage. These individual 3D letters provide a depth and professional polish that flat signs simply cannot match. At Jassal Signs, we utilize high-efficiency LED technology and rust-proof aluminum to create signage that isn't just beautiful—it's built to withstand the harshest Alberta winters. Whether you want a bold, front-lit glow or a sophisticated halo effect, we bring 20+ years of fabrication expertise to every letter we build.`,
-
-      para2: `Our channel letters are fully customizable — from the font style and color to illumination type and mounting style. Whether you prefer front-lit, reverse-lit (halo), or combination lighting, we tailor each sign to match your brand’s personality and location.`,
-
-      para3: `Crafted from premium materials like aluminum and acrylic, our channel letters are built for durability and long-term performance. The LED lighting inside each letter ensures energy efficiency while maintaining a vibrant glow that captures attention.`,
-
-      para4: `We guide you through every step of the process — from initial design concepts to permitting, fabrication, and professional installation. Our goal is to create a striking, polished sign that turns your storefront into a powerful branding tool.`,
-
-      para5: `Channel letters are an investment in your visibility. Whether you run a retail store, office, restaurant, or shopping plaza, we’ll help you create signage that speaks volumes, day or night.`,
-      closingH2Heading: `Best Channel Letter Sign Maker in Edmonton, <span class="text-[#ED1D26]">Near You</span>`,
-      closingParagraph: `Jassal Signs is one of Edmonton's most trusted channel letter fabricators — delivering custom-lit, front-lit, and halo-lit channel letters that make your business impossible to miss. Our in-house manufacturing means tighter quality control and faster turnaround than any middleman shop. If you're searching for a reliable channel letter sign company near you in Edmonton, you've found the right team.`,
+      eyebrow: "Edmonton Channel Letter Specialists",
+      subHeading: "From front-lit storefront letters to halo-lit logos, Jassal Signs designs, permits, fabricates and installs custom LED channel letters for Edmonton businesses.",
+      introHeading: "Channel Letter Signs in Edmonton",
+      introSubheading: "Your name on the building, lit up day and night.",
+      para1: `Channel letters are individual 3D letters, each built as its own aluminum shell with LED modules inside and an acrylic face on the front. They are the most common illuminated storefront sign in Edmonton because each letter reads clearly from the road, day and night, and matches your exact font, logo and brand colours. At Jassal Signs, Edmonton's in-house channel letter fabricator, we build every set from rust-resistant aluminum and energy-efficient LEDs sealed against snow, ice and freeze–thaw cycles, so your sign stays bright through Alberta winters. With 20+ years of signage experience, we handle the whole job: design, City of Edmonton permits, fabrication and installation.`,
+      closingH2Heading: `Your Trusted Channel Letter Company in <span class="text-[#ED1D26]">Edmonton</span>`,
+      closingParagraph: `When Edmonton businesses need channel letters that look sharp and stay lit, they choose Jassal Signs. We design, fabricate and install every set in-house, from front-lit storefront letters to halo-lit logos and full plaza sign packages, for clients across Edmonton, St. Albert, Sherwood Park, Spruce Grove, Leduc, Red Deer and Calgary. Brands we have built storefront signs for include Booster Juice, Famoso Neapolitan Pizzeria, Freshslice Pizza, Quesada Burritos & Tacos and Great Clips. Planning your sign? Read our guide, [How Much Do Channel Letters Cost in Edmonton?](/blogs/edmonton-channel-letter-signs-guide), or call (780) 437-7790 for a free site visit and quote.`,
+      faqHeading: "Frequently Asked Questions About Channel Letters in Edmonton",
+      faqSubheading: "Straight answers on channel letter cost, permits, lighting and timelines in Edmonton.",
       consultationObj: {
-        heading: "Our Channel Letter Solutions",
+        heading: "Channel Letter Solutions for Edmonton Businesses",
+        subHeading: "",
+        bodyIntro: "From a single line of front-lit letters to a full building package with a lit logo, we design, fabricate and install every channel letter sign in-house at our Edmonton shop at 9888 47 Ave NW. One team, from first measurement to final connection.",
         bulletList: [
           {
             label: "Front-Lit Channel Letters",
             value:
-              "The most popular choice for retail. Light shines through the acrylic face, making your brand colors vibrant and visible from long distances.",
+              "The most popular choice for retail. Light shines through a coloured acrylic face, so your letters glow in your brand colours and stay visible from busy Edmonton roads at night.",
           },
           {
-            label: "Halo-Lit (Reverse) Letters",
+            label: "Halo-Lit (Reverse-Lit) Letters",
             value:
-              "Light is directed toward the wall, creating a sophisticated 'glow' or halo around each letter. Ideal for high-end professional offices.",
+              "Solid metal faces with LEDs that light the wall behind each letter, creating a soft halo. A favourite for law offices, dental and medical clinics and premium retail.",
           },
           {
             label: "Dual-Lit Letters",
             value:
-              "The ultimate premium option. These letters shine through the front and the back simultaneously for an unmistakable, multi-dimensional look.",
+              "Light through the face and a halo behind, in one letter. The most eye-catching option for flagship storefronts that need to stand out on a busy street.",
           },
           {
-            label: "Open-Face Channel Letters",
+            label: "Open-Face & LED Neon Letters",
             value:
-              "Provides a vintage or industrial aesthetic where the internal LED or neon lighting is visible through a clear face.",
+              "Exposed LEDs or LED neon inside an open letter for a vintage or industrial look. Best for bars, restaurants and entertainment venues.",
           },
           {
             label: "Non-Illuminated 3D Letters",
             value:
-              "Perfect for interior branding or areas with existing floodlighting where you want the 3D depth without the internal light source.",
+              "Dimensional aluminum or acrylic letters with no internal lighting. Ideal for lobbies, feature walls and exteriors that already have floodlights.",
           },
           {
-            label: "Specialty Logo Boxes",
+            label: "Logo Boxes & Custom Shapes",
             value:
-              "We can fabricate your specific brand icons or logos into custom-shaped illuminated lightboxes that integrate seamlessly with your lettering.",
+              "Your logo or icon built as a matching illuminated cabinet or shaped letter, so the whole sign lights up as one consistent brand mark.",
           },
         ],
         faqs: [
           {
             question: "How much do channel letter signs cost in Edmonton?",
             answer:
-              "Channel letter signs in Edmonton typically range from $3,000 to $15,000 depending on letter size, quantity, font complexity, and illumination type. Front-lit LED channel letters are the most common and fall in the mid-range. Halo-lit (reverse-lit) letters cost slightly more due to additional fabrication. Jassal Signs provides free, itemized channel letter quotes for businesses across Edmonton, Sherwood Park, Calgary, Red Deer, and throughout Alberta.",
+              "The cost of channel letters depends on your requirements: letter height, the number of letters, the lighting style, the mounting and your building. Front-lit letters are usually the most affordable illuminated option; halo-lit and dual-lit letters take more fabrication. We focus on quality materials at real value for money, and give you a free, itemized quote after a site visit.",
           },
           {
             question: "What is the difference between front-lit and halo-lit channel letters?",
             answer:
-              "Front-lit channel letters have LEDs inside the letter face, casting light forward — high visibility, clean look, and the most popular choice for Edmonton storefronts. Halo-lit (also called reverse-lit or backlit) letters have LEDs facing the wall behind the letters, creating a glowing halo effect — more upscale and subtle, often used for professional services, boutiques, and premium retail. Jassal Signs fabricates both styles in-house.",
+              "Front-lit letters shine light through a coloured acrylic face, so the letters themselves glow. Halo-lit (reverse-lit) letters have solid metal faces and shine light onto the wall behind, creating a halo around each letter. Front-lit gives the most visibility at night; halo-lit gives a more upscale look. Dual-lit letters combine both.",
           },
           {
             question: "Do channel letters require a permit in Edmonton and nearby cities?",
             answer:
-              "Yes. Illuminated channel letters mounted on a building exterior require a development permit in Edmonton and in most surrounding municipalities including Sherwood Park, St. Albert, and Spruce Grove. Jassal Signs handles all permit applications as part of the project, including liaison with the City of Edmonton or the relevant municipal authority in other Alberta communities they serve.",
+              "Yes. The City of Edmonton requires a sign development permit before any permanent sign is installed on private property, and illuminated signs also need an electrical permit. Nearby municipalities such as St. Albert, Strathcona County (Sherwood Park) and Leduc have their own sign rules. Jassal Signs prepares and submits the permit applications for you as part of every project.",
           },
           {
             question: "How long do LED channel letters last before needing maintenance?",
             answer:
-              "LED modules used in quality channel letters are rated for 50,000+ hours — roughly 11–15 years of normal use. Jassal Signs uses commercial-grade LEDs and aluminum construction that maintain consistent brightness over the sign's life. If a module does fail, individual LEDs can be replaced without replacing the entire sign.",
+              "Well-built LED channel letters typically last many years; quality LED modules are rated for tens of thousands of hours of use. The usual maintenance is replacing a power supply or an LED module rather than the whole sign. Many of our illuminated signs come with a warranty, and we confirm the terms for your sign in your quote. We also service and repair existing channel letter signs.",
           },
           {
             question: "Can channel letters be installed on any type of building facade?",
             answer:
-              "Channel letters can be mounted on most facade materials including brick, stucco, aluminum composite panels, wood, and glass — using either flush-mount or raceway-mount methods. A site assessment is recommended to confirm structural suitability, electrical access, and the best mounting approach. Jassal Signs conducts site visits for all channel letter projects across Edmonton and Alberta before quoting.",
+              "Channel letters can be mounted on most facades, including brick, stucco, metal panel, EIFS and concrete. They can be fixed directly to the wall or mounted on a raceway, which needs fewer wall penetrations and is often required by landlords. We check your wall, the electrical access and your landlord's sign criteria during the site visit.",
           },
           {
             question: "How long does it take to get channel letters fabricated and installed in Edmonton?",
             answer:
-              "From design approval to completed installation, channel letter projects typically take 3–5 weeks. If a City of Edmonton permit is required — which it usually is for illuminated exterior signage — add another 2–4 weeks for permit review. Jassal Signs factors this into the project schedule from day one so your installation date aligns with your business opening or relaunch timeline.",
+              "Timing depends on the size of the sign and how quickly the City issues the sign and electrical permits; permit approval is usually the longest step. Because we fabricate in our own Edmonton shop, we control the build schedule. We give you a timeline with your quote and book installation as soon as permits are approved.",
+          },
+        ],
+      },
+      industriesObj: {
+        heading: "Channel Letters for Every Edmonton Business",
+        desc: "We build channel letters for businesses of every size across Edmonton and the surrounding area, from a single storefront in a strip mall to every tenant sign in a new plaza. Retailers and restaurants use front-lit letters for maximum night-time visibility; clinics, law firms and offices often choose halo-lit letters for a cleaner, upscale look. We also work with landlords and property managers to meet a building's sign criteria across multiple units.",
+        industries: [
+          { name: "Retail Storefronts", icon: "ShoppingBag" },
+          { name: "Restaurants & Cafés", icon: "Utensils" },
+          { name: "Medical & Dental Clinics", icon: "Stethoscope" },
+          { name: "Professional Offices", icon: "Building2" },
+          { name: "Shopping Plazas & Strip Malls", icon: "ShoppingBag" },
+          { name: "Banquet Halls & Event Venues", icon: "Sparkles" },
+          { name: "Fitness Studios & Gyms", icon: "Dumbbell" },
+          { name: "Salons & Spas", icon: "Sparkles" },
+          { name: "Auto Dealers & Service Shops", icon: "Factory" },
+        ],
+      },
+      processObj: {
+        heading: "Our Simple 3-Step Channel Letter Process",
+        steps: [
+          {
+            number: "01",
+            title: "Design & Permits",
+            desc: "We measure your fascia, check the electrical and your landlord's sign criteria, and send a scaled proof on a photo of your storefront. Once approved, we prepare and submit the City of Edmonton sign permit and the electrical permit.",
+          },
+          {
+            number: "02",
+            title: "In-House Fabrication",
+            desc: "Every letter is cut, formed, lit and tested at our Edmonton shop using aluminum returns, acrylic faces and LED modules. No outsourcing means tighter quality control and a timeline we control.",
+          },
+          {
+            number: "03",
+            title: "Professional Installation",
+            desc: "Our own crew installs your letters on the wall or a raceway, and a certified sign technician or master electrician makes the electrical connection. We confirm your schedule with your quote; permit approval is usually the longest step.",
           },
         ],
       },
