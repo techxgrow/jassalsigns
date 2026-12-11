@@ -317,6 +317,48 @@ export const cityData = {
     closingHeading: "Your Local Sign Company for Spruce Grove",
     closingBody: "When Spruce Grove businesses need signs designed, built and installed by one experienced team, they choose Jassal Signs. Book a free site visit or send us a photo of your storefront for a design proof and a free, itemized quote. Call (780) 437-7790 or request a quote online.",
   },
+  LEDUC: {
+    slug: "leduc",
+    name: "Leduc",
+    province: "AB",
+    live: true,
+    isAreaPage: true,
+    headerImageFolder: "edmonton",
+    role: "Service Area",
+    title: "Sign Company Leduc, AB | Signs & Fleet Graphics | Jassal Signs",
+    description: "Signs and fleet graphics for Leduc and Nisku businesses: pylon and storefront signs, channel letters, vehicle wraps. Free quote: (780) 437-7790.",
+    phone: "+1 (780) 437-7790",
+    heroH1: "Sign Company in Leduc, AB",
+    heroSubtitle: "Pylon and storefront signs, channel letters, fleet graphics and safety signs for Leduc and Nisku businesses, designed and built in-house by Jassal Signs.",
+    introHeading: "Custom Signs for Leduc and Nisku Businesses",
+    introBody: "Leduc and the Nisku industrial area near Edmonton International Airport are home to oilfield service companies, transport firms, manufacturers and a growing number of retail and restaurant businesses. Jassal Signs builds signs for all of them: building signs and pylon signs for industrial yards, fleet graphics and DOT lettering for service trucks, safety and site signs, and storefront channel letters for Leduc's retail centres. Our shop at 9888 47 Ave NW in south Edmonton is a short drive from Leduc and Nisku, which makes site visits and installs quick to schedule. With 20+ years of signage experience, we build signs that handle Alberta weather and industrial sites.",
+    howWeWorkHeading: "How We Work With Leduc Businesses",
+    howWeWorkBody: "Most Leduc and Nisku projects start with a site visit, followed by a scaled proof on a photo of your building or yard. Signs inside the City of Leduc are permitted by the City of Leduc, while Nisku and surrounding rural areas fall under Leduc County, so we confirm which authority applies before preparing the application. We build the sign in our shop and install it with our own crew, with illuminated signs connected by a certified sign technician or master electrician. For fleets, we schedule vehicles in small groups to keep your trucks working.",
+    faqs: [
+      {
+        question: "Does Jassal Signs serve Leduc and Nisku?",
+        answer: "Yes. We design, build and install signs and fleet graphics for businesses in Leduc, Nisku and the surrounding area, a short drive from our south Edmonton shop.",
+      },
+      {
+        question: "Who issues sign permits in Leduc and Nisku?",
+        answer: "Signs inside the City of Leduc are permitted by the City of Leduc; Nisku and rural areas are in Leduc County. We check which authority applies to your property and prepare the application.",
+      },
+      {
+        question: "Can you brand our service trucks and add DOT numbers?",
+        answer: "Yes. We wrap and letter trucks, vans and trailers on premium 3M wrap films, and add DOT, NSC and unit numbers in the same layout on every vehicle.",
+      },
+      {
+        question: "Do you make signs for industrial yards?",
+        answer: "Yes. We build building signs, pylon signs, yard and gate signs, and safety and site signs on durable aluminum, ACM and reflective materials.",
+      },
+      {
+        question: "Can you visit our site in Leduc before quoting?",
+        answer: "Yes. We can visit your building or yard to measure, check electrical access and recommend the right sign, then send a scaled proof and a free, itemized quote.",
+      },
+    ],
+    closingHeading: "Your Local Sign Company for Leduc and Nisku",
+    closingBody: "When Leduc and Nisku businesses need signs and fleet graphics built by one local team, they choose Jassal Signs. Book a free site visit or send us photos of your building, yard or vehicles for a free, itemized quote. Call (780) 437-7790 or request a quote online.",
+  },
   SURREY: {
     slug: "SURREY",
     name: "Surrey",
