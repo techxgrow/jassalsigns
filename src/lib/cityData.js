@@ -149,6 +149,48 @@ export const cityData = {
     closingHeading: "Your Sign Company for Red Deer Projects",
     closingBody: "When Red Deer businesses need signs that stand out on busy roads and hold up to central Alberta weather, they choose Jassal Signs. Send us a photo of your storefront or site for a design proof and a free, itemized quote. Call (780) 437-7790 or request a quote online.",
   },
+  FORT_MCMURRAY: {
+    slug: "fort-mcmurray",
+    name: "Fort McMurray",
+    province: "AB",
+    live: true,
+    isAreaPage: true,
+    headerImageFolder: "edmonton",
+    role: "Service Area",
+    title: "Sign Company Fort McMurray | Pylon Signs & Wraps | Jassal Signs",
+    description: "Pylon signs, channel letters, safety signs and fleet graphics for Fort McMurray businesses, built by Jassal Signs. Free quote: (780) 437-7790.",
+    phone: "+1 (780) 437-7790",
+    heroH1: "Sign Company in Fort McMurray, AB",
+    heroSubtitle: "Pylon and monument signs, channel letters, fleet graphics and safety signs for Fort McMurray businesses and industrial sites, built in-house by Jassal Signs.",
+    introHeading: "Custom Signs for Fort McMurray Businesses",
+    introBody: "Fort McMurray businesses need signs that work in some of Alberta's toughest conditions: long, very cold winters, short daylight hours and heavy industrial traffic. Jassal Signs builds signs for retailers, service companies and industrial sites in Fort McMurray and the Wood Buffalo region, from illuminated pylon signs that stay visible through dark winter afternoons to fleet graphics for service trucks and safety signs for work sites. Every sign is designed and fabricated in-house at our shop at 9888 47 Ave NW in Edmonton, about four and a half hours south on Highway 63, then delivered and installed. With 20+ years of signage experience, we choose materials, LED lighting and mounting built for extreme cold.",
+    howWeWorkHeading: "How We Work With Fort McMurray Businesses",
+    howWeWorkBody: "Because Fort McMurray is a long drive from our shop, we plan each project carefully. Most projects start with your photos, measurements and brand files; for pylon signs and larger packages we arrange a site visit. Sign permits in Fort McMurray are issued by the Regional Municipality of Wood Buffalo, and we prepare the drawings and application to its requirements. We then build and test the sign in our Edmonton shop and schedule a single installation trip, with electrical connections made by a certified sign technician or master electrician. Your schedule is confirmed with your quote.",
+    faqs: [
+      {
+        question: "Does Jassal Signs work in Fort McMurray?",
+        answer: "Yes. We design, build and install signs, fleet graphics and safety signs for businesses and industrial sites in Fort McMurray and the Wood Buffalo region.",
+      },
+      {
+        question: "Who issues sign permits in Fort McMurray?",
+        answer: "Sign permits in Fort McMurray are issued by the Regional Municipality of Wood Buffalo. We check your sign type and location against its rules and prepare the application for you.",
+      },
+      {
+        question: "What types of pylon signs work best in Fort McMurray?",
+        answer: "Illuminated pylon signs with LED lighting are the most effective, because they stay visible through short winter days and long nights. Multi-tenant pylons suit plazas, and single-business pylons suit roadside businesses and service yards. We design the structure and foundation for the site and conditions.",
+      },
+      {
+        question: "Can you make safety and site signs for industrial projects?",
+        answer: "Yes. We produce safety, regulatory, parking and site signs on aluminum, ACM and reflective materials suited to industrial sites, as well as fleet graphics for service vehicles.",
+      },
+      {
+        question: "How do you install signs so far from Edmonton?",
+        answer: "We build and test every sign in our Edmonton shop first, then schedule one installation trip with the right equipment, so the install is done in as few visits as possible.",
+      },
+    ],
+    closingHeading: "Your Sign Company for Fort McMurray Projects",
+    closingBody: "When Fort McMurray businesses need signs built for extreme cold and long winter nights, they choose Jassal Signs. Send us photos of your site and your logo, and we'll reply with a design proof and a free, itemized quote. Call (780) 437-7790 or request a quote online.",
+  },
   SURREY: {
     slug: "SURREY",
     name: "Surrey",
