@@ -17,12 +17,13 @@ export default function CitySlider({ cityName }) {
     AOS.init({ duration: 1000, mirror: true });
   }, []);
 
+  const citySlug = cityName ? cityName.toLowerCase() : "";
   const slideImages =
-    mounted && cityName
+    mounted && citySlug
       ? [
-          `/citypage/header/${cityName}/${cityName}1.jpg`,
-          `/citypage/header/${cityName}/${cityName}2.jpg`,
-          // `/citypage/header/${cityName}/${cityName}3.jpg`,
+          `/citypage/header/${citySlug}/${citySlug}1.webp`,
+          `/citypage/header/${citySlug}/${citySlug}2.webp`,
+          // `/citypage/header/${citySlug}/${citySlug}3.webp`,
           "/rogers_place.webp",
         ]
       : [];
