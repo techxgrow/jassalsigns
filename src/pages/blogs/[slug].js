@@ -6,6 +6,7 @@ import { FaFacebookF, FaLinkedinIn, FaInstagram } from "react-icons/fa";
 import CityFooter from '@/components/CityFooter.jsx';
 import CityNavbar from '@/components/navbar/CityNavbar.jsx';
 import { ClipLoader } from "react-spinners";
+import { FACEBOOK_URL } from "@/lib/constants";
 
 const getFormattedDate = (dateStr) => {
   try {
@@ -248,7 +249,7 @@ const BlogPage = ({
               <h1 className="text-4xl font-bold text-black">{blogData?.heading}</h1>
               <p className="text-xl text-red-700">Category: {blogData?.category || "Branding"}</p>
               <div className="flex space-x-4 text-xl text-white">
-                <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" className="bg-blue-600 p-2 rounded-full">
+                <a href={FACEBOOK_URL} target="_blank" rel="noopener noreferrer" className="bg-blue-600 p-2 rounded-full">
                   <FaFacebookF />
                 </a>
                 <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" className="bg-blue-800 p-2 rounded-full">
