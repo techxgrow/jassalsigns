@@ -53,7 +53,7 @@ export default function BlogsSection() {
         }}
         className="blog-swiper !pb-12"
       >
-        {data.blogPage.map((blog, idx) => {
+        {data.blogPage.slice(-3).reverse().map((blog, idx) => {
           const plainText = blog.desc.replace(/<[^>]*>?/gm, '').trim();
           const previewSnippet = plainText.substring(0, 100);
           
