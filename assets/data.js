@@ -2079,6 +2079,149 @@ export const data = {
         },
       ],
     },
+    vehicledecals: {
+      heading: "Vehicle Decals & Lettering in Edmonton",
+      eyebrow: "Edmonton Vehicle Lettering Specialists",
+      subHeading: "Jassal Signs designs, cuts and installs custom vehicle decals and lettering for Edmonton businesses: logos, phone numbers, websites and DOT numbers on trucks, vans and cars.",
+      heroImage: "/gallery/services/vehicle-wraps/20160812_113741.webp",
+      introHeading: "Custom Vehicle Decals in Edmonton",
+      introSubheading: "The most affordable way to brand a work vehicle.",
+      para1: `Vehicle decals and lettering are cut or printed vinyl graphics applied directly to your vehicle's paint or windows, usually your business name, logo, phone number and website. They cost far less than a full wrap, go on quickly, and turn every work truck or van into advertising wherever it's parked. At Jassal Signs we design, print, cut and install vehicle decals in-house using premium vinyl made for Alberta's winters and summer sun. With 20+ years of signage experience, we help Edmonton trades and small businesses look professional from their very first vehicle.`,
+      closingH2Heading: `Your Trusted Vehicle Decal Company in <span class="text-[#ED1D26]">Edmonton</span>`,
+      closingParagraph: `When Edmonton businesses need their trucks and vans branded quickly and affordably, they choose Jassal Signs. We design, cut and install vehicle decals and lettering in-house for clients across Edmonton, St. Albert, Sherwood Park, Spruce Grove, Leduc, Red Deer and Calgary. Ready for more impact? See our [vehicle wraps in Edmonton](/products/vehiclewraps) and [fleet wraps in Edmonton](/products/fleetwraps) pages, or call (780) 437-7790 for a free quote.`,
+      faqHeading: "Frequently Asked Questions About Vehicle Decals in Edmonton",
+      faqSubheading: "Straight answers on vehicle decal cost, durability and removal in Edmonton.",
+      consultationObj: {
+        heading: "Vehicle Decal Solutions for Edmonton Businesses",
+        subHeading: "",
+        bodyIntro: "From a logo and phone number on one pickup to matching lettering across a fleet, we produce and install every vehicle decal in-house at our Edmonton shop at 9888 47 Ave NW.",
+        bulletList: [
+          {
+            label: "Cut Vinyl Lettering",
+            value:
+              "Business names, phone numbers and websites cut from solid-colour vinyl for a clean, painted-on look.",
+          },
+          {
+            label: "Printed Logo Decals",
+            value:
+              "Full-colour printed and laminated logos that match your brand exactly, in any size.",
+          },
+          {
+            label: "DOT & Unit Numbers",
+            value:
+              "Compliance lettering such as DOT numbers, GVW and unit numbers for commercial trucks and trailers.",
+          },
+          {
+            label: "Rear Window Graphics",
+            value:
+              "Perforated see-through window film that displays your graphics outside while the driver can still see out.",
+          },
+          {
+            label: "Door & Tailgate Graphics",
+            value:
+              "Branded graphics sized for doors and tailgates, the most-seen areas of a work truck.",
+          },
+          {
+            label: "Magnetic Vehicle Signs",
+            value:
+              "Removable magnetic signs for personal vehicles used for business, which come off after work.",
+          },
+        ],
+        faqs: [
+          {
+            question: "How much do vehicle decals cost in Edmonton?",
+            answer:
+              "The cost of vehicle decals depends on the size, the number of colours, whether they're printed or cut vinyl, and how many vehicles you're lettering. Decals and lettering are the most affordable way to brand a vehicle, costing far less than a partial or full wrap. We give a free quote with your proof.",
+          },
+          {
+            question: "What is the difference between decals and a vehicle wrap?",
+            answer:
+              "Decals and lettering cover only part of the vehicle, such as the doors, tailgate or rear window, with your name, logo and contact details. A wrap covers large areas or the whole vehicle with printed graphics. Decals cost less; wraps make a bigger impact.",
+          },
+          {
+            question: "How long do vehicle decals last?",
+            answer:
+              "Quality vinyl decals applied professionally typically last several years outdoors. Laminated printed decals resist fading and scratching longer than unlaminated ones. Hand washing and avoiding pressure washers on the edges help them last.",
+          },
+          {
+            question: "Will decals damage my vehicle's paint?",
+            answer:
+              "No. On factory paint in good condition, quality vinyl decals can be removed cleanly when you sell or replace the vehicle. Repainted or damaged areas can lift when decals are removed, so we check the surface first.",
+          },
+          {
+            question: "Can you add DOT numbers to my truck?",
+            answer:
+              "Yes. We produce DOT numbers, GVW lettering and unit numbers in the size and placement your vehicle needs, and apply them along with your business branding.",
+          },
+          {
+            question: "How long does it take to letter a vehicle?",
+            answer:
+              "Most vehicle lettering and decal jobs are installed the same day your vehicle comes in, once you've approved the proof. Larger printed graphics or multiple vehicles may take longer, and we'll confirm timing with your quote.",
+          },
+        ],
+      },
+      industriesObj: {
+        heading: "Vehicle Decals for Every Edmonton Business",
+        desc: "We letter trucks, vans and cars for trades, service businesses and small companies across Edmonton and the surrounding area. Decals are often the first branding a new business puts on its vehicle, and a quick way to add phone numbers, websites or compliance numbers to an existing fleet.",
+        industries: [
+          { name: "Contractors & Trades", icon: "Factory" },
+          { name: "Electricians", icon: "Factory" },
+          { name: "Plumbing & HVAC", icon: "Factory" },
+          { name: "Landscaping", icon: "Sparkles" },
+          { name: "Cleaning Services", icon: "Sparkles" },
+          { name: "Real Estate", icon: "Home" },
+          { name: "Delivery & Courier", icon: "ShoppingBag" },
+          { name: "Trucking & Logistics", icon: "Building2" },
+          { name: "Small Businesses", icon: "Building2" },
+        ],
+      },
+      processObj: {
+        heading: "Our Simple 3-Step Vehicle Decal Process",
+        steps: [
+          {
+            number: "01",
+            title: "Design & Measure",
+            desc: "We measure your vehicle and lay out your logo, name and contact details to fit, then send a proof on a photo or template of your vehicle.",
+          },
+          {
+            number: "02",
+            title: "In-House Production",
+            desc: "We print, laminate and cut your decals at our Edmonton shop using premium vinyl rated for outdoor use.",
+          },
+          {
+            number: "03",
+            title: "Professional Installation",
+            desc: "We clean and prep the surface and apply the decals straight and bubble-free. Most vehicle lettering jobs are installed the same day your vehicle comes in.",
+          },
+        ],
+      },
+      galleryImages: [
+        {
+          src: "/gallery/services/vehicle-wraps/20160812_113741.webp",
+          alt: "Yellow electrical service van with cut vinyl business lettering and phone number in Edmonton",
+        },
+        {
+          src: "/gallery/services/vehicle-wraps/Jassal Signs-Vehicle Wrap (20).webp",
+          alt: "White electrical contractor van with cut vinyl lettering and perforated window graphics in Edmonton",
+        },
+        {
+          src: "/gallery/services/vehicle-wraps/Jassal Signs-Vehicle Wrap (30).webp",
+          alt: "White pickup truck with printed vinyl door logo and cut side lettering in the Edmonton area",
+        },
+        {
+          src: "/gallery/services/vehicle-wraps/Jassal Signs-Vehicle Wrap (15).webp",
+          alt: "Commercial transport truck cab with tare weight, GVW and company decals in Edmonton",
+        },
+        {
+          src: "/gallery/services/vehicle-wraps/Jassal Signs-Vehicle Wrap (21).webp",
+          alt: "Commercial passenger van with unit number and vinyl door decals in the Edmonton area",
+        },
+        {
+          src: "/gallery/services/vehicle-wraps/Jassal Signs-Vehicle Wrap (22).webp",
+          alt: "Service van with custom vinyl phone number, logo and service list decals in Edmonton",
+        },
+      ],
+    },
   },
   contactPage: {
     SURREY: {

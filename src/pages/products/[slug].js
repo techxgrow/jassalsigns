@@ -227,6 +227,7 @@ const ProductPage = ({ slug: propSlug, productData, initialGalleryImages = [] })
     printmedia: "Commercial Printing Edmonton | Banners & Decals | Jassal Signs",
     otherproducts: "Specialty & Safety Signs Edmonton | Jassal Signs",
     fleetwraps: "Fleet Wraps Edmonton | Fleet Graphics | Jassal Signs",
+    vehicledecals: "Vehicle Decals Edmonton | Truck & Car Lettering | Jassal Signs",
   };
 
   const productSeoDescriptions = {
@@ -238,6 +239,7 @@ const ProductPage = ({ slug: propSlug, productData, initialGalleryImages = [] })
     printmedia: "Large format banners, decals and business print in Edmonton with fast turnaround. Get a free quote: (780) 437-7790.",
     otherproducts: "Custom safety, regulatory and specialty signage for Edmonton sites and businesses. Get a free quote: (780) 437-7790.",
     fleetwraps: "Fleet wraps and fleet graphics for Edmonton businesses, designed once and matched across every truck, van and trailer. Free quote: (780) 437-7790.",
+    vehicledecals: "Custom vehicle decals and lettering in Edmonton for trucks, vans and cars: logos, phone numbers and DOT numbers. Free quote: (780) 437-7790.",
   };
 
   const pageTitle = productSeoTitles[slug] || "Custom Signs in Edmonton, AB | Jassal Signs";
