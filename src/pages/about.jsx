@@ -127,7 +127,7 @@ const About = () => {
                   { label: "Edmonton Headquarters", value: "9888 47 Ave NW, Edmonton, AB" },
                   { label: "In-House Infrastructure", value: "CNC Metal Routing, Automatic Bending, Solvent Printing" },
                   { label: "Fleet Customization Bays", value: "Climate-Controlled, Dust-Free Indoor Vinyl Application" },
-                  { label: "Regional Coverage", value: "Edmonton, Calgary, Surrey, Abbotsford, Cloverdale" },
+                  { label: "Regional Coverage", value: "Edmonton, St. Albert, Sherwood Park, Spruce Grove, Leduc, Red Deer, Calgary" },
                   { label: "Operational Integrity", value: "Fully Certified Structural Welders & Safety-Accredited Crews" }
                 ].map((item, index) => (
                   <div key={index} className="flex flex-col pb-4 border-b border-gray-100 last:border-0 last:pb-0">
