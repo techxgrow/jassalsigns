@@ -8,6 +8,7 @@ import {
   FaChevronDown,
   FaStar,
 } from "react-icons/fa";
+import { FcGoogle } from "react-icons/fc";
 import { IoMdClose } from "react-icons/io";
 import { useEffect, useState, useRef } from "react";
 import Link from "next/link";
@@ -143,10 +144,16 @@ const CityNavbar = () => {
               href={GOOGLE_PROFILE_URL}
               target="_blank"
               rel="noopener"
-              className="flex gap-1.5 items-center text-base text-white hover:underline"
+              aria-label={`Rated ${GOOGLE_RATING} out of 5 on Google`}
+              className="flex gap-1.5 items-center text-base text-white no-underline hover:no-underline"
             >
-              <FaStar className="text-[#FBBC04]" aria-hidden="true" />
-              <span>{GOOGLE_RATING} on Google</span>
+              <FcGoogle className="text-2xl shrink-0" aria-hidden="true" />
+              <span className="inline-flex items-center gap-0.5 text-[#FBBC04]" aria-hidden="true">
+                {[...Array(5)].map((_, i) => (
+                  <FaStar key={i} className="w-3.5 h-3.5" />
+                ))}
+              </span>
+              <span>{GOOGLE_RATING}</span>
             </a>
             <a
               href={FACEBOOK_URL}

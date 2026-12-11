@@ -1,6 +1,7 @@
 import Link from "next/link";
 import React from "react";
 import { FaFacebook, FaInstagram, FaLinkedin, FaStar } from "react-icons/fa";
+import { FcGoogle } from "react-icons/fc";
 import { Link as ScrollLink } from "react-scroll";
 import { useRouter } from "next/router";
 import { MapPin, Mail, Phone, ExternalLink, ChevronRight } from "lucide-react";
@@ -274,14 +275,16 @@ const CityFooter = () => {
                   href={GOOGLE_PROFILE_URL}
                   target="_blank"
                   rel="noopener"
-                  className="inline-flex items-center gap-2 text-gray-400 hover:text-white font-bold text-sm transition-colors"
+                  aria-label={`Rated ${GOOGLE_RATING} out of 5 on Google`}
+                  className="inline-flex items-center gap-1.5 text-gray-400 hover:text-white font-bold text-sm transition-colors"
                 >
+                  <FcGoogle className="w-4 h-4 shrink-0" aria-hidden="true" />
                   <span className="inline-flex items-center gap-0.5 text-[#FBBC04]" aria-hidden="true">
                     {[...Array(5)].map((_, i) => (
                       <FaStar key={i} className="w-3.5 h-3.5" />
                     ))}
                   </span>
-                  <span>{GOOGLE_RATING} on Google</span>
+                  <span>{GOOGLE_RATING}</span>
                 </a>
                 <div className="mt-2">
                   <a
