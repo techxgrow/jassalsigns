@@ -45,6 +45,11 @@ const nextConfig = {
         destination: '/blogs/edmonton-vehicle-wraps-cost-longevity-guide',
         permanent: true,
       },
+      {
+        source: '/citypage/CALGARY',
+        destination: '/citypage/calgary',
+        permanent: true,
+      },
     ];
   },
   // Add webpack configuration for better font handling

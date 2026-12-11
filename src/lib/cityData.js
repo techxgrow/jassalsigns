@@ -66,17 +66,46 @@ export const cityData = {
     localContext: "Proudly headquartered in Edmonton on 47 Ave NW. We house our state-of-the-art design, fabrication, and large-format printing equipment in our main facility, serving local business communities near Rogers Place, West Edmonton Mall, and the entire Capital Region."
   },
   CALGARY: {
-    slug: "CALGARY",
+    slug: "calgary",
     name: "Calgary",
     province: "AB",
-    live: false,
+    live: true,
+    isAreaPage: true,
+    headerImageFolder: "calgary",
     role: "Service Area",
-    title: "Edmonton Signage Company Serving Calgary, AB | Jassal Signs",
-    description: "Looking for premium storefront signs or high-impact vehicle wraps in Calgary? Headquartered in Edmonton, Jassal Signs serves the Calgary region with expert custom signage solutions.",
-    address: "Calgary Region Service Area (HQ: Edmonton, AB)",
+    title: "Sign Company Calgary, AB | Channel Letters & Signs | Jassal Signs",
+    description: "Jassal Signs builds channel letters, storefront and pylon signs and vehicle wraps for Calgary businesses, made in our Alberta shop. Free quote: (780) 437-7790.",
     phone: "+1 (780) 437-7790",
-    mapEmbed: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d160499.78923055745!2d-114.26569106093848!3d51.027878486000216!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x537170030f248e0b%3A0xa97db77c6885b86b!2sCalgary%2C%20AB!5e0!3m2!1sen!2sin!4v1775804500000!5m2!1sen!2sin",
-    localContext: "Serving Calgary's vibrant commercial sectors, our regional team coordinates directly with our Edmonton headquarters to deliver, install, and service custom signage, trade show exhibits, and fleet vehicle wraps for Calgary businesses."
+    heroH1: "Sign Company in Calgary, AB",
+    heroSubtitle: "Custom channel letters, storefront signs, pylon signs and vehicle wraps for Calgary businesses, designed and built in-house by Jassal Signs.",
+    introHeading: "Custom Signs for Calgary Businesses",
+    introBody: "Jassal Signs builds custom signs for businesses across Calgary, from illuminated channel letters on a Beltline storefront to multi-tenant pylon signs for new plazas on the city's edges. Every sign is designed and fabricated in-house at our shop at 9888 47 Ave NW in Edmonton, about three hours north on the QEII, then delivered and installed in Calgary. Working with one team from design to install means your sign is built to the same standard as the storefront signs we've made for national brands such as Booster Juice, Famoso Neapolitan Pizzeria, Freshslice Pizza, Quesada Burritos & Tacos and Great Clips. With 20+ years of signage experience across Alberta, we know what it takes to build signs that handle Calgary's chinooks, where temperatures can swing above and below freezing in a single day.",
+    howWeWorkHeading: "How We Work With Calgary Businesses",
+    howWeWorkBody: "Calgary projects start with your photos, measurements and brand files, or a site visit for larger jobs. We send a scaled design proof on a photo of your building, then prepare the permit drawings. Sign permits in Calgary are issued by the City of Calgary, not Edmonton, and its rules decide when a development permit is needed, so we check your sign type and location before applying. Once approved, we fabricate the sign in our shop and schedule delivery and installation in Calgary, with the electrical connection made by a certified sign technician or master electrician. We confirm the full schedule with your quote.",
+    faqs: [
+      {
+        question: "Does Jassal Signs install signs in Calgary?",
+        answer: "Yes. We design and build signs in our Edmonton shop and deliver and install them for businesses across Calgary, from single storefront signs to plaza pylons and fleet wraps.",
+      },
+      {
+        question: "Do I need a permit for a business sign in Calgary?",
+        answer: "Many signs in Calgary need a development permit from the City of Calgary, depending on the sign type, size and location; some basic signs are exempt when they meet all the rules. Illuminated signs also need an electrical permit. We check your sign against the City of Calgary rules and prepare the application for you.",
+      },
+      {
+        question: "How do you handle quotes and site visits for Calgary projects?",
+        answer: "Most Calgary quotes start from your photos, measurements and brand files. For larger jobs such as pylon signs or full building packages, we arrange a site visit. You get a scaled proof and a written quote before anything is built.",
+      },
+      {
+        question: "Can you wrap vehicles for a Calgary business?",
+        answer: "Yes. We print and install wraps and fleet graphics on premium 3M wrap films. We'll confirm how to schedule your vehicles with your quote.",
+      },
+      {
+        question: "What kinds of signs do you make for Calgary businesses?",
+        answer: "Channel letters, storefront and lightbox signs, pylon and monument signs, outdoor and indoor signs, wall graphics, LED and digital signs, vehicle wraps and sign repairs.",
+      },
+    ],
+    closingHeading: "Your Alberta Sign Company for Calgary Projects",
+    closingBody: "When Calgary businesses want signs built properly by one team from design to installation, they choose Jassal Signs. Tell us what you need, send a photo of your storefront or site, and we'll come back with a design proof and a free, itemized quote. Call (780) 437-7790 or request a quote online.",
   },
   SURREY: {
     slug: "SURREY",
