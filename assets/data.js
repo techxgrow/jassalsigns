@@ -2671,6 +2671,149 @@ export const data = {
         },
       ],
     },
+    monumentsigns: {
+      heading: "Monument Signs in Edmonton",
+      eyebrow: "Edmonton Monument Sign Specialists",
+      subHeading: "Jassal Signs designs, permits, fabricates and installs custom monument and entrance signs for Edmonton offices, clinics, plazas, churches and communities.",
+      heroImage: "/gallery/services/pylon/Jassal Signs-Pylon (8).webp",
+      introHeading: "Custom Monument Signs in Edmonton",
+      introSubheading: "A permanent, professional first impression at your entrance.",
+      para1: `A monument sign is a low, freestanding sign on a solid base near the ground, usually at a property entrance. Unlike a tall pylon sign on poles, a monument sign sits at eye level and gives a property a permanent, established look, which is why it's popular with office parks, medical buildings, churches, schools and residential communities. At Jassal Signs we build monument signs in aluminum with masonry-look, stone-look or painted finishes, illuminated or non-illuminated, and handle the design, City of Edmonton permits, foundation and installation in-house. With 20+ years of signage experience, we build monument signs to last in Alberta's climate.`,
+      closingH2Heading: `Your Trusted Monument Sign Company in <span class="text-[#ED1D26]">Edmonton</span>`,
+      closingParagraph: `When Edmonton property owners want an entrance that looks established, they choose Jassal Signs. We design, permit, fabricate and install monument signs in-house for clients across Edmonton, St. Albert, Sherwood Park, Spruce Grove, Leduc, Red Deer and Calgary. Need something taller? See our [pylon signs in Edmonton](/products/pylonsigns) page, or read [Pylon Sign Cost & Permits in Edmonton](/blogs/edmonton-pylon-signs-guide). Call (780) 437-7790 for a free site visit and quote.`,
+      faqHeading: "Frequently Asked Questions About Monument Signs in Edmonton",
+      faqSubheading: "Straight answers on monument sign cost, permits and materials in Edmonton.",
+      consultationObj: {
+        heading: "Monument Sign Solutions for Edmonton Properties",
+        subHeading: "",
+        bodyIntro: "From a single-business entrance sign to a multi-tenant monument for a plaza or business park, we design and build every monument sign in-house at our Edmonton shop at 9888 47 Ave NW.",
+        bulletList: [
+          {
+            label: "Single-Tenant Monument Signs",
+            value:
+              "An entrance sign for one business or building, in your brand colours and finishes.",
+          },
+          {
+            label: "Multi-Tenant Monument Signs",
+            value:
+              "Tenant panels on one monument for plazas and business parks, easy to update when tenants change.",
+          },
+          {
+            label: "Illuminated Monument Signs",
+            value:
+              "LED-lit faces or letters so your entrance is visible after dark.",
+          },
+          {
+            label: "Masonry & Stone-Look Bases",
+            value:
+              "Durable bases in masonry-look, stone-look or painted finishes that match your building.",
+          },
+          {
+            label: "Community & Subdivision Signs",
+            value:
+              "Entrance signs for residential communities, condos and developments.",
+          },
+          {
+            label: "Monument Sign Refacing",
+            value:
+              "New faces, panels or LED lighting for an existing monument sign.",
+          },
+        ],
+        faqs: [
+          {
+            question: "How much does a monument sign cost in Edmonton?",
+            answer:
+              "Monument sign cost depends on your requirements: size, materials and finishes, lighting, the number of tenant panels and the foundation. Monument signs usually cost less than tall pylon signs because they need a smaller structure and foundation. We give a free, itemized quote after a site visit.",
+          },
+          {
+            question: "What is the difference between a monument sign and a pylon sign?",
+            answer:
+              "A monument sign sits low on a solid base at eye level, usually at an entrance. A pylon sign is tall and raised on poles so drivers can see it from a distance. Monument signs suit offices, clinics and communities; pylons suit roadside businesses and plazas.",
+          },
+          {
+            question: "Do monument signs need a permit in Edmonton?",
+            answer:
+              "Yes. Freestanding signs in Edmonton need a sign development permit from the City, and depending on size, a building permit. Illuminated signs also need an electrical permit. Jassal Signs prepares and submits the permits for you.",
+          },
+          {
+            question: "What materials are monument signs made from?",
+            answer:
+              "Most modern monument signs use an aluminum structure with masonry-look, stone-look or painted finishes, which is lighter and faster to install than real masonry. Faces can be routed aluminum, acrylic or printed panels, illuminated or not.",
+          },
+          {
+            question: "Can a monument sign be illuminated?",
+            answer:
+              "Yes. Monument signs can have LED-lit faces, push-through letters or halo-lit lettering, so your entrance stays visible at night.",
+          },
+          {
+            question: "Can you add tenant panels to a monument sign?",
+            answer:
+              "Yes. Multi-tenant monument signs have individual panels that can be replaced when tenants change, without rebuilding the sign.",
+          },
+        ],
+      },
+      industriesObj: {
+        heading: "Monument Signs for Every Edmonton Property",
+        desc: "We build monument signs for property owners, developers and organizations across Edmonton and the surrounding area. Office parks and medical buildings use them to list tenants clearly at the entrance; churches and schools use them for a welcoming, permanent presence; and developers use community entrance signs to give new neighbourhoods an identity.",
+        industries: [
+          { name: "Office & Business Parks", icon: "Building2" },
+          { name: "Medical & Dental Buildings", icon: "Stethoscope" },
+          { name: "Shopping Plazas", icon: "ShoppingBag" },
+          { name: "Churches", icon: "Home" },
+          { name: "Schools & Daycares", icon: "GraduationCap" },
+          { name: "Residential Communities", icon: "Home" },
+          { name: "Condos & Apartments", icon: "Building2" },
+          { name: "Hotels", icon: "Building2" },
+          { name: "Industrial Sites", icon: "Factory" },
+        ],
+      },
+      processObj: {
+        heading: "Our Simple 3-Step Monument Sign Process",
+        steps: [
+          {
+            number: "01",
+            title: "Design & Permits",
+            desc: "We review your site, setbacks and zoning, design the sign to scale on a photo of your property, and prepare and submit the City of Edmonton sign permit and any building or electrical permits.",
+          },
+          {
+            number: "02",
+            title: "In-House Fabrication",
+            desc: "Cabinets, faces and finishes are built at our Edmonton shop, with lighting installed and tested before delivery.",
+          },
+          {
+            number: "03",
+            title: "Foundation & Installation",
+            desc: "Our crew prepares the foundation and installs your sign; illuminated signs are connected by a certified sign technician or master electrician. We confirm your schedule with your quote.",
+          },
+        ],
+      },
+      galleryImages: [
+        {
+          src: "/gallery/services/pylon/Jassal Signs-Pylon (8).webp",
+          alt: "Multi-tenant stone-clad monument and plaza entrance sign in the Edmonton area",
+        },
+        {
+          src: "/gallery/services/pylon/Jassal Signs-Pylon (4).jpg",
+          alt: "Multi-tenant monument sign with stone masonry column and base in Edmonton",
+        },
+        {
+          src: "/gallery/services/pylon/Jassal Signs-Pylon (1).webp",
+          alt: "Multi-tenant entrance sign on a dark brick masonry base in the Edmonton area",
+        },
+        {
+          src: "/gallery/services/pylon/Jassal Signs-Pylon (2).webp",
+          alt: "Illuminated plaza sign on a solid architectural base in Edmonton",
+        },
+        {
+          src: "/gallery/services/pylon/Jassal Signs-Pylon (5).jpg",
+          alt: "Multi-tenant plaza entrance sign with architectural base in the Edmonton area",
+        },
+        {
+          src: "/gallery/services/pylon/pylon3.webp",
+          alt: "Multi-tenant plaza ground sign with geometric base panel in Edmonton",
+        },
+      ],
+    },
   },
   contactPage: {
     SURREY: {

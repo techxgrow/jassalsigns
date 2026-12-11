@@ -231,6 +231,7 @@ const ProductPage = ({ slug: propSlug, productData, initialGalleryImages = [] })
     storefrontsigns: "Storefront Signs Edmonton | Retail Store Signs | Jassal Signs",
     wallgraphics: "Wall Graphics Edmonton | Murals & Large Format | Jassal Signs",
     ledsigns: "LED Signs Edmonton | Digital & Electronic Signs | Jassal Signs",
+    monumentsigns: "Monument Signs Edmonton | Entrance & Ground Signs | Jassal Signs",
   };
 
   const productSeoDescriptions = {
@@ -246,6 +247,7 @@ const ProductPage = ({ slug: propSlug, productData, initialGalleryImages = [] })
     storefrontsigns: "Custom storefront signs in Edmonton: channel letters, lightboxes and fascia signs, designed, permitted and installed in-house. Free quote: (780) 437-7790.",
     wallgraphics: "Custom wall graphics, wall murals and large format prints for Edmonton offices, restaurants and stores, printed and installed in-house. Free quote: (780) 437-7790.",
     ledsigns: "LED and digital signs in Edmonton: message centres, illuminated signs and LED retrofits, designed, permitted and installed. Free quote: (780) 437-7790.",
+    monumentsigns: "Custom monument signs in Edmonton for offices, clinics, plazas and churches, designed, permitted and installed in-house. Free quote: (780) 437-7790.",
   };
 
   const pageTitle = productSeoTitles[slug] || "Custom Signs in Edmonton, AB | Jassal Signs";
