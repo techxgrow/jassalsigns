@@ -10,6 +10,7 @@ import BmaBadge from "./BmaBadge";
 import {
   FACEBOOK_URL,
   GOOGLE_RATING,
+  GOOGLE_REVIEW_COUNT,
   GOOGLE_PROFILE_URL,
   GOOGLE_REVIEWS_WRITE_URL,
 } from "@/lib/constants";
@@ -270,32 +271,35 @@ const CityFooter = () => {
                 </a>
               </div>
 
-              <div>
+              <div className="w-full md:w-fit p-4 rounded-2xl bg-white/[0.04] border border-white/[0.12]">
                 <a
                   href={GOOGLE_PROFILE_URL}
                   target="_blank"
                   rel="noopener"
-                  aria-label={`Rated ${GOOGLE_RATING} out of 5 on Google`}
-                  className="inline-flex items-center gap-1.5 text-gray-400 hover:text-white font-bold text-sm transition-colors"
+                  aria-label={`Rated ${GOOGLE_RATING} out of 5 from ${GOOGLE_REVIEW_COUNT} Google reviews`}
+                  className="flex items-center gap-2.5"
                 >
-                  <FcGoogle className="w-4 h-4 shrink-0" aria-hidden="true" />
+                  <FcGoogle className="w-7 h-7 shrink-0" aria-hidden="true" />
+                  <span className="text-[26px] font-bold text-white leading-none">
+                    {GOOGLE_RATING}
+                  </span>
                   <span className="inline-flex items-center gap-0.5 text-[#FBBC04]" aria-hidden="true">
                     {[...Array(5)].map((_, i) => (
-                      <FaStar key={i} className="w-3.5 h-3.5" />
+                      <FaStar key={i} className="w-5 h-5" />
                     ))}
                   </span>
-                  <span>{GOOGLE_RATING}</span>
                 </a>
-                <div className="mt-2">
-                  <a
-                    href={GOOGLE_REVIEWS_WRITE_URL}
-                    target="_blank"
-                    rel="noopener"
-                    className="inline-block px-4 py-1.5 rounded-full bg-white/5 border border-white/10 text-gray-300 hover:bg-[#ED1D26] hover:text-white hover:border-[#ED1D26] font-bold text-xs transition-all"
-                  >
-                    Write a review
-                  </a>
-                </div>
+                <p className="mt-1.5 text-gray-400 font-bold text-sm">
+                  {GOOGLE_REVIEW_COUNT} Google reviews
+                </p>
+                <a
+                  href={GOOGLE_REVIEWS_WRITE_URL}
+                  target="_blank"
+                  rel="noopener"
+                  className="inline-block mt-3 px-4 py-2 rounded-full bg-[#ED1D26] text-white font-bold text-xs hover:bg-red-600 transition-all duration-300"
+                >
+                  Write a review
+                </a>
               </div>
             </div>
           </div>
