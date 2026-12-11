@@ -1423,83 +1423,117 @@ export const data = {
       },
     },
     pylonsigns: {
-      heading: "High-Visibility Pylon Signs in Edmonton",
-      introHeading: "Command the Roadside. Capture Every Lead.",
-      para1: `In a busy city like Edmonton, visibility is everything. A pylon sign is more than just a sign; it’s a landmark. These freestanding structures are designed to be seen from hundreds of yards away, making them essential for businesses located near high-speed roads or tucked away in large shopping plazas. At Jassal Signs, we handle the entire process—from structural engineering and city permits to fabrication and heavy-duty installation. With 20+ years of experience, we ensure your pylon is built to stay level and look pristine through Alberta’s toughest winds and winters.`,
-
-      para2: `Designed to withstand the elements, our pylon signs are constructed using strong, weather-resistant materials like steel, aluminum, and durable acrylics. Whether you're branding a single business or showcasing multiple tenants in one structure, we design each sign for clarity, strength, and long-term performance.`,
-
-      para3: `From illuminated LED displays to changeable panels and digital integrations, we provide pylon signs that combine branding with functionality. We ensure your sign complies with local regulations and stands tall as a lasting representation of your business.`,
-
-      para4: `Our team manages the full process — from design, permitting, and engineering to fabrication and installation. Whether you're replacing an old pylon or starting from scratch, we’ll deliver a sign that gets noticed.`,
-
-      para5: `Make a powerful first impression from afar with a custom pylon sign that reflects the quality of your brand and invites customers in with confidence.`,
-      closingH2Heading: `Reliable Pylon Sign Company Near You in <span class="text-[#ED1D26]">Edmonton</span>`,
-      closingParagraph: `Jassal Signs builds and installs pylon signs across Edmonton and Alberta that give businesses maximum roadside visibility. From single-tenant pylons to large multi-tenant directories, we manage the full scope — engineering, city permits, fabrication, and installation — with our own crew. If your business needs a pylon sign from a proven sign company near you, Jassal Signs is Edmonton's top choice.`,
+      heading: "Pylon & Monument Signs in Edmonton",
+      eyebrow: "Edmonton Pylon Sign Specialists",
+      subHeading: "Jassal Signs designs, permits, fabricates and installs freestanding pylon, monument and multi-tenant signs for Edmonton businesses, plazas and commercial properties.",
+      introHeading: "Pylon Signs in Edmonton",
+      introSubheading: "Be seen from the road before customers reach your door.",
+      para1: `A pylon sign is a tall, freestanding sign mounted on one or more poles, usually near the road, so drivers can spot your business from a distance. Monument signs are lower signs on a solid base, common at office parks, clinics and churches. Both are among the most valuable signs a property can have, especially on busy Edmonton roads where buildings sit back behind parking lots. At Jassal Signs we handle the full project in-house: design, engineering coordination, City of Edmonton development and building permits, fabrication, foundations and installation. With 20+ years of signage experience, we build pylon signs made to stand up to Alberta wind, snow and cold.`,
+      closingH2Heading: `Your Trusted Pylon Sign Company in <span class="text-[#ED1D26]">Edmonton</span>`,
+      closingParagraph: `When Edmonton property owners and businesses need a sign that drivers can't miss, they choose Jassal Signs. We design, permit, fabricate and install pylon, monument and multi-tenant signs in-house for clients across Edmonton, St. Albert, Sherwood Park, Spruce Grove, Leduc, Red Deer and Calgary. Our plaza pylons carry tenant panels for brands such as Tim Hortons, Bell, Edo Japan and Chatime. Planning a pylon sign? Read our guide, [Pylon Sign Cost & Permits in Edmonton](/blogs/edmonton-pylon-signs-guide), or call (780) 437-7790 for a free site visit and quote.`,
+      faqHeading: "Frequently Asked Questions About Pylon Signs in Edmonton",
+      faqSubheading: "Straight answers on pylon sign cost, permits and installation in Edmonton.",
       consultationObj: {
-        heading: "Our Pylon Signage Solutions",
+        heading: "Pylon Sign Solutions for Edmonton Businesses",
+        subHeading: "",
+        bodyIntro: "From a single-business pylon to a multi-tenant plaza sign, we design and build every freestanding sign in-house at our Edmonton shop at 9888 47 Ave NW and manage the permits and installation for you.",
         bulletList: [
           {
-            label: "Single-Tenant Pylons",
+            label: "Single-Tenant Pylon Signs",
             value:
-              "A dedicated, massive branding statement for standalone businesses like car dealerships, gas stations, or major retailers.",
+              "A tall, illuminated sign for one business, such as a restaurant, dealership or gas station, built to be seen from the road day and night.",
           },
           {
-            label: "Multi-Tenant Plazas",
+            label: "Multi-Tenant Pylon Signs",
             value:
-              "Organized, professional listings for shopping centers that give every tenant equal visibility and a clean, uniform look.",
+              "One structure with individual tenant panels for plazas and strip malls. Panels can be swapped when tenants change without replacing the sign.",
           },
           {
-            label: "LED Digital Centers",
+            label: "Monument Signs",
             value:
-              "Integrate a dynamic LED screen into your pylon to display real-time promotions, weather, or community messages.",
+              "Low, ground-level signs on a solid base in aluminum, masonry-look finishes or stone. Ideal for office parks, clinics, schools and churches.",
           },
           {
-            label: "Illuminated Sign Boxes",
+            label: "Illuminated Cabinets & Faces",
             value:
-              "Classic backlit panels that ensure your name is bright and legible 24 hours a day.",
+              "LED-lit sign cabinets with printed or routed faces for strong night-time visibility and lower power use than older fluorescent signs.",
           },
           {
-            label: "Custom Pole Signs",
+            label: "Digital & LED Message Centres",
             value:
-              "Slimmer, elevated signs perfect for tight urban spaces where you still need to clear the height of surrounding trees or buildings.",
+              "Programmable LED displays built into a pylon or monument sign, subject to City of Edmonton digital sign rules.",
           },
           {
-            label: "Architectural Pylons",
+            label: "Pylon Refacing & Upgrades",
             value:
-              "Custom-designed structures that match the masonry and aesthetic of your building for a premium, integrated look.",
+              "New faces, LED retrofits or a full refresh for an existing pylon sign, often a faster and lower-cost option than a new structure.",
           },
         ],
         faqs: [
           {
-            question: "How much does a pylon sign cost in Edmonton or Alberta?",
+            question: "How much does a pylon sign cost in Edmonton?",
             answer:
-              "Pylon sign costs in Edmonton and Alberta typically start around $8,000 for a basic single-tenant pole sign and can reach $30,000–$50,000+ for large illuminated multi-tenant directory pylons. Factors affecting cost include height, cabinet size, number of tenant panels, LED vs. static faces, structural engineering, and installation complexity. Jassal Signs provides detailed, transparent quotes for pylon projects across Edmonton, Calgary, Red Deer, and throughout Alberta.",
+              "The cost of a pylon sign depends on your requirements: height, size, the number of tenant panels, lighting, engineering and foundation work. Monument signs usually cost less because they are shorter and need a smaller foundation, and refacing an existing pylon is often the most affordable upgrade. We give a free, itemized quote after a site visit.",
+          },
+          {
+            question: "Do pylon signs need a permit in Edmonton?",
+            answer:
+              "Yes. Freestanding signs in Edmonton need a sign development permit from the City, and most pylon signs also need a building permit and engineered drawings. Illuminated signs also need an electrical permit. Rules on height, size and setbacks depend on the property's zoning. Jassal Signs prepares and submits the permits for you.",
           },
           {
             question: "What is the difference between a pylon sign and a monument sign?",
             answer:
-              "A pylon sign is elevated on one or two poles — designed for visibility from a distance, like from a highway or busy road. A monument sign sits low to the ground on a solid base — more architectural, often used at building entrances or in upscale retail settings. Pylon signs are better for high-traffic roadside visibility; monument signs are better for close-up, professional branding. Jassal Signs builds both for Alberta businesses.",
+              "A pylon sign is tall and raised on one or more poles, so it can be seen over parked cars from a distance. A monument sign sits low on a solid base near the ground. Pylons suit roadside businesses and plazas; monument signs suit offices, clinics and entrances.",
           },
           {
-            question: "Do pylon signs require permits in Edmonton and other Alberta cities?",
+            question: "How long does a pylon sign project take?",
             answer:
-              "Yes — pylon signs require both a development permit and a structural/building permit in Edmonton, and similar requirements apply in Calgary, Red Deer, Sherwood Park, and other Alberta municipalities. Because of their height and structural nature, the engineering documentation and city review process is more involved than smaller signs. Jassal Signs manages the entire permit process on your behalf, including structural drawings where required.",
+              "Pylon signs take longer than wall signs because they need engineering, a development permit, usually a building permit, and a foundation. Permits and engineering are usually the longest steps; fabrication in our own Edmonton shop keeps the build on schedule. We give you a timeline with your quote.",
           },
           {
-            question: "How long does it take to get a pylon sign installed in Alberta?",
+            question: "Can you replace the faces on our existing pylon sign?",
             answer:
-              "End-to-end, pylon sign projects in Edmonton and Alberta typically take 10–16 weeks. Permit review alone can take 4–6 weeks with the City of Edmonton. Fabrication, foundation work, and installation add another 4–8 weeks. Jassal Signs builds permit timelines into the project schedule from the start — important if you're working toward a specific grand opening date.",
+              "Yes. If the structure is sound, we can replace the faces, add new tenant panels or retrofit the lighting to LED. Changing only the sign copy is often simpler to approve than a new sign. We inspect the existing sign before quoting.",
           },
           {
-            question: "Can an existing pylon sign be rebranded or updated without replacing the whole structure?",
+            question: "Can a pylon sign have a digital LED display?",
             answer:
-              "In many cases, yes. If the existing pole structure is sound, the cabinet faces can be replaced, tenant panels updated, and lighting upgraded to LED — often at a fraction of full replacement cost. Jassal Signs assesses existing pylon structures for businesses across Edmonton and Alberta and recommends the most cost-effective update path based on the condition of the structure.",
+              "Yes. We can add an LED message centre to a new or existing pylon or monument sign. The City of Edmonton has specific rules for digital signs, including where they are allowed and how often messages can change, so we check your site's zoning before designing one.",
+          },
+        ],
+      },
+      industriesObj: {
+        heading: "Pylon Signs for Every Edmonton Property",
+        desc: "We build pylon and monument signs for property owners, developers and businesses across Edmonton and the surrounding area. Plaza owners use multi-tenant pylons to give every tenant road visibility; dealerships, restaurants and gas stations rely on tall illuminated pylons to catch drivers early; and clinics, offices and churches often choose monument signs for a clean, permanent entrance.",
+        industries: [
+          { name: "Shopping Plazas & Strip Malls", icon: "ShoppingBag" },
+          { name: "Auto Dealerships", icon: "Factory" },
+          { name: "Gas Stations & Convenience", icon: "ShoppingBag" },
+          { name: "Restaurants & Drive-Thrus", icon: "Utensils" },
+          { name: "Hotels & Motels", icon: "Building2" },
+          { name: "Medical & Dental Clinics", icon: "Stethoscope" },
+          { name: "Office & Business Parks", icon: "Building2" },
+          { name: "Churches & Community Centres", icon: "Home" },
+          { name: "Industrial & Warehouse Sites", icon: "Factory" },
+        ],
+      },
+      processObj: {
+        heading: "Our Simple 3-Step Pylon Sign Process",
+        steps: [
+          {
+            number: "01",
+            title: "Design & Permits",
+            desc: "We review your site, setbacks and the zoning rules, design the sign to scale on a photo of your property, and coordinate engineering. Then we prepare and submit the City of Edmonton development and building permits.",
           },
           {
-            question: "What size pylon sign do I need for my business in Edmonton?",
-            answer:
-              "Height and size depend on your road speed limit, setback from the road, and surrounding visual competition. A business on a 60 km/h street needs a different sign than one on a 100 km/h highway. Edmonton's sign bylaws also regulate maximum height and area by zone. Jassal Signs conducts site assessments to recommend the right dimensions for your specific location — balancing visibility, bylaw compliance, and budget.",
+            number: "02",
+            title: "In-House Fabrication",
+            desc: "Cabinets, faces and structural parts are built and wired at our Edmonton shop, with LED lighting tested before the sign leaves the building.",
+          },
+          {
+            number: "03",
+            title: "Professional Installation",
+            desc: "Our crew handles the foundation, crane installation and electrical connection by a certified sign technician or master electrician. We confirm your schedule with your quote; permits and engineering are usually the longest steps.",
           },
         ],
       },
