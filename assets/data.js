@@ -2814,6 +2814,149 @@ export const data = {
         },
       ],
     },
+    signrepair: {
+      heading: "Sign Repair & Maintenance in Edmonton",
+      eyebrow: "Edmonton Sign Service Specialists",
+      subHeading: "Jassal Signs repairs and maintains business signs across Edmonton, from burned-out channel letters and lightboxes to LED retrofits, new faces and sign removal.",
+      heroImage: "/gallery/services/pylon/Jassal Signs-Pylon (11).webp",
+      introHeading: "Sign Repair in Edmonton",
+      introSubheading: "Keep your sign working as hard as you do.",
+      para1: `A sign with dark letters or a cracked face tells customers you might be closed, or that details don't matter. In Edmonton, cold, wind, ice and summer storms are hard on signs, and lighting failures are the most common problem. At Jassal Signs we repair and maintain all types of business signs, not only the ones we built: channel letters, lightboxes, pylon and monument signs. Because we fabricate signs in-house, we can make replacement faces, letters and parts in our own Edmonton shop. With 20+ years of signage experience, we help businesses get their signs working again quickly.`,
+      closingH2Heading: `Your Trusted Sign Repair Company in <span class="text-[#ED1D26]">Edmonton</span>`,
+      closingParagraph: `When an Edmonton business sign stops working, owners and property managers call Jassal Signs. We repair, maintain and upgrade signs of every type for clients across Edmonton, St. Albert, Sherwood Park, Spruce Grove, Leduc, Red Deer and Calgary. Planning a replacement instead? See our [outdoor signs in Edmonton](/products/outdoorsigns) and [LED signs in Edmonton](/products/ledsigns) pages, or call (780) 437-7790 to book a repair.`,
+      faqHeading: "Frequently Asked Questions About Sign Repair in Edmonton",
+      faqSubheading: "Straight answers on sign repair, LED retrofits and maintenance in Edmonton.",
+      consultationObj: {
+        heading: "Sign Repair Services for Edmonton Businesses",
+        subHeading: "",
+        bodyIntro: "From a single dark letter to a full pylon refresh, we diagnose and repair signs across Edmonton, with parts and faces made in-house at our shop at 9888 47 Ave NW.",
+        bulletList: [
+          {
+            label: "Lighting Repairs",
+            value:
+              "Fixing dark or flickering letters and cabinets by replacing LED modules, power supplies, ballasts and wiring.",
+          },
+          {
+            label: "LED Retrofits",
+            value:
+              "Converting fluorescent and neon signs to LED for lower power use and fewer repairs.",
+          },
+          {
+            label: "Sign Face Replacement",
+            value:
+              "New acrylic or flex faces for lightboxes and pylon signs after damage, fading or a rebrand.",
+          },
+          {
+            label: "Channel Letter Repairs",
+            value:
+              "Replacing damaged faces, trim caps or returns and resealing letters against water.",
+          },
+          {
+            label: "Pylon & Monument Repairs",
+            value:
+              "Fixing tenant panels, cabinets, lighting and structural issues on freestanding signs.",
+          },
+          {
+            label: "Sign Removal & Disposal",
+            value:
+              "Removing old signs safely, patching the wall and disposing of the materials.",
+          },
+        ],
+        faqs: [
+          {
+            question: "How much does sign repair cost in Edmonton?",
+            answer:
+              "Sign repair cost depends on the problem, the sign type, the parts needed and whether a lift or bucket truck is required. Replacing a power supply costs much less than a new sign face or structural repair. We give a clear quote after reviewing photos or inspecting the sign.",
+          },
+          {
+            question: "Why are some letters on my sign not lighting up?",
+            answer:
+              "The most common causes are a failed power supply, a damaged LED module or a wiring fault, often caused by water getting into the letter. We test the lighting, find the failed part and replace it.",
+          },
+          {
+            question: "Do you repair signs made by other companies?",
+            answer:
+              "Yes. We repair and maintain all types of business signs, whoever built them, including channel letters, lightboxes, pylon and monument signs.",
+          },
+          {
+            question: "Is it worth converting my sign to LED?",
+            answer:
+              "Usually, yes. LED retrofits use much less electricity than fluorescent tubes or neon, last longer and need fewer repairs. For older signs, a retrofit is often the best value compared with repeated lighting repairs.",
+          },
+          {
+            question: "Can you replace a damaged or faded sign face?",
+            answer:
+              "Yes. We make new faces for lightboxes and pylon signs in our Edmonton shop, with your current or updated graphics, and install them in the existing cabinet.",
+          },
+          {
+            question: "How quickly can you fix my sign?",
+            answer:
+              "Timing depends on the repair and the parts needed. Common lighting repairs can often be done in a single visit; custom faces or parts take longer to fabricate. We give you a timeline with your quote.",
+          },
+        ],
+      },
+      industriesObj: {
+        heading: "Sign Repair for Every Edmonton Property",
+        desc: "We service signs for property managers, plaza owners, franchise operators and independent businesses across Edmonton and the surrounding area. Property managers rely on us to keep pylon and tenant signs working across multiple sites, while businesses call us when a storefront sign goes dark or gets damaged.",
+        industries: [
+          { name: "Property Managers", icon: "Building2" },
+          { name: "Shopping Plazas", icon: "ShoppingBag" },
+          { name: "Restaurants", icon: "Utensils" },
+          { name: "Retail Stores", icon: "ShoppingBag" },
+          { name: "Gas Stations", icon: "ShoppingBag" },
+          { name: "Franchise Locations", icon: "Utensils" },
+          { name: "Medical Clinics", icon: "Stethoscope" },
+          { name: "Churches", icon: "Home" },
+          { name: "Industrial Sites", icon: "Factory" },
+        ],
+      },
+      processObj: {
+        heading: "Our Simple 3-Step Sign Repair Process",
+        steps: [
+          {
+            number: "01",
+            title: "Inspection & Quote",
+            desc: "Send us photos or book a site visit. We diagnose the problem and give you a clear quote for the repair or upgrade.",
+          },
+          {
+            number: "02",
+            title: "Parts & Fabrication",
+            desc: "We source replacement parts and make new faces, letters or panels in our Edmonton shop.",
+          },
+          {
+            number: "03",
+            title: "Repair On Site",
+            desc: "Our crew completes the repair with the right equipment, and electrical work is done by a certified sign technician or master electrician.",
+          },
+        ],
+      },
+      galleryImages: [
+        {
+          src: "/gallery/services/pylon/Jassal Signs-Pylon (11).webp",
+          alt: "Sign technician on a boom lift servicing a multi-tenant pylon sign in Edmonton",
+        },
+        {
+          src: "/gallery/services/indoor/IMG-20221130-WA0005.webp",
+          alt: "Technician installing and servicing an illuminated storefront lightbox sign in Edmonton",
+        },
+        {
+          src: "/gallery/services/pylon/Jassal Signs-Pylon (12).webp",
+          alt: "Serviced multi-tenant plaza pylon sign with updated tenant panels in the Edmonton area",
+        },
+        {
+          src: "/gallery/services/pylon/pylon.jpeg",
+          alt: "Illuminated multi-tenant pylon sign with bright LED cabinets at night in Edmonton",
+        },
+        {
+          src: "/gallery/services/outdoor/outdoor(1).webp",
+          alt: "Illuminated LED channel letters serviced and lit on a commercial building in Edmonton",
+        },
+        {
+          src: "/gallery/services/outdoor/outdoor.webp",
+          alt: "Bright LED channel letter storefront sign maintained in the Edmonton area",
+        },
+      ],
+    },
   },
   contactPage: {
     SURREY: {
