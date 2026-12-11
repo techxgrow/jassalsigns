@@ -2222,6 +2222,157 @@ export const data = {
         },
       ],
     },
+    storefrontsigns: {
+      heading: "Storefront Signs in Edmonton",
+      eyebrow: "Edmonton Storefront Sign Specialists",
+      subHeading: "Jassal Signs designs, permits, fabricates and installs custom storefront signs for Edmonton retailers, restaurants and clinics, from lightboxes to illuminated channel letters.",
+      heroImage: "/gallery/services/outdoor/outdoor.webp",
+      introHeading: "Custom Storefront Signs in Edmonton",
+      introSubheading: "The sign that turns people walking by into customers.",
+      para1: `Your storefront sign is the first thing customers see and often what makes them stop. In Edmonton plazas and strip malls, a good storefront sign has to stand out next to the neighbours, follow the landlord's sign criteria, pass the City of Edmonton permit process and stay bright through –30°C winters. At Jassal Signs we build storefront signs in-house as illuminated channel letters, lightbox (cabinet) signs, dimensional letters or flat fascia panels, chosen for your brand, your building and your budget. With 20+ years of signage experience, we handle the whole job: design, landlord drawings, permits, fabrication and installation.`,
+      closingH2Heading: `Your Trusted Storefront Sign Company in <span class="text-[#ED1D26]">Edmonton</span>`,
+      closingParagraph: `When Edmonton businesses need a storefront sign that brings customers in, they choose Jassal Signs. We design, permit, fabricate and install storefront signs in-house for clients across Edmonton, St. Albert, Sherwood Park, Spruce Grove, Leduc, Red Deer and Calgary. Comparing options? See our [channel letters in Edmonton](/products/channelletters) page, or read [Choosing a Storefront Sign in Edmonton: Owner's Checklist](/blogs/edmonton-commercial-business-signage-guide). Call (780) 437-7790 for a free site visit and quote.`,
+      faqHeading: "Frequently Asked Questions About Storefront Signs in Edmonton",
+      faqSubheading: "Straight answers on storefront sign cost, permits and landlord approval in Edmonton.",
+      consultationObj: {
+        heading: "Storefront Sign Solutions for Edmonton Businesses",
+        subHeading: "",
+        bodyIntro: "Whether you're opening a new location or replacing a tired sign, we design, fabricate and install every storefront sign in-house at our Edmonton shop at 9888 47 Ave NW.",
+        bulletList: [
+          {
+            label: "Illuminated Channel Letters",
+            value:
+              "Individual 3D letters lit with LEDs, the most popular premium storefront sign and often required by plaza landlords.",
+          },
+          {
+            label: "Lightbox (Cabinet) Signs",
+            value:
+              "One illuminated aluminum box with your graphics on the face. Bright, readable and easy to update.",
+          },
+          {
+            label: "Dimensional Letters & Logos",
+            value:
+              "Non-lit 3D letters in aluminum, acrylic or PVC for a clean, modern storefront.",
+          },
+          {
+            label: "Fascia Panel Signs",
+            value:
+              "Flat ACM or aluminum panels with printed or cut-vinyl graphics, a cost-effective storefront option.",
+          },
+          {
+            label: "Window & Door Graphics",
+            value:
+              "Hours, logos, promotions and frosted film that complete your storefront at eye level.",
+          },
+          {
+            label: "Blade & Projecting Signs",
+            value:
+              "Double-sided signs mounted at 90° so people walking or driving along the street see you as they approach.",
+          },
+        ],
+        faqs: [
+          {
+            question: "How much does a storefront sign cost in Edmonton?",
+            answer:
+              "Storefront sign cost depends on your requirements: the sign type, size, lighting, materials and installation. Fascia panels and lightboxes are usually more affordable than illuminated channel letters. We focus on quality materials at real value for money, and give a free, itemized quote after a site visit.",
+          },
+          {
+            question: "Do I need a permit for a storefront sign in Edmonton?",
+            answer:
+              "In most cases, yes. The City of Edmonton requires a sign development permit before a permanent sign is installed on private property, and illuminated signs also need an electrical permit. Jassal Signs prepares and submits the permit applications for you.",
+          },
+          {
+            question: "Do I need my landlord's approval for a storefront sign?",
+            answer:
+              "Usually, yes. Most plazas and commercial leases have sign criteria that set the size, type, colours and mounting of tenant signs. We review your lease sign criteria and prepare drawings for landlord approval before applying for the City permit.",
+          },
+          {
+            question: "Should I choose channel letters or a lightbox?",
+            answer:
+              "Channel letters are individual 3D letters that look premium and are often required by landlords. A lightbox is a single illuminated cabinet that costs less and is easy to update. We'll recommend the best fit for your brand, building and budget.",
+          },
+          {
+            question: "Which storefront signs last longest in Edmonton winters?",
+            answer:
+              "Aluminum construction, sealed LED lighting and UV-resistant faces hold up best to Edmonton's cold, snow and sun. Channel letters and aluminum lightboxes built and installed properly stay bright and weather-tight for many years.",
+          },
+          {
+            question: "Can you replace the sign from the previous tenant?",
+            answer:
+              "Yes. We can remove an old sign, patch the wall and install your new sign, or reface an existing lightbox with new graphics if the cabinet is in good condition and the landlord allows it.",
+          },
+        ],
+      },
+      industriesObj: {
+        heading: "Storefront Signs for Every Edmonton Business",
+        desc: "We build storefront signs for independent shops and national brands across Edmonton and the surrounding area, including Booster Juice, Famoso Neapolitan Pizzeria, Freshslice Pizza, Quesada Burritos & Tacos and Great Clips. Retailers and restaurants often choose illuminated channel letters or lightboxes for night-time visibility, while clinics and offices lean towards halo-lit or dimensional letters for a professional look.",
+        industries: [
+          { name: "Retail Stores", icon: "ShoppingBag" },
+          { name: "Restaurants & Cafés", icon: "Utensils" },
+          { name: "Quick-Service Franchises", icon: "Utensils" },
+          { name: "Medical & Dental Clinics", icon: "Stethoscope" },
+          { name: "Salons & Barbers", icon: "Sparkles" },
+          { name: "Liquor & Convenience Stores", icon: "ShoppingBag" },
+          { name: "Daycares & Schools", icon: "GraduationCap" },
+          { name: "Professional Offices", icon: "Building2" },
+          { name: "Fitness Studios", icon: "Dumbbell" },
+        ],
+      },
+      processObj: {
+        heading: "Our Simple 3-Step Storefront Sign Process",
+        steps: [
+          {
+            number: "01",
+            title: "Design & Approvals",
+            desc: "We measure your storefront, review your landlord's sign criteria and send a scaled proof on a photo of your unit. We prepare drawings for landlord approval and submit the City of Edmonton sign permit and any electrical permit.",
+          },
+          {
+            number: "02",
+            title: "In-House Fabrication",
+            desc: "Every sign is built at our Edmonton shop, with LED lighting installed and tested before it leaves the building.",
+          },
+          {
+            number: "03",
+            title: "Professional Installation",
+            desc: "Our crew installs your sign level and secure, and illuminated signs are connected by a certified sign technician or master electrician. We confirm your schedule with your quote; permit approval is usually the longest step.",
+          },
+        ],
+      },
+      galleryImages: [
+        {
+          src: "/gallery/services/outdoor/outdoor.webp",
+          alt: "Illuminated channel letter storefront sign on a dental clinic fascia in the Edmonton area",
+        },
+        {
+          src: "/gallery/services/outdoor/outdoor(1).webp",
+          alt: "Illuminated LED channel letters mounted on dark storefront panels in Edmonton",
+        },
+        {
+          src: "/gallery/services/outdoor/outdoor2.webp",
+          alt: "Storefront dimensional letters and opening banner on a commercial retail unit in Edmonton",
+        },
+        {
+          src: "/gallery/services/channel-sales/channel-outdoor.webp",
+          alt: "Storefront fascia channel letters and window decals on a retail building in Edmonton",
+        },
+        {
+          src: "/gallery/services/channel-sales/Jassal Signs-Outdoor Signs (1).webp",
+          alt: "Illuminated storefront channel letters with full-height printed window graphics in Edmonton",
+        },
+        {
+          src: "/gallery/services/channel-sales/channel-jassal-signs.jpeg",
+          alt: "Illuminated storefront lightbox cabinet sign above a retail entrance in Edmonton",
+        },
+        {
+          src: "/gallery/services/channel-sales/channel-outdoor-jassalsigns.jpeg",
+          alt: "Dimensional gold storefront letters on a black fascia panel in the Edmonton area",
+        },
+        {
+          src: "/gallery/services/channel-sales/Jassal Signs-Outdoor Signs (3).webp",
+          alt: "Custom-shaped illuminated logo and channel letters on a commercial building in Edmonton",
+        },
+      ],
+    },
   },
   contactPage: {
     SURREY: {
