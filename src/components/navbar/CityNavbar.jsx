@@ -17,7 +17,6 @@ import logo from "@/logo.png";
 import {
   FACEBOOK_URL,
   GOOGLE_RATING,
-  GOOGLE_REVIEW_COUNT,
   GOOGLE_PROFILE_URL,
 } from "@/lib/constants";
 const CityNavbar = () => {
@@ -149,7 +148,7 @@ const CityNavbar = () => {
               href={GOOGLE_PROFILE_URL}
               target="_blank"
               rel="noopener"
-              aria-label={`Rated ${GOOGLE_RATING} out of 5 from ${GOOGLE_REVIEW_COUNT} Google reviews`}
+              aria-label={`Rated ${GOOGLE_RATING} out of 5 on Google`}
               className="flex gap-1.5 items-center text-base text-white no-underline hover:no-underline"
             >
               <FcGoogle className="text-2xl shrink-0" aria-hidden="true" />
@@ -158,9 +157,7 @@ const CityNavbar = () => {
                   <FaStar key={i} className="w-3.5 h-3.5" />
                 ))}
               </span>
-              <span>
-                {GOOGLE_RATING} ({GOOGLE_REVIEW_COUNT})
-              </span>
+              <span>{GOOGLE_RATING}</span>
             </a>
             <a
               href={FACEBOOK_URL}

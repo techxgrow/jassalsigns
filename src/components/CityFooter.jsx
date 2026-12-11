@@ -10,7 +10,6 @@ import BmaBadge from "./BmaBadge";
 import {
   FACEBOOK_URL,
   GOOGLE_RATING,
-  GOOGLE_REVIEW_COUNT,
   GOOGLE_PROFILE_URL,
   GOOGLE_REVIEWS_WRITE_URL,
 } from "@/lib/constants";
@@ -276,7 +275,7 @@ const CityFooter = () => {
                   href={GOOGLE_PROFILE_URL}
                   target="_blank"
                   rel="noopener"
-                  aria-label={`Rated ${GOOGLE_RATING} out of 5 from ${GOOGLE_REVIEW_COUNT} Google reviews`}
+                  aria-label={`Rated ${GOOGLE_RATING} out of 5 on Google`}
                   className="flex items-center gap-2.5"
                 >
                   <FcGoogle className="w-7 h-7 shrink-0" aria-hidden="true" />
@@ -290,7 +289,7 @@ const CityFooter = () => {
                   </span>
                 </a>
                 <p className="mt-1.5 text-gray-400 font-bold text-sm">
-                  {GOOGLE_REVIEW_COUNT} Google reviews
+                  Top-rated on Google
                 </p>
                 <a
                   href={GOOGLE_REVIEWS_WRITE_URL}
