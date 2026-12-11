@@ -6,13 +6,14 @@ import {
   FaInstagram,
   FaLinkedin,
   FaChevronDown,
+  FaStar,
 } from "react-icons/fa";
 import { IoMdClose } from "react-icons/io";
 import { useEffect, useState, useRef } from "react";
 import Link from "next/link";
 import { useRouter } from "next/router";
 import logo from "@/logo.png";
-import { FACEBOOK_URL } from "@/lib/constants";
+import { FACEBOOK_URL, GOOGLE_RATING, GOOGLE_PROFILE_URL } from "@/lib/constants";
 const CityNavbar = () => {
   const [menuOpen, setMenuOpen] = useState(false);
   const [isScrolling, setIsScrolling] = useState(false);
@@ -138,6 +139,15 @@ const CityNavbar = () => {
           </div>
 
           <div className="flex space-x-4 items-center text-lg text-white">
+            <a
+              href={GOOGLE_PROFILE_URL}
+              target="_blank"
+              rel="noopener"
+              className="flex gap-1.5 items-center text-base text-white hover:underline"
+            >
+              <FaStar className="text-[#FBBC04]" aria-hidden="true" />
+              <span>{GOOGLE_RATING} on Google</span>
+            </a>
             <a
               href={FACEBOOK_URL}
               aria-label="Facebook"

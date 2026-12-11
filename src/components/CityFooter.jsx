@@ -1,12 +1,17 @@
 import Link from "next/link";
 import React from "react";
-import { FaFacebook, FaInstagram, FaLinkedin } from "react-icons/fa";
+import { FaFacebook, FaInstagram, FaLinkedin, FaStar } from "react-icons/fa";
 import { Link as ScrollLink } from "react-scroll";
 import { useRouter } from "next/router";
 import { MapPin, Mail, Phone, ExternalLink, ChevronRight } from "lucide-react";
 import logo from "@/logo.png";
 import BmaBadge from "./BmaBadge";
-import { FACEBOOK_URL } from "@/lib/constants";
+import {
+  FACEBOOK_URL,
+  GOOGLE_RATING,
+  GOOGLE_PROFILE_URL,
+  GOOGLE_REVIEWS_WRITE_URL,
+} from "@/lib/constants";
 // Flag Components
 const CanadaFlag = () => (
   <svg
@@ -262,6 +267,32 @@ const CityFooter = () => {
                 >
                   Sacramento, CA
                 </a>
+              </div>
+
+              <div>
+                <a
+                  href={GOOGLE_PROFILE_URL}
+                  target="_blank"
+                  rel="noopener"
+                  className="inline-flex items-center gap-2 text-gray-400 hover:text-white font-bold text-sm transition-colors"
+                >
+                  <span className="inline-flex items-center gap-0.5 text-[#FBBC04]" aria-hidden="true">
+                    {[...Array(5)].map((_, i) => (
+                      <FaStar key={i} className="w-3.5 h-3.5" />
+                    ))}
+                  </span>
+                  <span>{GOOGLE_RATING} on Google</span>
+                </a>
+                <div className="mt-2">
+                  <a
+                    href={GOOGLE_REVIEWS_WRITE_URL}
+                    target="_blank"
+                    rel="noopener"
+                    className="inline-block px-4 py-1.5 rounded-full bg-white/5 border border-white/10 text-gray-300 hover:bg-[#ED1D26] hover:text-white hover:border-[#ED1D26] font-bold text-xs transition-all"
+                  >
+                    Write a review
+                  </a>
+                </div>
               </div>
             </div>
           </div>
