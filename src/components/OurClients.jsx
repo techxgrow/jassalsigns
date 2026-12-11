@@ -58,9 +58,9 @@ export default function OurClients() {
           <p className="md:text-2xl text-xl text-white uppercase mb-3">
             Trusted By Leading Brands
           </p>
-          <h1 className="md:text-6xl text-4xl text-white font-extrabold">
+          <h2 className="md:text-6xl text-4xl text-white font-extrabold">
             OUR CLIENTS<span className="text-orange-600"></span>
-          </h1>
+          </h2>
         </div>
 
         <div className="relative w-full overflow-hidden">

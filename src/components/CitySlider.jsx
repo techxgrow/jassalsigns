@@ -9,7 +9,7 @@ import { Autoplay, EffectFade } from "swiper/modules";
 import "swiper/css";
 import "swiper/css/effect-fade";
 
-export default function CitySlider({ cityName }) {
+export default function CitySlider({ cityName, heroTitle, heroSubtitle, imageFolder }) {
   const [mounted, setMounted] = React.useState(false);
 
   useEffect(() => {
@@ -17,7 +17,7 @@ export default function CitySlider({ cityName }) {
     AOS.init({ duration: 1000, mirror: true });
   }, []);
 
-  const citySlug = cityName ? cityName.toLowerCase() : "";
+  const citySlug = (imageFolder || (cityName ? cityName.toLowerCase() : "")).trim();
   const slideImages =
     mounted && citySlug
       ? [
@@ -77,36 +77,58 @@ export default function CitySlider({ cityName }) {
             </p>
           </div>
 
-          <h1 className="text-5xl md:text-7xl lg:text-8xl font-black uppercase leading-[0.9] mb-4 tracking-tighter drop-shadow-2xl">
-            JASSAL{" "}
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-white to-gray-400">
-              SIGNS
-            </span>
-            <span className="sr-only">
-              {" "}
-              – Custom Signs, Channel Letters &amp; Vehicle Wraps in Edmonton
-            </span>
-          </h1>
+          {heroTitle ? (
+            <>
+              <h1 className="text-4xl md:text-6xl lg:text-7xl font-black uppercase leading-[0.95] mb-6 tracking-tighter drop-shadow-2xl">
+                {heroTitle}
+              </h1>
 
-          <div
-            className="border-l-4 border-[#ED1D26] pl-6 mb-8 bg-gradient-to-r from-white/10 to-transparent py-2 backdrop-blur-sm rounded-r-xl"
-            data-aos="fade-up"
-            data-aos-delay="400"
-          >
-            <h2 className="text-xl md:text-3xl font-light tracking-wide text-white mb-2">
-              SIGNAGE AND PRINTING SERVICES IN
-              <span className="sr-only">{cityName ? ` ${cityName}` : " Edmonton"}</span>
-            </h2>
-            {mounted && cityName && (
-              <div className="relative">
-                <SmallTextAnimation
-                  text={`${cityName}`}
-                  textColor="#ED1D26"
-                  fontSize="50px"
-                />
+              {heroSubtitle && (
+                <div
+                  className="border-l-4 border-[#ED1D26] pl-6 mb-8 bg-gradient-to-r from-white/10 to-transparent py-3 backdrop-blur-sm rounded-r-xl"
+                  data-aos="fade-up"
+                  data-aos-delay="400"
+                >
+                  <p className="text-base md:text-xl font-medium tracking-wide text-white/95 leading-relaxed">
+                    {heroSubtitle}
+                  </p>
+                </div>
+              )}
+            </>
+          ) : (
+            <>
+              <h1 className="text-5xl md:text-7xl lg:text-8xl font-black uppercase leading-[0.9] mb-4 tracking-tighter drop-shadow-2xl">
+                JASSAL{" "}
+                <span className="text-transparent bg-clip-text bg-gradient-to-r from-white to-gray-400">
+                  SIGNS
+                </span>
+                <span className="sr-only">
+                  {" "}
+                  – Custom Signs, Channel Letters &amp; Vehicle Wraps in Edmonton
+                </span>
+              </h1>
+
+              <div
+                className="border-l-4 border-[#ED1D26] pl-6 mb-8 bg-gradient-to-r from-white/10 to-transparent py-2 backdrop-blur-sm rounded-r-xl"
+                data-aos="fade-up"
+                data-aos-delay="400"
+              >
+                <h2 className="text-xl md:text-3xl font-light tracking-wide text-white mb-2">
+                  SIGNAGE AND PRINTING SERVICES IN
+                  <span className="sr-only">{cityName ? ` ${cityName}` : " Edmonton"}</span>
+                </h2>
+                {mounted && cityName && (
+                  <div className="relative">
+                    <SmallTextAnimation
+                      text={`${cityName}`}
+                      textColor="#ED1D26"
+                      fontSize="50px"
+                    />
+                  </div>
+                )}
               </div>
-            )}
-          </div>
+            </>
+          )}
 
           <div className="mt-10" data-aos="fade-up" data-aos-delay="600">
             <Link

@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import Link from "next/link";
-const OurServices = () => {
+const OurServices = ({ items }) => {
   const [scrollY, setScrollY] = useState(0);
 
   useEffect(() => {
@@ -58,10 +58,12 @@ const OurServices = () => {
     },
   ];
 
+  const displayItems = items || portfolioItems;
+
   return (
     <section className="bg-white">
       <div className="space-y-2 md:space-y-3 px-4 md:px-8 pb-2 md:pb-3">
-        {portfolioItems.map((item, index) => (
+        {displayItems.map((item, index) => (
           <Link
             href={item.link}
             className="overflow-hidden group block rounded-2xl md:rounded-[32px] shadow-sm hover:shadow-lg transition-all duration-500"
@@ -76,11 +78,11 @@ const OurServices = () => {
               <div className="absolute inset-0 bg-black/60  group-hover:opacity-100 transition-opacity duration-500 z-10"></div>
 
               {/* Text content */}
-              <div className="absolute w-full top-0 left-0 h-full flex justify-center items-center flex-col z-20">
-                <h3 className="md:text-5xl text-white text-3xl text-center md:text-left font-extrabold">
+              <div className={`absolute w-full top-0 left-0 h-full flex justify-center items-center flex-col z-20 ${items ? "px-6 text-center" : ""}`}>
+                <h3 className={`${items ? "md:text-4xl text-2xl text-center mb-2" : "md:text-5xl text-3xl text-center md:text-left"} text-white font-extrabold`}>
                   {item.category}
                 </h3>
-                <p className="md:text-xl text-lg text-white text-center md:text-left">
+                <p className={`${items ? "md:text-xl text-sm sm:text-base text-center max-w-3xl" : "md:text-xl text-lg text-center md:text-left"} text-white`}>
                   {item.title}
                 </p>
               </div>

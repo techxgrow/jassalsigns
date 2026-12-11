@@ -1,3 +1,56 @@
+export function getCityServiceCards(cityName) {
+  return [
+    {
+      imgSrc: "/citypage/services/Channel.webp",
+      category: `Channel Letters in ${cityName}`,
+      title: `Front-lit, halo-lit and dual-lit LED channel letters, built in our Edmonton shop and installed on your ${cityName} storefront or building.`,
+      link: "/products/channelletters",
+    },
+    {
+      imgSrc: "/gallery/services/outdoor/outdoor2.webp",
+      category: `Storefront Signs in ${cityName}`,
+      title: "Lightboxes, dimensional letters and fascia signs designed to your landlord's sign criteria.",
+      link: "/products/storefrontsigns",
+    },
+    {
+      imgSrc: "/citypage/services/pylon-new.webp",
+      category: `Pylon & Monument Signs in ${cityName}`,
+      title: "Freestanding pylon, multi-tenant and monument signs, from permits and engineering to foundation and install.",
+      link: "/products/pylonsigns",
+    },
+    {
+      imgSrc: "/citypage/services/vehicle-new.webp",
+      category: `Vehicle Wraps & Fleet Graphics in ${cityName}`,
+      title: "Full and partial wraps, fleet graphics and lettering on premium 3M wrap films.",
+      link: "/products/vehiclewraps",
+    },
+    {
+      imgSrc: "/citypage/services/outdoor.webp",
+      category: `Outdoor Signs in ${cityName}`,
+      title: "Building, blade, panel and directional signs made to survive Alberta weather.",
+      link: "/products/outdoorsigns",
+    },
+    {
+      imgSrc: "/citypage/services/indoor-new.webp",
+      category: `Indoor Signs & Wall Graphics in ${cityName}`,
+      title: "Lobby signs, acrylic and office signs, wayfinding and wall murals.",
+      link: "/products/indoorsigns",
+    },
+    {
+      imgSrc: "/gallery/services/pylon/pylon.jpeg",
+      category: `LED & Digital Signs in ${cityName}`,
+      title: "Digital message centres, LED lightboxes and LED retrofits for existing signs.",
+      link: "/products/ledsigns",
+    },
+    {
+      imgSrc: "/gallery/services/pylon/Jassal Signs-Pylon (11).webp",
+      category: `Sign Repair in ${cityName}`,
+      title: "Lighting repairs, new faces and LED retrofits for signs of any make.",
+      link: "/products/signrepair",
+    },
+  ];
+}
+
 export const cityData = {
   EDMONTON: {
     slug: "EDMONTON",
