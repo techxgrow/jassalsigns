@@ -233,6 +233,48 @@ export const cityData = {
     closingHeading: "Your Local Sign Company for St. Albert",
     closingBody: "When St. Albert businesses want a local sign team that designs, builds and installs everything in-house, they choose Jassal Signs. Book a free site visit or send us a photo of your storefront for a design proof and a free, itemized quote. Call (780) 437-7790 or request a quote online.",
   },
+  SHERWOOD_PARK: {
+    slug: "sherwood-park",
+    name: "Sherwood Park",
+    province: "AB",
+    live: true,
+    isAreaPage: true,
+    headerImageFolder: "edmonton",
+    role: "Service Area",
+    title: "Sign Company Sherwood Park | Pylon Signs & Wraps | Jassal Signs",
+    description: "Pylon signs, storefront signs, channel letters and vehicle wraps for Sherwood Park and Strathcona County businesses. Free quote: (780) 437-7790.",
+    phone: "+1 (780) 437-7790",
+    heroH1: "Sign Company in Sherwood Park, AB",
+    heroSubtitle: "Pylon and monument signs, storefront signs, channel letters and vehicle wraps for Sherwood Park and Strathcona County businesses, built in-house by Jassal Signs.",
+    introHeading: "Custom Signs for Sherwood Park Businesses",
+    introBody: "Sherwood Park's commercial areas along Baseline Road, Broadmoor and Wye Road, and the industrial businesses across Strathcona County, all rely on signs that are easy to see from busy roads. Jassal Signs builds pylon and monument signs for Sherwood Park plazas and properties, storefront channel letters and lightboxes for retail units, and vehicle wraps and fleet graphics for the many trades and industrial service companies based in the area. Our shop at 9888 47 Ave NW in Edmonton is a short drive from Sherwood Park, so site visits, installation and repairs are easy to schedule. With 20+ years of signage experience, we build signs designed for Alberta winters.",
+    howWeWorkHeading: "How We Work With Sherwood Park Businesses",
+    howWeWorkBody: "Sherwood Park is part of Strathcona County, so sign permits here are issued by Strathcona County, not the City of Edmonton. Its rules decide what size and type of sign your property can have, and we review them before designing. Most projects start with a site visit, a scaled proof on a photo of your property and drawings for landlord approval where needed. We then prepare the Strathcona County permit application, build your sign in our shop, and install it with our own crew, with illuminated signs connected by a certified sign technician or master electrician.",
+    faqs: [
+      {
+        question: "Does Jassal Signs serve Sherwood Park?",
+        answer: "Yes. We design, build, install and repair signs and wrap vehicles for businesses in Sherwood Park and across Strathcona County, a short drive from our Edmonton shop.",
+      },
+      {
+        question: "Who issues sign permits in Sherwood Park?",
+        answer: "Sherwood Park is in Strathcona County, so sign permits are issued by Strathcona County. Illuminated signs also need an electrical permit. We prepare the application to the County's requirements.",
+      },
+      {
+        question: "Can you build a pylon sign for a Sherwood Park plaza?",
+        answer: "Yes. We design and build single and multi-tenant pylon and monument signs, and manage permits, engineering, foundation and installation. Tenant panels can be swapped later without replacing the sign.",
+      },
+      {
+        question: "Do you wrap work trucks for Sherwood Park companies?",
+        answer: "Yes. We wrap and letter trucks, vans and trailers for trades and industrial service companies on premium 3M wrap films, and can match graphics across a whole fleet.",
+      },
+      {
+        question: "Can you visit our site in Sherwood Park before quoting?",
+        answer: "Yes. We can visit to measure, check electrical access and review your landlord's or property's sign criteria, then send a scaled proof and a free, itemized quote.",
+      },
+    ],
+    closingHeading: "Your Local Sign Company for Sherwood Park",
+    closingBody: "When Sherwood Park and Strathcona County businesses need signs and vehicle graphics built by one local team, they choose Jassal Signs. Book a free site visit or send us a photo of your property for a design proof and a free, itemized quote. Call (780) 437-7790 or request a quote online.",
+  },
   SURREY: {
     slug: "SURREY",
     name: "Surrey",
