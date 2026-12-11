@@ -59,6 +59,48 @@ const ProductsListingPage = () => {
       description: "Specialized visual assets including promotional flags, custom decals, safety signage, and custom fabrication.",
       image: "/citypage/services/other-products-new.webp",
     },
+    {
+      name: "Fleet Wraps",
+      link: "/products/fleetwraps",
+      description: "Matching commercial fleet wraps and graphics for work vans, trucks and trailers across Edmonton.",
+      image: "/gallery/services/vehicle-wraps/vehicle-wraps2.webp",
+    },
+    {
+      name: "Vehicle Decals",
+      link: "/products/vehicledecals",
+      description: "Custom cut vinyl lettering, printed logos and DOT numbers for Edmonton trucks, vans and cars.",
+      image: "/gallery/services/vehicle-wraps/20160812_113741.webp",
+    },
+    {
+      name: "Storefront Signs",
+      link: "/products/storefrontsigns",
+      description: "Custom retail and commercial storefront signs including channel letters, lightboxes and fascia panels.",
+      image: "/gallery/services/outdoor/outdoor.webp",
+    },
+    {
+      name: "Wall Graphics",
+      link: "/products/wallgraphics",
+      description: "Custom printed wall murals, logo walls and large format interior graphics installed in-house.",
+      image: "/gallery/services/printing/IMG-20220322-WA0015.webp",
+    },
+    {
+      name: "LED Signs",
+      link: "/products/ledsigns",
+      description: "Digital LED message centres, illuminated business signs, LED neon and fluorescent-to-LED retrofits.",
+      image: "/gallery/services/pylon/pylon.jpeg",
+    },
+    {
+      name: "Monument Signs",
+      link: "/products/monumentsigns",
+      description: "Low-profile illuminated and non-illuminated monument entrance signs for plazas, offices and clinics.",
+      image: "/gallery/services/pylon/Jassal Signs-Pylon (8).webp",
+    },
+    {
+      name: "Sign Repair",
+      link: "/products/signrepair",
+      description: "Business sign repair and maintenance: lighting fixes, LED retrofits, face replacements and removal.",
+      image: "/gallery/services/pylon/Jassal Signs-Pylon (11).webp",
+    },
   ];
 
 

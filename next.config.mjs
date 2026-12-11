@@ -33,11 +33,19 @@ const nextConfig = {
       'printmedia',
       'otherproducts',
     ];
-    return productSlugs.map((slug) => ({
+    const productRedirects = productSlugs.map((slug) => ({
       source: `/${slug}`,
       destination: `/products/${slug}`,
       permanent: true,
     }));
+    return [
+      ...productRedirects,
+      {
+        source: '/blogs/edmonton-vehicle-wrap-cost-longevity-guide',
+        destination: '/blogs/edmonton-vehicle-wraps-cost-longevity-guide',
+        permanent: true,
+      },
+    ];
   },
   // Add webpack configuration for better font handling
   webpack: (config, { isServer }) => {

@@ -318,7 +318,11 @@ const ServicesPage = () => {
                 <span className="text-gray-300">Asked Questions</span>
               </h2>
               <p className="text-gray-500 font-bold text-lg leading-relaxed">
-                Everything you need to know about Jassal Signs' premium design, permit, fabrication, and installation services.
+                Everything you need to know about Jassal Signs' premium design, permit, fabrication, and installation services. We also provide{" "}
+                <Link href="/products/signrepair" className="text-[#ED1D26] underline hover:text-black transition-colors">
+                  sign repair and maintenance
+                </Link>{" "}
+                for all types of Edmonton business signs.
               </p>
             </div>
 
