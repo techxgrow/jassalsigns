@@ -2524,6 +2524,153 @@ export const data = {
         },
       ],
     },
+    ledsigns: {
+      heading: "LED & Digital Signs in Edmonton",
+      eyebrow: "Edmonton LED Sign Specialists",
+      subHeading: "Jassal Signs designs, permits and installs LED signs for Edmonton businesses: digital message centres, illuminated signs, LED neon and LED retrofits for existing signs.",
+      heroImage: "/gallery/services/pylon/pylon.jpeg",
+      introHeading: "LED Signs in Edmonton",
+      introSubheading: "Bright, efficient and visible day and night.",
+      para1: `LED signs use light-emitting diodes to light your sign or display changing messages. They use far less power than older fluorescent and neon signs, last longer, and stay bright in Edmonton's cold. LED signs range from illuminated channel letters and lightboxes to full-colour digital message centres that show promotions, prices and events. Digital signs in Edmonton follow specific City rules on where they're allowed and how often messages change, so planning matters. At Jassal Signs we design, permit, build and install LED signs in-house, with 20+ years of signage experience.`,
+      closingH2Heading: `Your Trusted LED Sign Company in <span class="text-[#ED1D26]">Edmonton</span>`,
+      closingParagraph: `When Edmonton businesses want signs that stay bright and cost less to run, they choose Jassal Signs. We design, permit, build and install LED and digital signs in-house for clients across Edmonton, St. Albert, Sherwood Park, Spruce Grove, Leduc, Red Deer and Calgary. See also our [channel letters in Edmonton](/products/channelletters) and [pylon signs in Edmonton](/products/pylonsigns) pages, or call (780) 437-7790 for a free quote.`,
+      faqHeading: "Frequently Asked Questions About LED Signs in Edmonton",
+      faqSubheading: "Straight answers on LED and digital sign cost, rules and running costs in Edmonton.",
+      consultationObj: {
+        heading: "LED Sign Solutions for Edmonton Businesses",
+        subHeading: "",
+        bodyIntro: "From a new digital message centre to converting an old fluorescent sign to LED, we handle LED signs in-house at our Edmonton shop at 9888 47 Ave NW.",
+        bulletList: [
+          {
+            label: "Digital Message Centres",
+            value:
+              "Full-colour programmable LED displays for promotions, prices and events, built into pylon, monument or building signs.",
+          },
+          {
+            label: "Illuminated Channel Letters",
+            value:
+              "LED-lit 3D letters, front-lit, halo-lit or both, for storefronts and buildings.",
+          },
+          {
+            label: "LED Lightbox Signs",
+            value:
+              "Aluminum sign cabinets lit evenly with LED modules for bright, efficient storefront signs.",
+          },
+          {
+            label: "LED Neon Signs",
+            value:
+              "Flexible LED neon for logos and feature signs, with the look of neon and better durability.",
+          },
+          {
+            label: "LED Retrofits",
+            value:
+              "Replacing fluorescent tubes or neon in existing signs with LED modules to cut power use and maintenance.",
+          },
+          {
+            label: "Open & Window LED Signs",
+            value:
+              "Bright LED open signs and window displays that catch attention from the street.",
+          },
+        ],
+        faqs: [
+          {
+            question: "How much do LED signs cost in Edmonton?",
+            answer:
+              "LED sign cost depends on your requirements: the sign type, size, resolution for digital displays, mounting and permits. An LED retrofit of an existing sign usually costs much less than a new digital message centre. We give a free, itemized quote after reviewing your site.",
+          },
+          {
+            question: "Are digital signs allowed in Edmonton?",
+            answer:
+              "Digital signs are allowed in many locations, but the City of Edmonton has specific rules on where they can go, their size and brightness, and how often messages can change. We check your property's zoning and the City's digital sign rules before designing one.",
+          },
+          {
+            question: "How much power does an LED sign use?",
+            answer:
+              "LED signs use much less electricity than fluorescent or neon signs of the same size, which lowers running costs. Actual use depends on the sign's size and brightness; we can estimate it for your sign.",
+          },
+          {
+            question: "How long do LED signs last?",
+            answer:
+              "Quality LED modules are rated for tens of thousands of hours of use, so a well-built LED sign typically lasts many years. Power supplies are the usual part to replace, which is a simple repair.",
+          },
+          {
+            question: "Can you convert my old fluorescent sign to LED?",
+            answer:
+              "Yes. An LED retrofit replaces fluorescent tubes or neon with LED modules inside your existing sign cabinet or letters. It cuts power use and maintenance, and usually costs much less than a new sign.",
+          },
+          {
+            question: "How do I update messages on a digital sign?",
+            answer:
+              "Most digital message centres are updated from a computer or phone app. We set up the software when we install your sign and show you how to schedule and change messages.",
+          },
+        ],
+      },
+      industriesObj: {
+        heading: "LED Signs for Every Edmonton Business",
+        desc: "We build LED signs for businesses and organizations across Edmonton and the surrounding area. Restaurants, gas stations and retailers use digital message centres to change promotions daily, while churches, schools and community centres use them to share events. Many property owners start with an LED retrofit to cut the running cost of an existing sign.",
+        industries: [
+          { name: "Restaurants & Drive-Thrus", icon: "Utensils" },
+          { name: "Gas Stations & Convenience", icon: "ShoppingBag" },
+          { name: "Retail Stores", icon: "ShoppingBag" },
+          { name: "Shopping Plazas", icon: "Building2" },
+          { name: "Auto Dealerships", icon: "Factory" },
+          { name: "Churches", icon: "Home" },
+          { name: "Schools & Community Centres", icon: "GraduationCap" },
+          { name: "Pharmacies", icon: "Stethoscope" },
+          { name: "Bars & Entertainment", icon: "Sparkles" },
+        ],
+      },
+      processObj: {
+        heading: "Our Simple 3-Step LED Sign Process",
+        steps: [
+          {
+            number: "01",
+            title: "Design & Permits",
+            desc: "We review your site and the City of Edmonton rules for illuminated and digital signs, design your sign and submit the sign and electrical permits.",
+          },
+          {
+            number: "02",
+            title: "In-House Build & Testing",
+            desc: "We build and wire your sign at our Edmonton shop and test the LEDs and controller before installation.",
+          },
+          {
+            number: "03",
+            title: "Installation & Setup",
+            desc: "Our crew installs your sign, a certified sign technician or master electrician makes the electrical connection, and we show you how to update messages on digital displays.",
+          },
+        ],
+      },
+      galleryImages: [
+        {
+          src: "/gallery/services/pylon/pylon.jpeg",
+          alt: "Illuminated multi-tenant pylon sign with digital LED message centre at night in Edmonton",
+        },
+        {
+          src: "/gallery/services/outdoor/outdoor.webp",
+          alt: "LED-illuminated channel letter storefront sign lit up at dusk in Edmonton",
+        },
+        {
+          src: "/gallery/services/outdoor/outdoor(1).webp",
+          alt: "Illuminated LED logo and channel letters on a commercial building corner at dusk in Edmonton",
+        },
+        {
+          src: "/gallery/services/pylon/Jassal Signs-Pylon (1).webp",
+          alt: "Multi-tenant pylon sign with digital LED fuel price display in the Edmonton area",
+        },
+        {
+          src: "/gallery/services/pylon/Jassal Signs-Pylon (12).webp",
+          alt: "Commercial plaza pylon sign with programmable LED message display in Edmonton",
+        },
+        {
+          src: "/gallery/services/indoor/IMG-20221102-WA0035.webp",
+          alt: "Illuminated vertical LED channel letter sign inside a restaurant in Edmonton",
+        },
+        {
+          src: "/gallery/services/channel-sales/channel-jassal-signs.jpeg",
+          alt: "LED-lit storefront cabinet sign above an indoor retail entrance in Edmonton",
+        },
+      ],
+    },
   },
   contactPage: {
     SURREY: {
