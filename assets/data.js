@@ -1654,129 +1654,120 @@ export const data = {
       },
     },
     outdoorsigns: {
-      heading: "High-Impact Outdoor Signs",
-      introHeading: "Built to Last. Designed to be Noticed.",
-      para1: `Your exterior signage is your hardest-working salesperson—it works 24/7 to tell the world who you are. At Jassal Signs, we specialize in professional exterior signs and outdoor solutions that combine structural integrity with high-end aesthetics. Whether you need a massive building sign or a sleek monument at your entrance, we use weather-resistant metals, UV-stable inks, and reinforced mounting to ensure your investment looks great for decades.`,
-
-      para2: `From custom storefront signage and premium monument signs Edmonton businesses trust, to building-mounted displays and directional signs, we create outdoor solutions that reflect your brand and attract foot traffic. Our designs are clean, legible, and built for visibility — whether viewed from across the street or from passing vehicles.`,
-
-      para3: `We use weather-resistant materials to manufacture everything from a heavy-duty pylon sign to custom blade signs, ensuring each sign holds up beautifully in the face of sun, rain, and wind. For businesses needing nighttime visibility, we offer high-quality illuminated options with energy-efficient LED technology.`,
-
-      para4: `Our design and fabrication teams work hand-in-hand to ensure your outdoor signage not only fits your branding, but also meets all zoning and installation requirements. We handle everything from site survey and permits to secure installation.`,
-
-      para5: `Put your business on the map with outdoor signage that demands attention and delivers results — even before a customer steps inside.`,
-      closingH2Heading: `Best Outdoor Signs in Edmonton — <span class="text-[#ED1D26]">Built to Last</span>`,
-      closingParagraph: `Jassal Signs is Edmonton's go-to source for high-impact outdoor signage that grabs attention and withstands Alberta's toughest weather. Whether you need a storefront sign, building letters, monument sign, or illuminated display, our team handles the full project — design, permits, fabrication, and installation. When locals search for the best outdoor sign shop near them in Edmonton, Jassal Signs consistently comes out on top.`,
+      heading: "Outdoor & Storefront Signs in Edmonton",
+      eyebrow: "Edmonton Outdoor Sign Specialists",
+      subHeading: "From storefront fascia signs to building and directional signs, Jassal Signs designs, permits, fabricates and installs outdoor business signs for Edmonton businesses.",
+      introHeading: "Outdoor Business Signs in Edmonton",
+      introSubheading: "Your hardest-working salesperson, outside 24/7.",
+      para1: `Your outdoor sign is the first thing customers see, and often how they decide to walk in. In Edmonton, an exterior sign also has to survive –30°C winters, freeze–thaw cycles, wind and strong summer sun, so materials and installation matter as much as design. At Jassal Signs we build storefront, building and directional signs from aluminum, ACM (aluminum composite), acrylic and UV-resistant vinyl, with LED lighting where you need night-time visibility. With 20+ years of signage experience, we handle the whole job in-house: design, City of Edmonton sign permits, fabrication and installation.`,
+      closingH2Heading: `Your Trusted Outdoor Sign Company in <span class="text-[#ED1D26]">Edmonton</span>`,
+      closingParagraph: `When Edmonton businesses need outdoor signs that look sharp and survive Alberta winters, they choose Jassal Signs. We design, permit, fabricate and install storefront, building and directional signs in-house for clients across Edmonton, St. Albert, Sherwood Park, Spruce Grove, Leduc, Red Deer and Calgary. Brands we have built storefront signs for include Booster Juice, Famoso Neapolitan Pizzeria, Freshslice Pizza, Quesada Burritos & Tacos, Great Clips, Garcha Bros Meat Shop and Prime Time Donair & Poutine. Planning your sign? Read our guide, [Outdoor Sign Permits in Edmonton: Costs & Rules](/blogs/edmonton-outdoor-signs-permits-costs-guide), or call (780) 437-7790 for a free site visit and quote.`,
+      faqHeading: "Frequently Asked Questions About Outdoor Signs in Edmonton",
+      faqSubheading: "Straight answers on outdoor sign cost, permits, materials and timelines in Edmonton.",
       consultationObj: {
-        heading: "Our Outdoor Signage Solutions",
-
+        heading: "Outdoor Signage Solutions for Edmonton Businesses",
+        subHeading: "",
+        bodyIntro: "From a single storefront sign to a full exterior package for a new location, we design, fabricate and install every outdoor sign in-house at our Edmonton shop at 9888 47 Ave NW.",
         bulletList: [
           {
             label: "Storefront & Fascia Signs",
             value:
-              "The primary identity for your retail or commercial space. We offer custom-shaped panels and illuminated boxes that define your entrance.",
+              "Your business name and logo on the front of your unit, as a lit cabinet, dimensional letters or a flat panel, built to your landlord's sign criteria.",
           },
           {
-            label: "Monument Signs",
+            label: "Lightbox (Cabinet) Signs",
             value:
-              "Ground-level, architecturally integrated signs that provide a prestigious look for corporate offices, shopping centers, and residential communities.",
+              "Illuminated aluminum boxes with printed or routed faces. A cost-effective way to get a bright, readable sign that's easy to update.",
           },
           {
-            label: "Real Estate & Development Signs",
+            label: "Building & Wall Signs",
             value:
-              "Large-scale V-shaped or flat signs perfect for promoting new construction, land for sale, or commercial leasing.",
+              "Large-scale signs and dimensional letters for building exteriors, warehouses and offices, sized to be read from the road.",
           },
           {
-            label: "Building Signs",
+            label: "Blade & Projecting Signs",
             value:
-              "Non-illuminated dimensional letters or metal logo plaques that add a professional touch to your exterior walls.",
+              "Double-sided signs mounted at 90° to the wall, so pedestrians and drivers see you as they approach along the street.",
           },
           {
-            label: "A-Frame & Sidewalk Signs",
+            label: "ACM & Aluminum Panel Signs",
             value:
-              "Portable, high-visibility sandwich boards designed to grab the attention of pedestrians and slow-moving traffic.",
+              "Rigid, weatherproof panels for building, parking, hours and directional signs that hold up to Alberta weather for years.",
           },
           {
-            label: "Parking & Wayfinding",
+            label: "Wayfinding & Directional Signs",
             value:
-              "Ensure safety and organization with custom parking stall markers, directional arrows, and regulatory traffic signs.",
+              "Exterior directional, parking and entrance signs that guide customers and deliveries around your property.",
           },
         ],
         faqs: [
           {
-            question: "How much do outdoor business signs cost in Edmonton?",
+            question: "How much does an outdoor business sign cost in Edmonton?",
             answer:
-              "Outdoor sign costs in Edmonton vary widely. Aluminum panel or ACM signs start around $500–$1,500. Illuminated cabinet signs typically range from $3,000–$10,000. Full building sign installations with channel letters can run $5,000–$20,000+ depending on size and illumination. Jassal Signs offers free quotes for businesses across Edmonton, Sherwood Park, Leduc, Calgary, Red Deer, and throughout Alberta — with no obligation.",
+              "The cost of an outdoor sign depends on your requirements: size, materials, lighting and installation. A non-lit aluminum panel is the simplest option; lightbox signs are usually the most affordable illuminated choice, and channel letters take more fabrication. We focus on quality materials at real value for money, and give a free, itemized quote after a site visit.",
           },
           {
-            question: "Do I need a permit for an outdoor sign in Edmonton or nearby Alberta cities?",
+            question: "Do outdoor signs need a permit in Edmonton?",
             answer:
-              "Yes. Most permanent exterior signs in Edmonton require a development permit from the City of Edmonton, and sometimes a building permit as well. Requirements depend on sign type, size, illumination, and zoning. In cities like Sherwood Park, St. Albert, and Spruce Grove, permit rules are managed by their respective municipalities. Jassal Signs handles permit applications on your behalf as a standard part of every outdoor sign project.",
+              "Yes, in most cases. The City of Edmonton requires a sign development permit before a permanent sign is installed on private property, with some exemptions listed in the Zoning Bylaw. Illuminated signs also need an electrical permit. Jassal Signs prepares and submits the permits for you.",
           },
           {
-            question: "What outdoor signs work best in Alberta's climate?",
+            question: "Which outdoor sign materials last longest in Edmonton winters?",
             answer:
-              "Alberta's freeze-thaw cycles, UV exposure, and wind demand materials rated for harsh conditions. Aluminum composite (ACM) panels, powder-coated steel, polycarbonate faces, and UV-resistant vinyl all perform well in Edmonton's climate. Jassal Signs only uses materials suited for Alberta winters — which is a meaningful difference from online suppliers who ship generic products not built for local conditions.",
+              "Aluminum and ACM panels, aluminum sign cabinets and channel letters, and UV-resistant vinyl with laminate hold up best to Alberta's cold, snow and sun. Sealed LED modules work reliably in extreme cold. We avoid materials that crack or fade quickly outdoors, such as unprotected foam board or low-grade vinyl.",
+          },
+          {
+            question: "Should I choose a lightbox sign or channel letters for my storefront?",
+            answer:
+              "A lightbox is one illuminated cabinet with your graphics on the face. It costs less and is easy to update. Channel letters are individual 3D letters, which look more premium and are often required by landlords. We'll recommend the best fit for your budget, building and landlord's sign criteria.",
+          },
+          {
+            question: "Do I need my landlord's approval for a storefront sign?",
+            answer:
+              "Usually, yes. Most commercial leases and plazas have sign criteria that set the size, type, colours and mounting of tenant signs, and the landlord's approval is often needed before the City permit. We review your lease sign criteria and prepare drawings for landlord approval.",
           },
           {
             question: "How long does it take to get an outdoor sign installed in Edmonton?",
             answer:
-              "From first consultation to completed installation, most outdoor sign projects take 3–6 weeks. Permitted signs add time — City of Edmonton permit reviews typically take 2–4 additional weeks. Jassal Signs factors permit timelines into the project schedule and keeps you updated throughout, so there are no surprises before your opening date.",
-          },
-          {
-            question: "What is the most cost-effective outdoor sign for a small business in Edmonton?",
-            answer:
-              "For small businesses watching budget, an aluminum composite (ACM) panel sign or a well-designed vinyl banner frame offers strong visibility at a lower entry cost. As revenue grows, upgrading to illuminated channel letters or a cabinet sign dramatically increases after-dark visibility. Jassal Signs regularly advises Edmonton-area small businesses on phased signage approaches that build impact over time without overextending budget upfront.",
-          },
-          {
-            question: "Can Jassal Signs repair or update existing outdoor signs?",
-            answer:
-              "Yes. If your existing outdoor sign is faded, damaged, or needs rebranding, Jassal Signs can assess what's worth salvaging versus replacing. In many cases, replacing just the face panel or vinyl graphics on an existing structure is significantly more affordable than a full rebuild. They service signs across Edmonton, Sherwood Park, Beaumont, Leduc, St. Albert, and surrounding communities.",
+              "Timing depends on the sign type and how quickly permits are issued; permit approval is usually the longest step. Simple non-lit panel signs are faster than illuminated signs. We give you a timeline with your quote.",
           },
         ],
       },
-      subCategories: [
-        {
-          id: "storefront-fascia",
-          title: "Storefront & Fascia Signs",
-          desc: "High-impact main building signs that define your brand presence.",
-        },
-        {
-          id: "monument-signs",
-          title: "Monument Signs",
-          desc: "Impressive, ground-level signs for entrances and property fronts.",
-        },
-        {
-          id: "building-signs",
-          title: "Building Signs",
-          desc: "Large-scale signage installed directly on building exteriors.",
-        },
-        {
-          id: "real-estate-development",
-          title: "Real Estate & Development Signs",
-          desc: "Durable site signs for construction, sales, and leasing.",
-        },
-        {
-          id: "parking-traffic",
-          title: "Parking & Traffic Signs",
-          desc: "Essential signage for lot safety, directions, and regulations.",
-        },
-        {
-          id: "a-frame-sidewalk",
-          title: "A-Frame & Sidewalk Signs",
-          desc: "Portable, double-sided signs to attract passing foot traffic.",
-        },
-        {
-          id: "banner-flag",
-          title: "Banner & Flag Signs",
-          desc: "Versatile, temporary or permanent fabric signs for promotions.",
-        },
-        {
-          id: "yard-coroplast",
-          title: "Yard & Coroplast Signs",
-          desc: "Lightweight, cost-effective lawn signs and temporary displays. From a single promotional yard sign to bulk lawn signs Edmonton campaigns, we deliver durable, weatherproof solutions.",
-        },
-      ],
+      industriesObj: {
+        heading: "Outdoor Signs for Every Edmonton Business",
+        desc: "We build outdoor signs for businesses of every size across Edmonton and the surrounding area, from a single retail unit to multi-building commercial sites. Retailers and restaurants need bright storefront signs that stand out in a plaza; offices and clinics want clean building signs that look professional; and industrial sites need durable wayfinding for staff, visitors and deliveries.",
+        industries: [
+          { name: "Retail Stores", icon: "ShoppingBag" },
+          { name: "Restaurants & Cafés", icon: "Utensils" },
+          { name: "Medical & Dental Clinics", icon: "Stethoscope" },
+          { name: "Professional Offices", icon: "Building2" },
+          { name: "Shopping Plazas", icon: "ShoppingBag" },
+          { name: "Auto Shops & Dealers", icon: "Factory" },
+          { name: "Warehouses & Industrial", icon: "Factory" },
+          { name: "Churches & Non-Profits", icon: "Home" },
+          { name: "Property Managers", icon: "Building2" },
+        ],
+      },
+      processObj: {
+        heading: "Our Simple 3-Step Outdoor Sign Process",
+        steps: [
+          {
+            number: "01",
+            title: "Design & Permits",
+            desc: "We measure your storefront or wall, check your landlord's sign criteria and send a scaled proof on a photo of your building. Once approved, we prepare and submit the City of Edmonton sign permit and any electrical permit.",
+          },
+          {
+            number: "02",
+            title: "In-House Fabrication",
+            desc: "Every sign is built at our Edmonton shop from weather-rated materials, with LED lighting installed and tested before it leaves the building.",
+          },
+          {
+            number: "03",
+            title: "Professional Installation",
+            desc: "Our own crew installs your sign safely and level, and illuminated signs are connected by a certified sign technician or master electrician. We confirm your schedule with your quote.",
+          },
+        ],
+      },
     },
     otherproducts: {
       heading: "Specialized Signage & Custom Solutions in Edmonton",
