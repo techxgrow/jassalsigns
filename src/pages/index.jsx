@@ -47,49 +47,13 @@ const Home = () => {
     },
   ];
 
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "What signage services does Jassal Signs provide?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Jassal Signs provides a comprehensive range of custom signage services including outdoor signs, indoor signs, channel letters, vehicle wraps, pylon signs, and large format printing across Alberta."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Where is Jassal Signs located?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "We are headquartered at 9888 47 Ave NW, Edmonton, AB T6E 5P3, Canada, and serve businesses throughout Alberta including Calgary, Surrey, and Abbotsford."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Do you handle signage permits and installation?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Yes, we are a full-service signage company. We handle everything from initial design and city permits to in-house manufacturing, professional installation, and ongoing maintenance."
-        }
-      }
-    ]
-  };
-
   return (
     <>
       <SeoHead
         title="Sign Company Edmonton – Custom Signs & Wraps | Jassal Signs"
         description="Edmonton sign company for storefront signs, channel letters, pylon signs and vehicle wraps. Design, permits and install in-house. Call (780) 437-7790."
         path="/"
-      >
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
-        />
-      </SeoHead>
+      />
       <CityNavbar />
       <CitySlider cityName={cityName} />
       <Element name="aboutSection" id="aboutSection">

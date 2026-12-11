@@ -3,6 +3,7 @@ import { FaFacebook, FaInstagram, FaLinkedin } from "react-icons/fa";
 import Link from "next/link";
 import { Link as ScrollLink } from "react-scroll";
 import BmaBadge from "./BmaBadge";
+import { FACEBOOK_URL } from "@/lib/constants";
 
 const ProductsFooter = () => {
   return (
@@ -29,7 +30,7 @@ const ProductsFooter = () => {
 
           <div className="flex space-x-4 mt-4 text-lg">
             <a
-              href="https://www.facebook.com/jassalsignsltd/"
+              href={FACEBOOK_URL}
               aria-label="Facebook"
               className="hover:text-[#ED1D26] text-2xl"
             >

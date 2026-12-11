@@ -2,6 +2,7 @@ import "@/styles/globals.css";
 import "@/styles/MarqueeText.css";
 import Head from "next/head";
 import { Toaster } from "react-hot-toast";
+import { FACEBOOK_URL } from "@/lib/constants";
 
 export default function App({ Component, pageProps }) {
   const globalSchema = {
@@ -9,6 +10,7 @@ export default function App({ Component, pageProps }) {
     "@graph": [
       {
         "@type": "Organization",
+        "@id": "https://www.jassalsignsedm.com/#organization",
         "name": "Jassal Signs",
         "url": "https://www.jassalsignsedm.com",
         "logo": "https://www.jassalsignsedm.com/logo.png",
@@ -21,13 +23,14 @@ export default function App({ Component, pageProps }) {
           "availableLanguage": "en"
         },
         "sameAs": [
-          "https://www.facebook.com/jassalsignsltd/",
+          FACEBOOK_URL,
           "https://www.instagram.com/jassal_signs/",
           "https://www.linkedin.com/company/jassalsigns/"
         ]
       },
       {
         "@type": "LocalBusiness",
+        "@id": "https://www.jassalsignsedm.com/#localbusiness",
         "name": "Jassal Signs",
         "image": "https://www.jassalsignsedm.com/logo.png",
         "url": "https://www.jassalsignsedm.com",
@@ -42,13 +45,10 @@ export default function App({ Component, pageProps }) {
           "postalCode": "T6E 5P3",
           "addressCountry": "CA"
         },
-        "areaServed": [
-          { "@type": "AdministrativeArea", "name": "Edmonton, AB" },
-          { "@type": "AdministrativeArea", "name": "Calgary, AB" },
-          { "@type": "AdministrativeArea", "name": "Surrey, BC" },
-          { "@type": "AdministrativeArea", "name": "Cloverdale, BC" },
-          { "@type": "AdministrativeArea", "name": "Abbotsford, BC" }
-        ],
+        "areaServed": {
+          "@type": "AdministrativeArea",
+          "name": "Edmonton, AB"
+        },
         "geo": {
           "@type": "GeoCoordinates",
           "latitude": 53.48422,

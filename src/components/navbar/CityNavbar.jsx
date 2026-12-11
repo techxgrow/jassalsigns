@@ -12,6 +12,7 @@ import { useEffect, useState, useRef } from "react";
 import Link from "next/link";
 import { useRouter } from "next/router";
 import logo from "@/logo.png";
+import { FACEBOOK_URL } from "@/lib/constants";
 const CityNavbar = () => {
   const [menuOpen, setMenuOpen] = useState(false);
   const [isScrolling, setIsScrolling] = useState(false);
@@ -138,7 +139,7 @@ const CityNavbar = () => {
 
           <div className="flex space-x-4 items-center text-lg text-white">
             <a
-              href="https://www.facebook.com/JASSALSIGNSEDMONTON/"
+              href={FACEBOOK_URL}
               aria-label="Facebook"
               className="hover:text-[#ED1D26] text-2xl"
             >

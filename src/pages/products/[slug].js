@@ -188,34 +188,6 @@ const ProductPage = ({ slug: propSlug, productData, initialGalleryImages = [] })
     }))
   };
 
-  const serviceSchema = {
-    "@context": "https://schema.org/",
-    "@type": "Service",
-    "serviceType": data.productPage[slug]?.heading || "Signage Services",
-    "provider": {
-      "@type": "LocalBusiness",
-      "name": "Jassal Signs",
-      "priceRange": "$$"
-    },
-    "areaServed": {
-      "@type": "State",
-      "name": "Alberta"
-    },
-    "hasOfferCatalog": {
-      "@type": "OfferCatalog",
-      "name": "Signage Products",
-      "itemListElement": [
-        {
-          "@type": "Offer",
-          "itemOffered": {
-            "@type": "Service",
-            "name": data.productPage[slug]?.heading || "Signage Services"
-          }
-        }
-      ]
-    }
-  };
-
   const productSeoTitles = {
     indoorsigns: "Indoor Signs Edmonton | Lobby & Acrylic Signs | Jassal Signs",
     outdoorsigns: "Outdoor Signs Edmonton | Storefront Signs | Jassal Signs",
@@ -239,25 +211,32 @@ const ProductPage = ({ slug: propSlug, productData, initialGalleryImages = [] })
   const pageTitle = productSeoTitles[slug] || "Custom Signs in Edmonton, AB | Jassal Signs";
   const pageDesc = productSeoDescriptions[slug] || "Explore premium custom signage solutions by Jassal Signs in Edmonton, AB. Call (780) 437-7790 for a free quote.";
 
-  const productSchema = {
-    "@context": "https://schema.org/",
-    "@type": "Product",
+  const serviceSchema = {
+    "@context": "https://schema.org",
+    "@type": "Service",
     "name": data.productPage[slug]?.heading || pageTitle,
+    "serviceType": data.productPage[slug]?.heading || "Signage Services",
     "description": pageDesc,
-    "brand": {
-      "@type": "Brand",
-      "name": "Jassal Signs"
+    "url": `https://www.jassalsignsedm.com/products/${slug}`,
+    "provider": {
+      "@id": "https://www.jassalsignsedm.com/#localbusiness"
     },
-    "offers": {
-      "@type": "Offer",
-      "priceCurrency": "CAD",
-      "price": "0",
-      "priceValidUntil": "2027-12-31",
-      "availability": "https://schema.org/InStock",
-      "seller": {
-        "@type": "LocalBusiness",
-        "name": "Jassal Signs"
-      }
+    "areaServed": {
+      "@type": "AdministrativeArea",
+      "name": "Edmonton, AB"
+    },
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "Signage Products",
+      "itemListElement": [
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": data.productPage[slug]?.heading || "Signage Services"
+          }
+        }
+      ]
     }
   };
 
@@ -268,10 +247,6 @@ const ProductPage = ({ slug: propSlug, productData, initialGalleryImages = [] })
         description={pageDesc}
         path={`/products/${slug}`}
       >
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(productSchema) }}
-        />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }}

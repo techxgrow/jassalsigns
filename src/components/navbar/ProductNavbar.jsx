@@ -10,6 +10,7 @@ import { Link as ScrollLink } from "react-scroll";
 import { IoMdClose } from "react-icons/io";
 import { useEffect, useState } from "react";
 import Link from "next/link";
+import { FACEBOOK_URL } from "@/lib/constants";
 
 const ProductNavbar = () => {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -63,7 +64,7 @@ const ProductNavbar = () => {
 
           <div className="flex space-x-4 items-center text-lg text-white">
             <a
-              href="https://www.facebook.com/jassalsignsltd/"
+              href={FACEBOOK_URL}
               aria-label="Facebook"
               className="hover:text-[#ED1D26] text-2xl"
             >

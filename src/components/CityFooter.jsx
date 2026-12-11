@@ -6,6 +6,7 @@ import { useRouter } from "next/router";
 import { MapPin, Mail, Phone, ExternalLink, ChevronRight } from "lucide-react";
 import logo from "@/logo.png";
 import BmaBadge from "./BmaBadge";
+import { FACEBOOK_URL } from "@/lib/constants";
 // Flag Components
 const CanadaFlag = () => (
   <svg
@@ -121,7 +122,7 @@ const CityFooter = () => {
               {[
                 {
                   icon: <FaFacebook />,
-                  url: "https://www.facebook.com/jassalsignsltd/",
+                  url: FACEBOOK_URL,
                   label: "Facebook",
                 },
                 {

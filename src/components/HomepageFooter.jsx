@@ -2,6 +2,7 @@ import React from "react";
 import { FaFacebook, FaInstagram, FaLinkedin } from "react-icons/fa";
 import Link from "next/link";
 import BmaBadge from "./BmaBadge";
+import { FACEBOOK_URL } from "@/lib/constants";
 
 const HomepageFooter = () => {
   return (
@@ -28,7 +29,7 @@ const HomepageFooter = () => {
           </div>
           <div className="flex gap-4">
             <a
-              href="https://www.facebook.com/jassalsignsltd/"
+              href={FACEBOOK_URL}
               aria-label="Facebook"
               className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-[#ED1D26] hover:text-white transition-all duration-300 border border-white/10"
             >
