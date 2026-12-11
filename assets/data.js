@@ -1803,79 +1803,117 @@ export const data = {
       },
     },
     otherproducts: {
-      heading: "Specialized Signage & Custom Solutions in Edmonton",
-      introHeading: "Custom Solutions for Unique Challenges.",
-      para1: `Every business has needs that don't fit into a standard category. Whether you are a developer needing site safety boards, a restaurant looking for elegant menu displays, or a brand wanting to make a splash at a local event with custom flags, Jassal Signs has you covered. With 20+ years of experience, we have the technical knowledge to fabricate one-off pieces and the expertise to ensure your regulatory signage meets every local and provincial standard. If you can dream it, we can build it.`,
-      para2: `Beyond the standard. From regulatory safety signs to custom-fabricated brand assets, we provide the unique tools your business needs to be compliant and creative.`,
-      para3: `Our specialized signage department is dedicated to solving unique problems with innovative designs and durable materials. We work closely with you to understand the specific requirements of your project, ensuring the final product is not only functional but also aligned with your brand's aesthetic.`,
-      para4: `We use industrial-grade materials and advanced manufacturing techniques to create signs that aren't just one-of-a-kind, but also built for the long haul. Performance and precision are at the heart of everything we do.`,
-      para5: `With over 20+ years of expertise, we help you transform your spaces into branded environments that feel thoughtful, organized, and visually impressive.`,
-      closingH2Heading: `Work With One of the Best Sign Shops Near You in <span class="text-[#ED1D26]">Edmonton</span>`,
-      closingParagraph: `Whether you need A-frame signs, sidewalk displays, real estate signs, site boards, or specialty branded assets, Jassal Signs is Edmonton's go-to signage partner for every project — big or small. Our team brings over 20 years of local expertise, in-house fabrication, and a relentless commitment to quality that no national chain can match. For all your specialized signage needs, trust the sign company Edmonton businesses have counted on for decades.`,
+      heading: "Specialty & Safety Signs in Edmonton",
+      eyebrow: "Edmonton Specialty Sign Specialists",
+      subHeading: "From construction site boards to safety, parking and custom-fabricated signs, Jassal Signs designs, builds and installs specialty signage for Edmonton businesses and sites.",
+      introHeading: "Specialty and Safety Signs in Edmonton",
+      introSubheading: "The signs that don't fit a standard category.",
+      para1: `Some signs don't fit into a standard category: a construction site board that has to go up before the building exists, safety signs required on a worksite, parking and traffic signs for a lot, or a one-off custom sign for a unique space. At Jassal Signs we design and fabricate these in-house from aluminum, ACM, coroplast, acrylic and reflective vinyl, chosen for where the sign will live and how long it needs to last. With 20+ years of signage experience, we help Edmonton contractors, property managers and businesses get specialty signs built and installed in one place.`,
+      closingH2Heading: `Your Trusted Specialty Sign Company in <span class="text-[#ED1D26]">Edmonton</span>`,
+      closingParagraph: `When Edmonton contractors, property managers and businesses need signs that don't fit a standard category, they choose Jassal Signs. We design, fabricate and install construction, safety, parking and custom signs in-house for clients across Edmonton, St. Albert, Sherwood Park, Spruce Grove, Leduc, Red Deer and Calgary. Need a full sign package? Read our guide, [Business Signs in Edmonton: A Guide to Every Sign Type](/blogs/edmonton-commercial-signage-hub-guide), or call (780) 437-7790 for a free quote.`,
+      faqHeading: "Frequently Asked Questions About Specialty Signs in Edmonton",
+      faqSubheading: "Straight answers on specialty and safety sign materials, cost and timelines in Edmonton.",
       consultationObj: {
-        heading: "Our Specialty Signage Solutions",
+        heading: "Specialty Signage Solutions for Edmonton Businesses",
+        subHeading: "",
+        bodyIntro: "From one parking sign to a full site package for a new development, we design, fabricate and install every specialty sign in-house at our Edmonton shop at 9888 47 Ave NW.",
         bulletList: [
-          {
-            label: "Promotional Flags",
-            value:
-              "Feather, teardrop, and rectangular flags that flutter in the wind to grab the attention of passing motorists.",
-          },
-          {
-            label: "Safety & ADA Signage",
-            value:
-              "Tactile, Braille, and high-contrast signs that ensure your facility is inclusive and compliant with building codes.",
-          },
           {
             label: "Construction Site Signs",
             value:
-              "Durable site boards, 'PPE Required' notices, and project information signs built for rugged environments.",
+              "Large project and hoarding signs for developers and builders, showing the project, partners and contact details while construction is underway.",
           },
           {
-            label: "Sandblasted & Carved Signs",
+            label: "Safety & Regulatory Signs",
             value:
-              "Premium textured signs made from wood or HDU, offering an upscale, classic look for professional parks and residential gates.",
+              "Workplace safety, PPE, hazard and caution signs for job sites, warehouses and industrial facilities.",
           },
           {
-            label: "Custom Decals & Labels",
+            label: "Parking & Traffic Signs",
             value:
-              "Small-format, high-durability stickers for equipment branding, product packaging, or asset tracking.",
+              "Reflective parking, no-parking, stop and directional signs for commercial lots, plazas and condo properties.",
           },
           {
-            label: "Menu Boards & Displays",
+            label: "Real Estate & Development Signs",
             value:
-              "Static or digital solutions tailored for the hospitality industry, designed for easy readability and brand alignment.",
+              "For-sale, for-lease, show home and development signs, built for outdoor use and easy to update.",
+          },
+          {
+            label: "Accessibility & Room ID Signs",
+            value:
+              "Tactile and Braille room identification and accessibility signs for offices, clinics and public buildings.",
+          },
+          {
+            label: "Custom Fabricated Signs",
+            value:
+              "One-off signs built to order in metal, acrylic or wood-look finishes, for projects that need something no standard sign can do.",
           },
         ],
         faqs: [
           {
-            question: "What specialized or custom signs can Jassal Signs make beyond the standard categories?",
+            question: "How much do construction site signs cost in Edmonton?",
             answer:
-              "Beyond their core product lines, Jassal Signs produces A-frame sidewalk signs, coroplast signs, real estate and site boards, hoarding graphics, safety and regulatory signs, parking signs, door decals, window graphics, foam core displays, and fully custom branded props for retail environments and events. If it can be signed, printed, or fabricated — they can typically build it for businesses across Edmonton and Alberta.",
+              "The cost depends on size, material and whether posts and installation are included. Coroplast signs are the most affordable for short projects; ACM or aluminum signs last longer and look more professional. We give a free quote with your proof.",
           },
           {
-            question: "How much do real estate signs cost in Edmonton and Alberta?",
+            question: "What material is best for an outdoor safety or parking sign?",
             answer:
-              "Standard real estate signs in Edmonton typically range from $50–$200 per unit depending on material, size, and finish. Coroplast signs are the most affordable option for short-term use. Aluminum or aluminum composite signs last longer and are better suited for higher-end listings or ongoing agency branding. Jassal Signs works with individual agents and brokerages across Edmonton, Sherwood Park, St. Albert, Leduc, Calgary, and throughout Alberta with consistent turnaround and volume pricing.",
+              "Aluminum with reflective vinyl is the standard for parking and traffic signs because it's rigid, rust-resistant and visible at night. ACM panels suit large site and building signs. Coroplast is lightweight and affordable for temporary signs that only need to last a few months.",
           },
           {
-            question: "Can Jassal Signs produce construction and job site signage in Alberta?",
+            question: "Do you make reflective parking and traffic signs?",
             answer:
-              "Yes. Jassal Signs produces job site boards, hoarding panel graphics, developer branding signs, safety and regulatory signage, and wayfinding boards for construction sites across Edmonton and Alberta. These are built for outdoor durability and can be produced to City of Edmonton specifications or project-specific requirements.",
+              "Yes. We make reflective parking, no-parking, stop, accessible parking and directional signs on aluminum, and we can supply and install posts for commercial lots, plazas and condo properties.",
           },
           {
-            question: "How quickly can I get A-frame or temporary signs made in Edmonton?",
+            question: "Can you make accessibility and Braille room ID signs?",
             answer:
-              "A-frame inserts, coroplast signs, foam core boards, and other temporary signage are among the fastest items Jassal Signs produces — many can be ready within 2–3 business days. These are popular with Edmonton and Alberta businesses for grand openings, seasonal promotions, sidewalk advertising, and short-term events. Rush production is available when needed.",
+              "Yes. We produce tactile room identification and accessibility signs with raised characters and Braille for offices, clinics and public buildings. Tell us your building's requirements and we'll design the signs to meet them.",
           },
           {
-            question: "Does Jassal Signs serve businesses in smaller Alberta communities like Westlock, Stony Plain, or Beaumont?",
+            question: "How quickly can you produce site or safety signs?",
             answer:
-              "Yes. While Jassal Signs is based in Edmonton, they serve businesses across a wide range of Alberta communities — including Westlock, Stony Plain, Beaumont, Wetaskiwin, and Fort Saskatchewan. For smaller communities, most projects are managed remotely with a site visit arranged where needed. Contact the team to confirm service availability and logistics for your location.",
+              "Turnaround depends on the quantity and materials, and we confirm a ready date when you approve your proof. Because we fabricate in-house, rush orders are often possible for project start dates and inspections. Tell us your deadline when you request a quote.",
           },
           {
-            question: "Can Jassal Signs handle a full signage rollout for a franchise or multi-location business in Alberta?",
+            question: "Can you build a one-off custom sign for a unique space?",
             answer:
-              "Yes. Jassal Signs has the in-house capacity to manage complete signage packages across multiple locations — including consistent brand standards, coordinated fabrication, and installation scheduling at different sites. This is a common request from franchise operators, property developers, and businesses expanding across Edmonton and into other Alberta markets like Calgary and Red Deer.",
+              "Yes. Custom fabrication is what our in-house shop is set up for. We can combine metal, acrylic, lighting and printed graphics into a sign built for your space, from a feature wall to an unusual installation.",
+          },
+        ],
+      },
+      industriesObj: {
+        heading: "Specialty Signs for Every Edmonton Site",
+        desc: "We build specialty signs for contractors, developers, property managers and businesses across Edmonton and the surrounding area. Builders need site boards and safety signs before work starts; property managers need parking and traffic signs that meet the rules; and offices and public buildings need accessibility and room ID signs. Whatever the site, we match the material to the conditions.",
+        industries: [
+          { name: "Construction & Contractors", icon: "Factory" },
+          { name: "Real Estate Developers", icon: "Home" },
+          { name: "Property Managers", icon: "Building2" },
+          { name: "Warehouses & Industrial", icon: "Factory" },
+          { name: "Parking Lots & Plazas", icon: "ShoppingBag" },
+          { name: "Condos & Apartments", icon: "Home" },
+          { name: "Schools & Public Buildings", icon: "GraduationCap" },
+          { name: "Medical Facilities", icon: "Stethoscope" },
+          { name: "Oil & Gas Sites", icon: "Factory" },
+        ],
+      },
+      processObj: {
+        heading: "Our Simple 3-Step Specialty Sign Process",
+        steps: [
+          {
+            number: "01",
+            title: "Design Consultation",
+            desc: "Tell us where the sign goes and what it needs to say, and we recommend the right size, material and mounting, then send a proof for approval.",
+          },
+          {
+            number: "02",
+            title: "In-House Fabrication",
+            desc: "We print, cut and fabricate every specialty sign at our Edmonton shop, using reflective, weather-rated or rigid materials where the job needs them.",
+          },
+          {
+            number: "03",
+            title: "Professional Installation",
+            desc: "Our crew installs posts, hoarding signs, wall-mounted and parking signs on site, or you can pick up smaller signs from our shop. We confirm a ready date with your proof.",
           },
         ],
       },
