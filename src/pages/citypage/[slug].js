@@ -103,7 +103,7 @@ const CityPage = ({ cityInfo }) => {
         title={info.title}
         description={info.description}
         path={`/citypage/${(info.slug || "").toLowerCase()}`}
-        noindex
+        noindex={!info.live}
       >
         <script
           type="application/ld+json"

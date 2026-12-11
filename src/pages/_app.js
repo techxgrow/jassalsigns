@@ -45,10 +45,19 @@ export default function App({ Component, pageProps }) {
           "postalCode": "T6E 5P3",
           "addressCountry": "CA"
         },
-        "areaServed": {
-          "@type": "AdministrativeArea",
-          "name": "Edmonton, AB"
-        },
+        "areaServed": [
+          { "@type": "City", "name": "Edmonton, AB" },
+          { "@type": "City", "name": "St. Albert, AB" },
+          { "@type": "City", "name": "Sherwood Park, AB" },
+          { "@type": "City", "name": "Spruce Grove, AB" },
+          { "@type": "City", "name": "Stony Plain, AB" },
+          { "@type": "City", "name": "Leduc, AB" },
+          { "@type": "City", "name": "Fort Saskatchewan, AB" },
+          { "@type": "City", "name": "Beaumont, AB" },
+          { "@type": "City", "name": "Red Deer, AB" },
+          { "@type": "City", "name": "Calgary, AB" },
+          { "@type": "AdministrativeArea", "name": "Alberta" }
+        ],
         "geo": {
           "@type": "GeoCoordinates",
           "latitude": 53.48422,
