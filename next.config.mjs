@@ -7,6 +7,22 @@ const nextConfig = {
   compiler: {
     removeConsole: process.env.NODE_ENV === 'production',
   },
+  async redirects() {
+    const productSlugs = [
+      'channelletters',
+      'vehiclewraps',
+      'pylonsigns',
+      'outdoorsigns',
+      'indoorsigns',
+      'printmedia',
+      'otherproducts',
+    ];
+    return productSlugs.map((slug) => ({
+      source: `/${slug}`,
+      destination: `/products/${slug}`,
+      permanent: true,
+    }));
+  },
   // Add webpack configuration for better font handling
   webpack: (config, { isServer }) => {
     if (!isServer) {
