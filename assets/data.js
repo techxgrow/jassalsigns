@@ -1108,81 +1108,117 @@ export const data = {
   ],
   productPage: {
     vehiclewraps: {
-      heading: "High-Performance Vehicle Wraps in Edmonton",
-      introHeading: "Drive Your Brand Further.",
-      para1: `Mobile advertising is one of the most cost-effective ways to reach a local audience. At Jassal Signs, we combine high-performance vinyl technology with expert installation to protect your vehicle’s paint while promoting your business. With over 20+ years in the industry, we know how to design graphics that remain legible at highway speeds and durable enough to survive Alberta's gravel and road salt.`,
-      para2: `Our vehicle signage options are designed to suit every kind of need and budget. From full wraps that transform your entire vehicle into a branded canvas, to smaller, more targeted designs like door decals or window graphics, we ensure your message is seen clearly and professionally. We also offer magnetic signs for those who prefer a temporary or removable solution — perfect for shared or personal-use vehicles.`,
-      para3: `What sets our vehicle signs apart is the quality of materials and attention to detail. Every design is printed using weatherproof and UV-resistant vinyl to ensure durability, even in harsh outdoor conditions. You can expect crisp graphics, vibrant colors, and a seamless finish that not only promotes your business but also enhances the look of your vehicle.`,
-      para4: `Beyond just visual appeal, our team collaborates closely with you to understand your brand identity and turn it into a creative, impactful design. From small business owners to large fleet operators, we’ve helped countless clients transform their vehicles into marketing machines that generate leads, build awareness, and leave a lasting impression wherever they go.`,
-      para5: `Put your business on the move with custom vehicle wraps that demand attention and deliver results — wherever you drive.`,
-      para6: `If you're ready to take your brand on the road, we're here to help. Reach out to us to learn more about our vehicle sign options, design process, or to request a quote. Let’s turn your vehicle into your most valuable advertising asset.
-      `,
-      closingH2Heading: `Leading Vehicle Wrap Shop in Edmonton — <span class="text-[#ED1D26]">Work With the Best</span>`,
-      closingParagraph: `Looking for the best vehicle wrap company near you in Edmonton? Jassal Signs has been transforming cars, trucks, vans, and entire fleets into moving billboards for over 20 years. We use only premium vinyl and precision printing to ensure your brand looks sharp on the road and lasts for years. From partial wraps to full fleet graphics, our team does it all — in-house, on time, and built to perform.`,
+      heading: "Vehicle Wraps in Edmonton",
+      eyebrow: "Edmonton Vehicle Wrap Specialists",
+      subHeading: "From a single work van to a full fleet, Jassal Signs designs, prints and installs commercial vehicle wraps, lettering and decals for Edmonton businesses.",
+      introHeading: "Commercial Vehicle Wraps in Edmonton",
+      introSubheading: "Advertising that drives across the city every day.",
+      para1: `A vehicle wrap is printed vinyl film applied over your vehicle's paint, turning a car, van or truck into a moving billboard. For Edmonton businesses, a wrap is one of the lowest-cost forms of local advertising: your vehicle is seen on Anthony Henday, Whitemud and every job site you visit, with no monthly ad fees. Wraps also protect the original paint and come off cleanly when you sell or replace the vehicle. At Jassal Signs we design, print, laminate and install every wrap in-house, using premium 3M wrap films made for Alberta's cold winters and summer sun. With 20+ years of signage experience, we wrap everything from a single vehicle to full commercial fleets.`,
+      closingH2Heading: `Your Trusted Vehicle Wrap Company in <span class="text-[#ED1D26]">Edmonton</span>`,
+      closingParagraph: `When Edmonton businesses want vehicles that bring in calls, they choose Jassal Signs. We design, print and install every wrap in-house, from single work vans to full commercial fleets, for clients across Edmonton, St. Albert, Sherwood Park, Spruce Grove, Leduc, Red Deer and Calgary. Our wrap work includes food trucks, contractor and electrical service vans, bottle depot trucks, trucking fleets and trailers. Planning a wrap? Read our guide, [Vehicle Wrap Cost in Edmonton & How Long Wraps Last](/blogs/edmonton-vehicle-wraps-cost-longevity-guide), or call (780) 437-7790 for a free quote.`,
+      faqHeading: "Frequently Asked Questions About Vehicle Wraps in Edmonton",
+      faqSubheading: "Straight answers on vehicle wrap cost, durability and care in Edmonton.",
       consultationObj: {
-        heading: "Our Vehicle Wrap Solutions",
+        heading: "Vehicle Wrap Solutions for Edmonton Businesses",
+        subHeading: "",
+        bodyIntro: "Whether you need a full colour-change wrap or simple door lettering, we handle design, printing and installation in-house at our Edmonton shop at 9888 47 Ave NW, so your brand looks the same on every vehicle.",
         bulletList: [
           {
             label: "Full Vehicle Wraps",
             value:
-              "Complete coverage that transforms the entire color and look of your vehicle for maximum impact.",
+              "Printed graphics covering the whole vehicle, including bumpers and mirrors. Maximum visibility and complete paint protection, ideal for vans, trucks and SUVs that work all over Edmonton.",
           },
           {
             label: "Partial Wraps",
             value:
-              "Strategic branding on high-visibility areas like the sides and rear, blending your graphics with the vehicle’s original paint.",
+              "Graphics on part of the vehicle, such as the back half or the sides, blended with the paint colour. Strong impact at a lower cost than a full wrap.",
           },
           {
             label: "Fleet Graphics",
             value:
-              "Uniform, professional branding for multiple vehicles, ensuring your company looks consistent across the city.",
+              "Matching wraps or lettering across every vehicle in your fleet, built from one design file so trucks, vans and cars stay consistent as you add vehicles.",
           },
           {
-            label: "Decals & Lettering",
+            label: "Vehicle Lettering & Decals",
             value:
-              "High-quality vinyl logos, phone numbers, and websites for a clean, minimalist professional look.",
+              "Cut vinyl names, logos, phone numbers and DOT or licence numbers. The most affordable way to brand a work vehicle.",
           },
           {
-            label: "Window Perforation (One-Way Vision)",
+            label: "Trailer & Food Truck Wraps",
             value:
-              "Custom-printed film that allows you to see out clearly while displaying full-color graphics to those outside.",
+              "Large-format wraps for cargo trailers, enclosed trailers and food trucks, turning big flat sides into high-impact signs.",
           },
           {
-            label: "Trailer & Cube Van Wraps",
+            label: "Window Perforated Graphics",
             value:
-              "Utilize the massive blank canvas of your transport vehicles for large-scale storytelling.",
+              "Printed see-through film for rear and side windows that shows your graphics outside while the driver can still see out.",
           },
         ],
         faqs: [
           {
-            question: "How much does a vehicle wrap cost in Edmonton and Alberta?",
+            question: "How much does a vehicle wrap cost in Edmonton?",
             answer:
-              "A full vehicle wrap in Edmonton typically ranges from $2,500 to $5,500 depending on vehicle size, design complexity, and vinyl grade. Partial wraps start around $800–$1,800. Fleet wraps for multiple vehicles are priced per unit with volume discounts available. Jassal Signs provides free wrap quotes for businesses across Edmonton, Sherwood Park, St. Albert, Calgary, Red Deer, and throughout Alberta.",
+              "The cost of a vehicle wrap depends on the vehicle's size, how much of it is covered, the design and the film. Partial wraps cost less than full wraps, and cut-vinyl lettering is the most affordable way to brand a vehicle. Fleet orders are quoted per vehicle. We use premium 3M films at real value for money, and give a free, itemized quote after seeing your vehicle.",
           },
           {
-            question: "How long does a vehicle wrap last in Alberta weather?",
+            question: "How long does a vehicle wrap last in Alberta's climate?",
             answer:
-              "A professionally installed wrap using premium cast vinyl lasts 5–7 years in Alberta conditions. Cast vinyl — which Jassal Signs uses exclusively — handles temperature extremes, UV exposure, and road salt significantly better than cheaper calendered vinyl. Proper care (hand washing, avoiding high-pressure washers) extends wrap life closer to the upper end of that range.",
+              "A professionally installed wrap on quality 3M film typically lasts several years. 3M warrants its 2080 wrap film for up to 7 years on vertical surfaces such as doors and sides, and for less on horizontal surfaces such as the hood and roof, which take more sun and snow. Hand washing and keeping pressure washers away from the edges help a wrap last longer.",
           },
           {
-            question: "Can I wrap a leased vehicle, and will it damage the paint when removed?",
+            question: "Will a wrap damage my vehicle's paint?",
             answer:
-              "Yes, you can wrap a leased vehicle. When installed and removed professionally, a vehicle wrap actually protects the original paint underneath from UV and minor abrasions. At the end of the lease, Jassal Signs can remove the wrap cleanly — leaving the factory paint in the same or better condition than when the wrap was applied.",
+              "No. On factory paint in good condition, a quality wrap protects the paint underneath from chips, UV and road salt, and can be removed cleanly. Repainted, damaged or rusted areas can lift paint when the wrap is removed, so we check the surface before installation.",
           },
           {
-            question: "How many vehicles do I need to justify a fleet wrap in Edmonton?",
+            question: "What is the difference between a full wrap, a partial wrap and lettering?",
             answer:
-              "There's no minimum. Jassal Signs wraps single vehicles as often as entire fleets. That said, fleet pricing becomes more advantageous at 3+ vehicles, and brand consistency across a fleet dramatically increases marketing impact — especially for service businesses operating across Edmonton, Sherwood Park, Spruce Grove, Leduc, and surrounding areas where your vehicles are your most visible advertising.",
+              "A full wrap covers the whole vehicle with printed graphics. A partial wrap covers part of it, such as the sides or back, and blends into the paint. Lettering is cut vinyl text and logos, with no printed background. Full wraps give the most impact; lettering is the most affordable.",
           },
           {
-            question: "How long does the vehicle wrap process take from design to pickup?",
+            question: "Can you wrap our whole fleet to match?",
             answer:
-              "Most single-vehicle wraps take 5–8 business days total — roughly 3 days for design and proofing, and 2–3 days for installation. Fleet projects are scheduled in batches to minimize business downtime. Jassal Signs gives you a firm pickup date before installation begins so you can plan vehicle availability accordingly.",
+              "Yes. We build one master design and adapt it to each make and model, so every vehicle matches. We keep your files on record, so new vehicles added later get the same graphics. We can also schedule fleet installs to keep your vehicles on the road.",
           },
           {
-            question: "What information do I need to provide to get a vehicle wrap quote?",
+            question: "How do I wash and care for a wrapped vehicle?",
             answer:
-              "To get an accurate quote, Jassal Signs needs the year, make, model, and trim of your vehicle, your preferred wrap coverage (full, partial, or decals only), and any existing brand files like your logo and colours. If you don't have artwork ready, their in-house design team can develop the concept from scratch as part of the project.",
+              "Hand wash or use a touchless car wash, and keep pressure washers at least 30 cm from the edges. Wash off road salt regularly in winter, and avoid scrapers and wax products with solvents on the vinyl. We give you care instructions with every wrap.",
+          },
+        ],
+      },
+      industriesObj: {
+        heading: "Vehicle Wraps for Every Edmonton Business",
+        desc: "We wrap vehicles for trades, service companies, delivery businesses and retailers across Edmonton and the surrounding area. Contractors and home-service companies use wraps to get calls from every neighbourhood they work in; delivery and food businesses use them to stay visible on the road all day. Whether you have one van or fifty trucks, we keep your branding consistent across the whole fleet.",
+        industries: [
+          { name: "Contractors & Trades", icon: "Factory" },
+          { name: "Plumbing & HVAC", icon: "Factory" },
+          { name: "Delivery & Courier", icon: "ShoppingBag" },
+          { name: "Real Estate", icon: "Home" },
+          { name: "Food Trucks & Catering", icon: "Utensils" },
+          { name: "Landscaping & Snow Removal", icon: "Sparkles" },
+          { name: "Cleaning Services", icon: "Sparkles" },
+          { name: "Auto Dealers", icon: "Factory" },
+          { name: "Moving & Logistics", icon: "Building2" },
+        ],
+      },
+      processObj: {
+        heading: "Our Simple 3-Step Vehicle Wrap Process",
+        steps: [
+          {
+            number: "01",
+            title: "Design Consultation",
+            desc: "Share your logo and goals, and we measure your vehicle and create a wrap design on a template of your exact make and model. You approve the proof before anything is printed.",
+          },
+          {
+            number: "02",
+            title: "In-House Printing",
+            desc: "We print your wrap on premium 3M cast vinyl with protective laminate at our Edmonton shop, so colours match your brand and the graphics hold up to road salt, UV and cold.",
+          },
+          {
+            number: "03",
+            title: "Professional Installation",
+            desc: "Our installers clean, prep and wrap your vehicle indoors, then post-heat the edges so the film stays put. Most full commercial wraps take 2–4 days in our shop, depending on the vehicle and coverage.",
           },
         ],
       },
