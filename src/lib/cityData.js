@@ -443,6 +443,48 @@ export const cityData = {
     closingHeading: "Your Local Sign Company for Stony Plain",
     closingBody: "When Stony Plain businesses want a sign that fits their street and lasts, they choose Jassal Signs. Book a free site visit or send us a photo of your storefront for a design proof and a free, itemized quote. Call (780) 437-7790 or request a quote online.",
   },
+  BEAUMONT: {
+    slug: "beaumont",
+    name: "Beaumont",
+    province: "AB",
+    live: true,
+    isAreaPage: true,
+    headerImageFolder: "edmonton",
+    role: "Service Area",
+    title: "Sign Company Beaumont, AB | Custom Business Signs | Jassal Signs",
+    description: "Storefront signs, channel letters, pylon signs and vehicle wraps for Beaumont businesses, minutes from our south Edmonton shop. Free quote: (780) 437-7790.",
+    phone: "+1 (780) 437-7790",
+    heroH1: "Sign Company in Beaumont, AB",
+    heroSubtitle: "Storefront signs, channel letters, pylon signs and vehicle wraps for Beaumont businesses, designed and built in-house by Jassal Signs.",
+    introHeading: "Custom Signs for Beaumont Businesses",
+    introBody: "Beaumont is one of the fastest-growing communities in the Edmonton region, and new plazas, clinics, restaurants and service businesses keep opening to serve its growing population. Each needs a sign that makes a good first impression. Jassal Signs builds storefront channel letters and lightboxes, pylon and monument signs for new commercial developments, indoor and lobby signs, and vehicle wraps for Beaumont businesses. Our shop at 9888 47 Ave NW in south Edmonton is only a short drive away, so site visits, installs and repairs are quick to arrange. With 20+ years of signage experience, we handle everything in-house.",
+    howWeWorkHeading: "How We Work With Beaumont Businesses",
+    howWeWorkBody: "Beaumont projects usually start with a site visit to measure and review your landlord's or developer's sign criteria, followed by a scaled design proof. Sign permits in Beaumont are issued by the City of Beaumont, and we prepare the application to its requirements. We build the sign in our shop and install it with our own crew, with illuminated signs connected by a certified sign technician or master electrician. For new developments, we can also build the plaza's pylon or monument sign and all the tenant signs to one consistent standard.",
+    faqs: [
+      {
+        question: "Does Jassal Signs serve Beaumont?",
+        answer: "Yes. We design, build, install and repair signs and wrap vehicles for Beaumont businesses, a short drive from our south Edmonton shop.",
+      },
+      {
+        question: "Who issues sign permits in Beaumont?",
+        answer: "Sign permits in Beaumont are issued by the City of Beaumont. Illuminated signs also need an electrical permit. We prepare the application to the City's requirements.",
+      },
+      {
+        question: "Can you make signs for a new plaza in Beaumont?",
+        answer: "Yes. We can build the plaza's pylon or monument sign with tenant panels and the storefront signs for each unit, so the whole development looks consistent.",
+      },
+      {
+        question: "How quickly can you visit a site in Beaumont?",
+        answer: "Beaumont is close to our shop, so site visits are easy to schedule. Contact us with your address and we'll arrange a time.",
+      },
+      {
+        question: "Do you wrap vehicles for Beaumont businesses?",
+        answer: "Yes. We wrap and letter trucks, vans and cars on premium 3M wrap films for trades, delivery and service companies.",
+      },
+    ],
+    closingHeading: "Your Local Sign Company for Beaumont",
+    closingBody: "When Beaumont businesses want a local team to design, build and install their signs, they choose Jassal Signs. Book a free site visit or send us a photo of your storefront for a design proof and a free, itemized quote. Call (780) 437-7790 or request a quote online.",
+  },
   SURREY: {
     slug: "SURREY",
     name: "Surrey",
