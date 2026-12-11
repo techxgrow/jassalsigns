@@ -46,17 +46,7 @@ const nextConfig = {
         permanent: true,
       },
       {
-        source: '/citypage/CALGARY',
-        destination: '/citypage/calgary',
-        permanent: true,
-      },
-      {
         source: '/citypage/edmonton',
-        destination: '/',
-        permanent: true,
-      },
-      {
-        source: '/citypage/EDMONTON',
         destination: '/',
         permanent: true,
       },
