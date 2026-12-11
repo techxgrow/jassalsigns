@@ -5,7 +5,7 @@ import React, { useEffect, useState } from "react";
 import aboutUsBanner from "@/about-us-banner-2.jpeg";
 import Image from "next/image";
 import Link from "next/link";
-import signage from "@/about-us-side-3.png";
+import signage from "@/about-us-side-3.webp";
 import AOS from "aos";
 import "aos/dist/aos.css";
 

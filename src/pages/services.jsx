@@ -23,7 +23,7 @@ import {
 } from "lucide-react";
 import Link from "next/link";
 import servicesBanner from "@/services-banner-bg.webp";
-import choose from "@/choose.png";
+import choose from "@/choose.webp";
 import Image from "next/image";
 import { motion, AnimatePresence } from "framer-motion";
 const ServicesPage = () => {

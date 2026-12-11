@@ -7,6 +7,22 @@ const nextConfig = {
   compiler: {
     removeConsole: process.env.NODE_ENV === 'production',
   },
+  outputFileTracingExcludes: {
+    '/api/**': [
+      './public/blogs/**',
+      './public/citycard/**',
+      './public/citypage/**',
+      './public/extraImages/**',
+      './public/images/**',
+      './public/og/**',
+      './public/products/**',
+      './public/productsimages/**',
+      './public/second/**',
+      './public/services/**',
+      './public/slider/**',
+      './public/testimonials/**',
+    ],
+  },
   async redirects() {
     const productSlugs = [
       'channelletters',
